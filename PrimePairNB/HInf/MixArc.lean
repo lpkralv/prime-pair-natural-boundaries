@@ -1,13 +1,17 @@
-import PrimePairNB.HInf.Fill.arc_model
+module
+
+public import PrimePairNB.HInf.Fill.arc_model
 
 /-! The local log–pole arc, retaining the kernel at the moving pole. -/
+
+public section
 noncomputable section
 open Complex Filter Topology Set Metric MeasureTheory
 open scoped Interval
 open GoldbachBoundaries GoldbachBoundaries.Paper2 GoldbachBoundaries.HInf.Fill
 namespace GoldbachBoundaries.HInf.MixProof
 
-def poleEast (r : ℝ) (g : ℂ → ℂ → ℂ) (ε : ℂ) : ℂ :=
+@[expose] def poleEast (r : ℝ) (g : ℂ → ℂ → ℂ) (ε : ℂ) : ℂ :=
   (1 / (2 * (Real.pi : ℂ) * I)) *
     (ThmA.segInt (fun t => g t ε / (ε - t)) ((-r : ℝ) * I) ((r / 2 : ℝ) : ℂ) +
       ThmA.segInt (fun t => g t ε / (ε - t)) ((r / 2 : ℝ) : ℂ) ((r : ℂ) * I))

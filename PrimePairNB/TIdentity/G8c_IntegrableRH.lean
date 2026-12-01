@@ -1,4 +1,6 @@
-import PrimePairNB.TIdentity.G7d_QcontBound
+module
+
+public import PrimePairNB.TIdentity.G7d_QcontBound
 
 /-!
 # under RH, `Γ Q` is integrable on `Re z = σ ∈ (1/2, 1)`
@@ -6,6 +8,8 @@ import PrimePairNB.TIdentity.G7d_QcontBound
 Uses `analyticAt_Qcont_of_RH`, `continuous_Gamma_line` and `integrable_Gamma_mul_of_bound` from
 `Basic.lean` (shared with `G8b_IntegrableOneLt` and `G8d_ContourShift`).
 -/
+
+public section
 
 noncomputable section
 

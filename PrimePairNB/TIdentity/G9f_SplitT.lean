@@ -1,5 +1,7 @@
-import PrimePairNB.TIdentity.G9b_MellinFw
-import PrimePairNB.TIdentity.G9c_MellinFwSq
+module
+
+public import PrimePairNB.TIdentity.G9b_MellinFw
+public import PrimePairNB.TIdentity.G9c_MellinFwSq
 
 /-!
 # `Γ(s)T(s) = 1/(s-2) + 2m₁(s-1) + R(s) + E₂(s)` on `Re s > 2`
@@ -7,6 +9,8 @@ import PrimePairNB.TIdentity.G9c_MellinFwSq
 Uses `mellin_Fw` (at `s - 1`) and `mellin_Fw_sq`. The elementary facts about `t^r` on
 `(0, 1]` are local `have`s here (the same facts are top-level lemmas in `G9e_SplitQ.lean`).
 -/
+
+public section
 
 noncomputable section
 

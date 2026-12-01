@@ -1,10 +1,14 @@
-import PrimePairNB.HInf.Fill.prop71_S
+module
+
+public import PrimePairNB.HInf.Fill.prop71_S
 
 /-!
 Shared arithmetic for the square and later mixed kernels: shell summation at rate
 `π/2`, and good-family counting with an arbitrary uniformly nonzero bracket.
 The coefficient and the non-cancellation implication are explicit parameters.
 -/
+
+public section
 noncomputable section
 open Complex Filter Topology Set Metric MeasureTheory ComplexConjugate
 open GoldbachBoundaries GoldbachBoundaries.Paper2 GoldbachBoundaries.Paper2.M1 GoldbachBoundaries.Paper2.M2

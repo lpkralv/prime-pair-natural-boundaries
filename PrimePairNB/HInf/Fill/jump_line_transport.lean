@@ -1,9 +1,13 @@
-import PrimePairNB.HInf.Fill.local_model
-import PrimePairNB.HInf.Fill.germ_const
-import PrimePairNB.HInf.Fill.jump_line_log
-import PrimePairNB.HInf.Fill.finite_inter_pinch
+module
+
+public import PrimePairNB.HInf.Fill.local_model
+public import PrimePairNB.HInf.Fill.germ_const
+public import PrimePairNB.HInf.Fill.jump_line_log
+public import PrimePairNB.HInf.Fill.finite_inter_pinch
 
 /-! Analytic transport along a connected set, and across one logarithmic point. -/
+
+public section
 noncomputable section
 open Complex Filter Topology Set Metric
 open GoldbachBoundaries GoldbachBoundaries.Paper2

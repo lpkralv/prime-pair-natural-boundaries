@@ -1,8 +1,12 @@
-import PrimePairNB.ThmA.G18_LocalAccess
-import Mathlib.MeasureTheory.Group.Prod
-import PrimePairNB.TIdentity.Basic
-import PrimePairNB.ThmA.Fill.Pv_spec
-import PrimePairNB.ThmA.Fill.differentiableOn_intervalIntegral_of_continuousOn
+module
+
+public import PrimePairNB.ThmA.G18_LocalAccess
+public import Mathlib.MeasureTheory.Group.Prod
+public import PrimePairNB.TIdentity.Basic
+public import PrimePairNB.ThmA.Fill.Pv_spec
+public import PrimePairNB.ThmA.Fill.differentiableOn_intervalIntegral_of_continuousOn
+
+public section
 
 noncomputable section
 
@@ -179,7 +183,7 @@ lemma F_square_diagonal {c : ℝ} (hc : 0 < c) {f : ℝ × ℝ → ℂ}
 namespace FEndpoint
 
 /-- Clamp of a real number to `[lo, hi]`. -/
-def n1aClampR (lo hi x : ℝ) : ℝ := max lo (min hi x)
+@[expose] def n1aClampR (lo hi x : ℝ) : ℝ := max lo (min hi x)
 
 theorem continuous_n1aClampR (lo hi : ℝ) : Continuous (n1aClampR lo hi) :=
   continuous_const.max (continuous_const.min continuous_id)
@@ -192,7 +196,7 @@ theorem n1aClampR_of_mem {lo hi x : ℝ} (hx : x ∈ Icc lo hi) : n1aClampR lo h
   rw [min_eq_right hx.2, max_eq_right hx.1]
 
 /-- Clamp of a complex number to the closed box of half-width `β` about `c`. -/
-def n1aClamp (c : ℂ) (β : ℝ) (s : ℂ) : ℂ :=
+@[expose] def n1aClamp (c : ℂ) (β : ℝ) (s : ℂ) : ℂ :=
   (n1aClampR (c.re - β) (c.re + β) s.re : ℂ) + (n1aClampR (c.im - β) (c.im + β) s.im : ℂ) * I
 
 theorem continuous_n1aClamp (c : ℂ) (β : ℝ) : Continuous (n1aClamp c β) := by
@@ -296,7 +300,7 @@ theorem re_conv (A B : ℂ) (τ : ℝ) :
   simp [Complex.add_re, Complex.mul_re]
 
 /-- The integrand of `phiD` with a complex parameter. -/
-def kG (v z u : ℂ) : ℂ := Gamma (1 - u * v) * Gamma (1 - (z - u) * v)
+@[expose] def kG (v z u : ℂ) : ℂ := Gamma (1 - u * v) * Gamma (1 - (z - u) * v)
 
 /-- Holomorphy of `z ↦ segInt (kG v z) (p z) (q z)` where all Gamma arguments have positive real
 part. -/

@@ -1,7 +1,11 @@
-import PrimePairNB.Paper2.M2.Defs
-import PrimePairNB.Paper2.M2.Fill.zetaMult_le_log
-import PrimePairNB.Paper2.M2.Fill.ACommon
-import PrimePairNB.Paper2.M1.Fill.ACommon
+module
+
+public import PrimePairNB.Paper2.M2.Defs
+public import PrimePairNB.Paper2.M2.Fill.zetaMult_le_log
+public import PrimePairNB.Paper2.M2.Fill.ACommon
+public import PrimePairNB.Paper2.M1.Fill.ACommon
+
+public section
 
 noncomputable section
 open Complex Set

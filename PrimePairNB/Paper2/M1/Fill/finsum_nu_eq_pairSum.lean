@@ -1,6 +1,8 @@
-import PrimePairNB.Paper2.M1.Kernel
-import PrimePairNB.Paper2.M1.Fill.Fdelta_spec
-import PrimePairNB.Paper2.M1.Fill.pinchPairs_finite
+module
+
+public import PrimePairNB.Paper2.M1.Kernel
+public import PrimePairNB.Paper2.M1.Fill.Fdelta_spec
+public import PrimePairNB.Paper2.M1.Fill.pinchPairs_finite
 
 /-!
 # `finsum_nu_eq_pairSum`
@@ -16,6 +18,8 @@ One bookkeeping identity replaces a three-case argument. Write `g(x) = R_x R_{s�
 
 So `∑_{x ∈ S} ν(x) g(x) = ∑_{Re a > c} f + ∑_{Re a ≤ c} f = 𝓡(s₀)`.
 -/
+
+public section
 
 noncomputable section
 

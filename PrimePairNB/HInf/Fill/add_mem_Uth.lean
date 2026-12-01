@@ -1,6 +1,10 @@
-import PrimePairNB.HInf.Defs
+module
+
+public import PrimePairNB.HInf.Defs
 
 /-! Proof of `add_mem_Uth`. -/
+
+public section
 
 noncomputable section
 

@@ -1,7 +1,11 @@
-import PrimePairNB.HInf.Defs
+module
+
+public import PrimePairNB.HInf.Defs
 
 /-! Differential and residue identities for the pinch term. These are local identities;
 the contour-residue identity and its parameter-uniform form are still required. -/
+
+public section
 
 noncomputable section
 open Complex Filter Topology Set Metric MeasureTheory

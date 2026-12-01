@@ -1,6 +1,8 @@
-import PrimePairNB.Paper2.M1.Fill.Fdelta_spec
-import PrimePairNB.Paper2.M1.Fill.Ic_sub_Ic
-import PrimePairNB.Paper2.M1.Fill.Tc_mono_delta
+module
+
+public import PrimePairNB.Paper2.M1.Fill.Fdelta_spec
+public import PrimePairNB.Paper2.M1.Fill.Ic_sub_Ic
+public import PrimePairNB.Paper2.M1.Fill.Tc_mono_delta
 
 /-!
 # `Tc_indep`
@@ -9,6 +11,8 @@ Reduce to the common `δ'' = min δ δ'` (`Tc_mono_delta`), order the lines, and
 equalities (admissibility, regions), `ν_c(a) - ν_{c'}(a) = -[c' < Re a < c] + [c' < σ - Re a < c]`, which cancels the
 two residue sums.
 -/
+
+public section
 
 noncomputable section
 

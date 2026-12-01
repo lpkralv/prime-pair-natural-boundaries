@@ -1,5 +1,7 @@
-import PrimePairNB.Paper2.M1.Fill.KernelCommon
-import PrimePairNB.Paper2.M1.Fill.mellin_one_add_cpow_neg
+module
+
+public import PrimePairNB.Paper2.M1.Fill.KernelCommon
+public import PrimePairNB.Paper2.M1.Fill.mellin_one_add_cpow_neg
 
 /-!
 # `one_add_cpow_neg_eq_verticalIntegral'`
@@ -9,6 +11,8 @@ Mathlib's `mellinInv_mellin_eq` for `f(t) = (1+t)^{-s}`, whose Mellin transform 
 normalization `mellinInv = VerticalIntegral'` follows the RH development's `Fw_eq_verticalIntegral'`
 (`TIdentity/G9d_MellinInversion.lean`).
 -/
+
+public section
 
 noncomputable section
 

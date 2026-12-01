@@ -1,4 +1,6 @@
-import PrimePairNB.Paper2.M1.BNumbers
+module
+
+public import PrimePairNB.Paper2.M1.BNumbers
 
 /-!
 # Shared helpers for `BNumbers.lean` and the growth bound for `Q`
@@ -6,6 +8,8 @@ import PrimePairNB.Paper2.M1.BNumbers
 The family `t ↦ sSup {β : |γ| ≥ t}` whose infimum is `B_∞`, its basic bounds, finiteness of zeros of bounded
 height, and a bound for `-ζ'/ζ` on `Re s ≥ x > 1`. All unconditional.
 -/
+
+public section
 
 noncomputable section
 
@@ -16,7 +20,7 @@ namespace GoldbachBoundaries.Paper2.M1
 open GoldbachBoundaries GoldbachBoundaries.Paper2
 
 /-- The family whose infimum is `B_∞`. -/
-def binfFam (t : ℝ) : ℝ := sSup (re '' {ρ | ρ ∈ NontrivialZeros ∧ t ≤ |ρ.im|})
+@[expose] def binfFam (t : ℝ) : ℝ := sSup (re '' {ρ | ρ ∈ NontrivialZeros ∧ t ≤ |ρ.im|})
 
 lemma Binf_eq_iInf : Binf = ⨅ t : ℝ, binfFam t := rfl
 

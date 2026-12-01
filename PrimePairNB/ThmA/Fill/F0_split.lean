@@ -1,10 +1,12 @@
-import PrimePairNB.ThmA.Fill.verticalIntegral_CauchyS_shift
-import PrimePairNB.ThmA.Fill.ECommonLines
-import PrimePairNB.ThmA.Fill.ECommonCauchy
-import PrimePairNB.ThmA.Fill.F0_mellin
-import PrimePairNB.ThmA.Fill.Pv_eq_Eb_add
-import PrimePairNB.ThmA.Fill.Pv_spec
-import PrimePairNB.ThmA.Fill.verticalIntegral_Eb_shift
+module
+
+public import PrimePairNB.ThmA.Fill.verticalIntegral_CauchyS_shift
+public import PrimePairNB.ThmA.Fill.ECommonLines
+public import PrimePairNB.ThmA.Fill.ECommonCauchy
+public import PrimePairNB.ThmA.Fill.F0_mellin
+public import PrimePairNB.ThmA.Fill.Pv_eq_Eb_add
+public import PrimePairNB.ThmA.Fill.Pv_spec
+public import PrimePairNB.ThmA.Fill.verticalIntegral_Eb_shift
 
 /-!
 # `F0_split` (the `F₀` splitting)
@@ -18,6 +20,8 @@ VI'(Γ (∫_𝒮) t^{-z}; 2)` (`Pv_spec`, `Pv_eq_Eb_add`; on `Re z > 1`, `(z-1)/
 The bound is the trivial estimate `|h₀(t)| ≤ (2π)⁻¹ t^{-b} ∫ |Γ P_v(b+iy)| dy` (as
 `TIdentity.norm_verticalIntegral'_kernelQ_le`; it needs no integrability).
 -/
+
+public section
 
 noncomputable section
 

@@ -1,4 +1,6 @@
-import PrimePairNB.ThmA.Defs
+module
+
+public import PrimePairNB.ThmA.Defs
 
 /-!
 # Geometry of the catalogue and the slanted cuts (the slant lemma, the cuts lemma)
@@ -10,6 +12,8 @@ The lemmas `catalogue_countable`, `exists_goodSlant_of_countable`, `catalogue_lo
 `cuts_locallyFinite`, `isPreconnected_Omega_inter`, `exists_good_discs`, `cutDisc_facts`,
 `slitDisc_facts` are proved in `Fill/<name>.lean`.
 -/
+
+public section
 
 noncomputable section
 

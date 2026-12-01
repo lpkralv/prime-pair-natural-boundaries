@@ -1,5 +1,9 @@
-import PrimePairNB.HInf.MixSheet
-import PrimePairNB.HInf.Fill.outer_contour_bounds
+module
+
+public import PrimePairNB.HInf.MixSheet
+public import PrimePairNB.HInf.Fill.outer_contour_bounds
+
+public section
 
 noncomputable section
 open Complex Filter Topology Set Metric MeasureTheory

@@ -1,10 +1,12 @@
-import PrimePairNB.HInf.Fill.Dth_analyticOn
-import PrimePairNB.HInf.Fill.graphInt_eq_of_separating
-import PrimePairNB.HInf.Fill.graphInt_line
-import PrimePairNB.HInf.Fill.hasDerivAt_Pth
-import PrimePairNB.HInf.Fill.isPinchKernel_G
-import PrimePairNB.HInf.Fill.isSeparating_line
-import PrimePairNB.HInf.Fill.re_le_two_of_mem_pinch
+module
+
+public import PrimePairNB.HInf.Fill.Dth_analyticOn
+public import PrimePairNB.HInf.Fill.graphInt_eq_of_separating
+public import PrimePairNB.HInf.Fill.graphInt_line
+public import PrimePairNB.HInf.Fill.hasDerivAt_Pth
+public import PrimePairNB.HInf.Fill.isPinchKernel_G
+public import PrimePairNB.HInf.Fill.isSeparating_line
+public import PrimePairNB.HInf.Fill.re_le_two_of_mem_pinch
 
 /-!
 # `Dth_eq`, `Dth_eq_G`
@@ -12,6 +14,8 @@ import PrimePairNB.HInf.Fill.re_le_two_of_mem_pinch
 On `2 < Re v < 3` a line separates and `P^θ = P` on it, so (K3) applies. `Dth_eq_G` extends this to `σ > 2` by the
 identity theorem.
 -/
+
+public section
 
 noncomputable section
 

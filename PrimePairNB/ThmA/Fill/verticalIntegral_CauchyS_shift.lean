@@ -1,4 +1,6 @@
-import PrimePairNB.ThmA.Fill.ECommonCauchy
+module
+
+public import PrimePairNB.ThmA.Fill.ECommonCauchy
 
 /-!
 # `verticalIntegral_CauchyS_shift`
@@ -10,6 +12,8 @@ Proof: Fubini on both lines (`cauchy_integrable_prod`, `ECommonCauchy.lean`) wri
 `b < Re x_u < c` and `verticalIntegral'_eq_add_of_simplePole` gives the residue
 `Γ(x_u) t^{-x_u}`; the endpoint `u = 1-b` is null; `v ∫ Γ(x_u) t^{-x_u} du = L(t)`.
 -/
+
+public section
 
 noncomputable section
 

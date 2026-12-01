@@ -1,4 +1,8 @@
-import PrimePairNB.HInf.Defs
+module
+
+public import PrimePairNB.HInf.Defs
+
+public section
 
 noncomputable section
 open Complex Filter Topology Set Metric MeasureTheory

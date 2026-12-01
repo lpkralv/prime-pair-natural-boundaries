@@ -1,6 +1,10 @@
-import PrimePairNB.HInf.Fill.outer_contour_tents
-import PrimePairNB.HInf.Fill.norm_Pth_le
-import PrimePairNB.HInf.Fill.isOpen_Uth
+module
+
+public import PrimePairNB.HInf.Fill.outer_contour_tents
+public import PrimePairNB.HInf.Fill.norm_Pth_le
+public import PrimePairNB.HInf.Fill.isOpen_Uth
+
+public section
 
 noncomputable section
 open Complex Filter Topology Set Metric MeasureTheory

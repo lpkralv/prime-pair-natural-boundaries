@@ -1,4 +1,6 @@
-import PrimePairNB.ThmA.G15_Kernel
+module
+
+public import PrimePairNB.ThmA.G15_Kernel
 
 /-!
 # Holomorphic dependence of an interval integral on a parameter
@@ -10,6 +12,8 @@ Proof: differentiation under the integral sign
 `closedBall s₀ R ×ˢ [[a,b]]`; it is ae-strongly measurable in `u` as a pointwise limit of
 difference quotients, each continuous in `u`.
 -/
+
+public section
 
 noncomputable section
 

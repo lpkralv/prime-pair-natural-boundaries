@@ -1,9 +1,13 @@
-import PrimePairNB.HInf.MixArc
-import PrimePairNB.HInf.MixLocalData
-import PrimePairNB.HInf.MixOuterContour
-import PrimePairNB.HInf.MixSheetAnalytic
-import PrimePairNB.HInf.MixCoefficient
-import PrimePairNB.HInf.Fill.local_model
+module
+
+public import PrimePairNB.HInf.MixArc
+public import PrimePairNB.HInf.MixLocalData
+public import PrimePairNB.HInf.MixOuterContour
+public import PrimePairNB.HInf.MixSheetAnalytic
+public import PrimePairNB.HInf.MixCoefficient
+public import PrimePairNB.HInf.Fill.local_model
+
+public section
 
 noncomputable section
 open Complex Filter Topology Set Metric MeasureTheory

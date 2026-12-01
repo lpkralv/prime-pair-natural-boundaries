@@ -1,5 +1,7 @@
-import PrimePairNB.ThmA.G15_Kernel
-import PrimePairNB.ThmA.Fill.exists_Eaux
+module
+
+public import PrimePairNB.ThmA.G15_Kernel
+public import PrimePairNB.ThmA.Fill.exists_Eaux
 
 /-!
 # `norm_Eaux_le`
@@ -12,6 +14,8 @@ Route. On `U± = {Re > 1/2, ±Im > 0}` (convex), `E' = -Qcont + 1/(z-1)` (identi
 segment `[x+iy, σ₂+iy]` (`σ₂ = max σ₁ 2`) with `norm_Qcont_le_log`, plus `|P(σ₂+iy)| ≤ ∑ p^{-σ₂}`
 and `|Log(σ₂ - 1 + iy)| ≤ log σ₂ + log|y| + π`. For `|y| ≤ 4`, compactness.
 -/
+
+public section
 
 noncomputable section
 

@@ -1,6 +1,10 @@
-import PrimePairNB.HInf.Defs
+module
+
+public import PrimePairNB.HInf.Defs
 
 /-! Holomorphy for the outer-height integral, isolated from its geometric and growth inputs. -/
+
+public section
 noncomputable section
 
 open Complex Filter Topology Set Metric MeasureTheory

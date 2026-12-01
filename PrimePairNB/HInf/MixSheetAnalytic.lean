@@ -1,5 +1,9 @@
-import PrimePairNB.HInf.MixSheet
-import PrimePairNB.HInf.Fill.Dth_analyticOn
+module
+
+public import PrimePairNB.HInf.MixSheet
+public import PrimePairNB.HInf.Fill.Dth_analyticOn
+
+public section
 
 noncomputable section
 open Complex Filter Topology Set Metric MeasureTheory

@@ -1,10 +1,14 @@
-import PrimePairNB.HInf.Fill.Jv_analyticOn
+module
+
+public import PrimePairNB.HInf.Fill.Jv_analyticOn
 
 /-!
 # `Xc_analyticOn`, `MSpanK_analyticOn`
 
 On `Xcat`, `Xc k x` is a finite sum (`M1.pinchPairs_finite`), and every term is holomorphic on `𝒱` or vanishes at `x`.
 -/
+
+public section
 
 noncomputable section
 

@@ -1,13 +1,17 @@
-import PrimePairNB.ThmA.G18_LocalAccess
-import PrimePairNB.ThmA.Fill.FCommon
-import PrimePairNB.ThmA.Fill.Dc_local_two
-import PrimePairNB.ThmA.Fill.Gnat_spec
-import PrimePairNB.ThmA.Fill.N1A_local
-import PrimePairNB.ThmA.Fill.Pv_spec
-import PrimePairNB.ThmA.Fill.analyticOn_Dc
-import PrimePairNB.ThmA.Fill.decomp_exists
-import PrimePairNB.ThmA.Fill.exists_good_discs
-import PrimePairNB.ThmA.Fill.slitDisc_facts
+module
+
+public import PrimePairNB.ThmA.G18_LocalAccess
+public import PrimePairNB.ThmA.Fill.FCommon
+public import PrimePairNB.ThmA.Fill.Dc_local_two
+public import PrimePairNB.ThmA.Fill.Gnat_spec
+public import PrimePairNB.ThmA.Fill.N1A_local
+public import PrimePairNB.ThmA.Fill.Pv_spec
+public import PrimePairNB.ThmA.Fill.analyticOn_Dc
+public import PrimePairNB.ThmA.Fill.decomp_exists
+public import PrimePairNB.ThmA.Fill.exists_good_discs
+public import PrimePairNB.ThmA.Fill.slitDisc_facts
+
+public section
 
 noncomputable section
 

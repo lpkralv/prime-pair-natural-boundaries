@@ -1,6 +1,10 @@
-import PrimePairNB.Paper2.M2.Lambda
+module
+
+public import PrimePairNB.Paper2.M2.Lambda
 
 /-! `Binf_eq_half_of_Hinf`. -/
+
+public section
 
 noncomputable section
 

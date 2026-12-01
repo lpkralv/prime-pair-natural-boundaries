@@ -1,5 +1,7 @@
-import PrimePairNB.HInf.Defs
-import PrimePairNB.HInf.Fill.re_le_two_of_mem_pinch
+module
+
+public import PrimePairNB.HInf.Defs
+public import PrimePairNB.HInf.Fill.re_le_two_of_mem_pinch
 
 /-!
 # `exists_admS`
@@ -7,6 +9,8 @@ import PrimePairNB.HInf.Fill.re_le_two_of_mem_pinch
 `S` is holomorphic on `σ > 1/2` (`M4b.hypR_kerS`), and the catalogue has `σ ≤ 1/2` (`re_le_two_of_mem_pinch`). The helpers
 here are used by the other `S` files of this group.
 -/
+
+public section
 
 noncomputable section
 

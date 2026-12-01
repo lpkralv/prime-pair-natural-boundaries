@@ -1,4 +1,6 @@
-import PrimePairNB.ThmA.G13_Continuation
+module
+
+public import PrimePairNB.ThmA.G13_Continuation
 
 /-!
 # `exists_continuationAlong_of_uniform`
@@ -9,6 +11,8 @@ point `t_i = i/M` has a disc `D_i ⊇ γ (ball t_i δ)`. Inductively pick `F_i` 
 family at every point of `D_i`, with `F_{i+1} =ᶠ F_i` at `γ t_{i+1}`; neighbouring `F_i` agree on the
 convex overlap `D_i ∩ D_{i+1}` (identity theorem). Put `f t = F_{k t}`, `k t = min ⌊tM⌋ (M-1)`.
 -/
+
+public section
 
 noncomputable section
 

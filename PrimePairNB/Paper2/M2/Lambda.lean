@@ -1,11 +1,13 @@
-import PrimePairNB.Paper2.M2.Far
-import PrimePairNB.Paper2.M2.Fill.SH_finite_ncard_le
-import PrimePairNB.Paper2.M2.Fill.eventually_nearBad_small
-import PrimePairNB.Paper2.M2.Fill.nearBad_finite_ncard_le
-import PrimePairNB.Paper2.M2.Fill.pairSum_conj
-import PrimePairNB.Paper2.M2.Fill.pairSum_ne_zero_of_not_nearBad
-import PrimePairNB.Paper2.M2.Fill.prop_Lambda_core
-import PrimePairNB.Paper2.M2.Fill.prop_Lambda_of_core
+module
+
+public import PrimePairNB.Paper2.M2.Far
+public import PrimePairNB.Paper2.M2.Fill.SH_finite_ncard_le
+public import PrimePairNB.Paper2.M2.Fill.eventually_nearBad_small
+public import PrimePairNB.Paper2.M2.Fill.nearBad_finite_ncard_le
+public import PrimePairNB.Paper2.M2.Fill.pairSum_conj
+public import PrimePairNB.Paper2.M2.Fill.pairSum_ne_zero_of_not_nearBad
+public import PrimePairNB.Paper2.M2.Fill.prop_Lambda_core
+public import PrimePairNB.Paper2.M2.Fill.prop_Lambda_of_core
 
 /-!
 # Non-vanishing pair sums at the points `1 + ρ/q`
@@ -22,6 +24,8 @@ For `y > 0`, `0 < ε < min(y, 1)`, `Y = y + 1`, `X` large, `H = 2 log X`: every 
 The lemmas `pairSum_conj`, `SH_finite_ncard_le`, `nearBad_finite_ncard_le`, `pairSum_ne_zero_of_not_nearBad`,
 `eventually_nearBad_small`, `prop_Lambda_core`, `prop_Lambda_of_core` are proved in `Fill/<name>.lean`.
 -/
+
+public section
 
 noncomputable section
 

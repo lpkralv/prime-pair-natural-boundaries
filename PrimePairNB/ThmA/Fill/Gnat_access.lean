@@ -1,13 +1,15 @@
-import PrimePairNB.ThmA.G18_LocalAccess
-import PrimePairNB.ThmA.Fill.N1A_access
-import PrimePairNB.ThmA.Fill.Dc_access_two
-import PrimePairNB.ThmA.Fill.Gnat_spec
-import PrimePairNB.ThmA.Fill.Pv_spec
-import PrimePairNB.ThmA.Fill.analyticAt_N1A
-import PrimePairNB.ThmA.Fill.analyticOn_Dc
-import PrimePairNB.ThmA.Fill.cutDisc_facts
-import PrimePairNB.ThmA.Fill.decomp_exists
-import PrimePairNB.ThmA.Fill.exists_good_discs
+module
+
+public import PrimePairNB.ThmA.G18_LocalAccess
+public import PrimePairNB.ThmA.Fill.N1A_access
+public import PrimePairNB.ThmA.Fill.Dc_access_two
+public import PrimePairNB.ThmA.Fill.Gnat_spec
+public import PrimePairNB.ThmA.Fill.Pv_spec
+public import PrimePairNB.ThmA.Fill.analyticAt_N1A
+public import PrimePairNB.ThmA.Fill.analyticOn_Dc
+public import PrimePairNB.ThmA.Fill.cutDisc_facts
+public import PrimePairNB.ThmA.Fill.decomp_exists
+public import PrimePairNB.ThmA.Fill.exists_good_discs
 
 /-!
 # `Gnat_access` (the access lemma for `G^♮`)
@@ -25,6 +27,8 @@ the `+` side to a ball about `s₀` (`G_access_parts`), in three cases:
 
 Then `Gp = (2F_N - F_D + H̃_b)/Γ` on a cut disc inside `σ > 2b`, and `Gp = Gb b = G^♮` on `V⁺`.
 -/
+
+public section
 
 noncomputable section
 

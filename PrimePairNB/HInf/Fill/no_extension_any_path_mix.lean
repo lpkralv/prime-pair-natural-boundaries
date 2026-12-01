@@ -1,6 +1,10 @@
-import PrimePairNB.HInf.MixBoundaryProof
-import PrimePairNB.HInf.MixFollowCommon
-import PrimePairNB.HInf.MixNonvacuity
+module
+
+public import PrimePairNB.HInf.MixBoundaryProof
+public import PrimePairNB.HInf.MixFollowCommon
+public import PrimePairNB.HInf.MixNonvacuity
+
+public section
 
 noncomputable section
 

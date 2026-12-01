@@ -1,12 +1,16 @@
-import PrimePairNB.HInf.Fill.isPinchKernel_S
-import PrimePairNB.HInf.Fill.Xc_analyticOn
-import PrimePairNB.HInf.Fill.Jv_analyticOn
+module
+
+public import PrimePairNB.HInf.Fill.isPinchKernel_S
+public import PrimePairNB.HInf.Fill.Xc_analyticOn
+public import PrimePairNB.HInf.Fill.Jv_analyticOn
 
 /-!
 # `deriv_Xc_S`
 
 Differentiate the finite sum at `x`: each term gives `kS a (a + b) = ½ K((a - b + 3)/4)`, and `c(a) c(b) = R_a R_b`.
 -/
+
+public section
 
 noncomputable section
 

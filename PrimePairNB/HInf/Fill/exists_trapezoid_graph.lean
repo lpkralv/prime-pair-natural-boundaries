@@ -1,8 +1,12 @@
-import PrimePairNB.HInf.Defs
-import PrimePairNB.HInf.Fill.graphInt_line
-import PrimePairNB.HInf.Fill.differentiableOn_graphInt
-import Mathlib.Analysis.Calculus.BumpFunction.FiniteDimension
-import Mathlib.Analysis.Calculus.Deriv.Support
+module
+
+public import PrimePairNB.HInf.Defs
+public import PrimePairNB.HInf.Fill.graphInt_line
+public import PrimePairNB.HInf.Fill.differentiableOn_graphInt
+public import Mathlib.Analysis.Calculus.BumpFunction.FiniteDimension
+public import Mathlib.Analysis.Calculus.Deriv.Support
+
+public section
 
 noncomputable section
 

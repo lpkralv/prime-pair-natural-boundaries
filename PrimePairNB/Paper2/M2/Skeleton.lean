@@ -1,5 +1,7 @@
-import PrimePairNB.Paper2.M2.Lambda
-import PrimePairNB.Paper2.M2.Fill.Binf_eq_half_of_Hinf
+module
+
+public import PrimePairNB.Paper2.M2.Lambda
+public import PrimePairNB.Paper2.M2.Fill.Binf_eq_half_of_Hinf
 
 /-!
 # Targets for the boundary theorem for `T` (Paper, Theorem 1.1)
@@ -25,6 +27,8 @@ meromorphic function is a simple pole (`HasResidue.meromorphicOrderAt_eq_neg_one
 Of the hypotheses, `lem_far` and `lem_far_abs` use (Z6) (Stirling on `[1 - B, B]`); `thm_boundary` carries (Z6)
 through them.
 -/
+
+public section
 
 noncomputable section
 

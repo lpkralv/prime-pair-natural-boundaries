@@ -1,5 +1,7 @@
-import PrimePairNB.ThmA.G18_LocalAccess
-import PrimePairNB.ThmA.Fill.CCommon
+module
+
+public import PrimePairNB.ThmA.G18_LocalAccess
+public import PrimePairNB.ThmA.Fill.CCommon
 
 /-!
 # `cauchyEnd` (Cauchy-kernel endpoint singularity)
@@ -8,6 +10,8 @@ import PrimePairNB.ThmA.Fill.CCommon
 `Q(ε,u) = ∫_0^1 f'(-ε + τ(u+ε)) dτ = (f(u) - f(-ε))/(u+ε)`, jointly continuous and holomorphic in
 `ε` (`GroupC.differentiableOn_int_segR` with `φ(ε,w) = f'(w)`).
 -/
+
+public section
 
 noncomputable section
 

@@ -1,6 +1,10 @@
-import PrimePairNB.Paper2.M4b.MB
-import PrimePairNB.Paper2.M4b.Fill.ACommon
-import PrimePairNB.Paper2.M4b.Fill.rising_summable_eq
+module
+
+public import PrimePairNB.Paper2.M4b.MB
+public import PrimePairNB.Paper2.M4b.Fill.ACommon
+public import PrimePairNB.Paper2.M4b.Fill.rising_summable_eq
+
+public section
 
 noncomputable section
 open Complex Filter Topology Set Metric ComplexConjugate MeasureTheory Asymptotics

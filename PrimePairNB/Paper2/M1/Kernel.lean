@@ -1,4 +1,6 @@
-import PrimePairNB.Paper2.M1.BNumbers
+module
+
+public import PrimePairNB.Paper2.M1.BNumbers
 
 /-!
 # The Mellin–Barnes kernel
@@ -14,6 +16,8 @@ development (`TIdentity/G9d_MellinInversion.lean`) is a worked example of the in
 `one_add_cpow_neg_eq_verticalIntegral'`, `T_eq_verticalIntegral'_KerS` are proved in
 `Fill/<name>.lean`.
 -/
+
+public section
 
 noncomputable section
 

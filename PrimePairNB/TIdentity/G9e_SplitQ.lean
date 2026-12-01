@@ -1,10 +1,14 @@
-import PrimePairNB.TIdentity.G9b_MellinFw
+module
+
+public import PrimePairNB.TIdentity.G9b_MellinFw
 
 /-!
 # `Γ(z)Q(z) = 1/(z-1) + m₁(z) + e₁(z)` on `Re z > 1`
 
 Uses `mellin_Fw`.
 -/
+
+public section
 
 noncomputable section
 

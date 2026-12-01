@@ -1,7 +1,11 @@
-import PrimePairNB.HInf.Fill.arcInt_primitive
+module
+
+public import PrimePairNB.HInf.Fill.arcInt_primitive
 
 /-! The `E₁ E₂` term of `arc_model`, including independence of the arc.
 Only general, already proved `ThmA` integration lemmas are used. -/
+
+public section
 
 noncomputable section
 open Complex Filter Topology Set Metric MeasureTheory

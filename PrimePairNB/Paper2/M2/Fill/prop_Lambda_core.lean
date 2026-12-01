@@ -1,10 +1,14 @@
-import PrimePairNB.Paper2.M2.Far
-import PrimePairNB.Paper2.M2.Fill.SH_finite_ncard_le
-import PrimePairNB.Paper2.M2.Fill.nearBad_finite_ncard_le
-import PrimePairNB.Paper2.M2.Fill.pairSum_ne_zero_of_not_nearBad
-import PrimePairNB.Paper2.M2.Fill.eventually_nearBad_small
+module
+
+public import PrimePairNB.Paper2.M2.Far
+public import PrimePairNB.Paper2.M2.Fill.SH_finite_ncard_le
+public import PrimePairNB.Paper2.M2.Fill.nearBad_finite_ncard_le
+public import PrimePairNB.Paper2.M2.Fill.pairSum_ne_zero_of_not_nearBad
+public import PrimePairNB.Paper2.M2.Fill.eventually_nearBad_small
 
 /-! `prop_Lambda_core` (`Lambda.lean`). -/
+
+public section
 
 noncomputable section
 

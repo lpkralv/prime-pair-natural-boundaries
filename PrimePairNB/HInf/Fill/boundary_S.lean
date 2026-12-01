@@ -1,8 +1,10 @@
-import PrimePairNB.HInf.Fill.boundary_G
-import PrimePairNB.HInf.Fill.germFam_of_admissible_S
-import PrimePairNB.HInf.Fill.admS_transfer
-import PrimePairNB.HInf.Fill.deriv_Xc_S
-import PrimePairNB.HInf.Fill.prop71_S
+module
+
+public import PrimePairNB.HInf.Fill.boundary_G
+public import PrimePairNB.HInf.Fill.germFam_of_admissible_S
+public import PrimePairNB.HInf.Fill.admS_transfer
+public import PrimePairNB.HInf.Fill.deriv_Xc_S
+public import PrimePairNB.HInf.Fill.prop71_S
 
 /-!
 # `boundary_S`
@@ -14,6 +16,8 @@ puts it in `𝔊`, and `not_analytic_of_germFam` applies.
 
 The helpers on `AdmS` here are used by the other `S` files of this group.
 -/
+
+public section
 
 noncomputable section
 

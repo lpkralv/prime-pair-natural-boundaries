@@ -1,4 +1,6 @@
-import PrimePairNB.Paper2.M1.Kernel
+module
+
+public import PrimePairNB.Paper2.M1.Kernel
 
 /-!
 # Fill: `verticalIntegral'_eq_add_sum_of_simplePoles`
@@ -18,6 +20,8 @@ Two steps.
 
 Poles sharing a real part need no care: no line is ever placed between them.
 -/
+
+public section
 
 noncomputable section
 

@@ -1,7 +1,11 @@
-import PrimePairNB.HInf.Fill.arc_model_pinch_complete
-import PrimePairNB.HInf.Fill.arc_model_regular
+module
+
+public import PrimePairNB.HInf.Fill.arc_model_pinch_complete
+public import PrimePairNB.HInf.Fill.arc_model_regular
 
 /-! The four-term local arc model. The statement below is copied from `HInf.Local`. -/
+
+public section
 noncomputable section
 open Complex Filter Topology Set Metric MeasureTheory
 open scoped Interval

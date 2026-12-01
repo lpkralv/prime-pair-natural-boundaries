@@ -1,6 +1,8 @@
-import PrimePairNB.Defs
-import PrimeNumberTheoremAnd.Consequences
-import PrimeNumberTheoremAnd.Mathlib.NumberTheory.LSeries.RiemannZetaHadamard
+module
+
+public import PrimePairNB.Defs
+public import PrimeNumberTheoremAnd.Consequences
+public import PrimeNumberTheoremAnd.Mathlib.NumberTheory.LSeries.RiemannZetaHadamard
 
 /-!
 # The density lemma: the points `ρ/n` are dense on the imaginary axis
@@ -22,6 +24,8 @@ Route.
    `p ∈ (|γ|/(|y|+η), |γ|/(|y|-η))`; then `|γ/p - y| < η` and `β/p < 1/p`. For `y = 0` fix one zero
    and let `p` run over large primes. In both cases `p` is unbounded, so the set is infinite.
 -/
+
+public section
 
 noncomputable section
 
@@ -93,7 +97,7 @@ lemma riemannXi_eq_zero_of_divisor_ne_zero {z : ℂ}
 lemma norm_weierstrassFactor_one_le (u : ℂ) :
     ‖weierstrassFactor 1 u‖ ≤ Real.exp (2 * ‖u‖) := by
   have hpl : partialLogSum 1 u = u := by
-    simp [partialLogSum, logTaylor, Finset.sum_range_succ]
+    simp [partialLogSum_eq_sum]
   rw [weierstrassFactor_def, hpl, norm_mul, Complex.norm_exp]
   have h1 : ‖1 - u‖ ≤ Real.exp ‖u‖ := by
     calc ‖1 - u‖ ≤ ‖(1 : ℂ)‖ + ‖u‖ := norm_sub_le _ _

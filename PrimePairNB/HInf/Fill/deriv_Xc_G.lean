@@ -1,12 +1,16 @@
-import PrimePairNB.HInf.Fill.isPinchKernel_G
-import PrimePairNB.HInf.Fill.Xc_analyticOn
-import PrimePairNB.HInf.Fill.Jv_analyticOn
+module
+
+public import PrimePairNB.HInf.Fill.isPinchKernel_G
+public import PrimePairNB.HInf.Fill.Xc_analyticOn
+public import PrimePairNB.HInf.Fill.Jv_analyticOn
 
 /-!
 # `deriv_Xc_G`
 
 Differentiate the finite sum at `x`: each term gives `kerG a (a + b) = B(a, b)`, and `c(a) c(b) = R_a R_b`.
 -/
+
+public section
 
 noncomputable section
 

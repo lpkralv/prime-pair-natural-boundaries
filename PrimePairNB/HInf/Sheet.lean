@@ -1,15 +1,19 @@
-import PrimePairNB.HInf.Kernels
-import PrimePairNB.HInf.Separating
-import PrimePairNB.HInf.Fill.Dth_analyticOn
-import PrimePairNB.HInf.Fill.Dth_eq
-import PrimePairNB.HInf.Fill.graphInt_eq_of_separating
-import PrimePairNB.HInf.Fill.norm_pairIntegrand_le
+module
+
+public import PrimePairNB.HInf.Kernels
+public import PrimePairNB.HInf.Separating
+public import PrimePairNB.HInf.Fill.Dth_analyticOn
+public import PrimePairNB.HInf.Fill.Dth_eq
+public import PrimePairNB.HInf.Fill.graphInt_eq_of_separating
+public import PrimePairNB.HInf.Fill.norm_pairIntegrand_le
 
 /-!
 # HInf: the principal sheets `D^θ`
 
 `D^θ(v)` is independent of the separating graph used, is holomorphic on `Ω_θ`, and equals `D` on `2 < Re v < 3`.
 -/
+
+public section
 
 noncomputable section
 

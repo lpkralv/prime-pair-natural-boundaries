@@ -1,4 +1,6 @@
-import PrimePairNB.Defs
+module
+
+public import PrimePairNB.Defs
 
 /-!
 # The pole set `Σ` of `Q` under RH
@@ -13,6 +15,8 @@ Under RH:
   analytic and not identically zero on the connected open set `ℂ ∖ {1}`
   (Mathlib's `AnalyticOnNhd.preimage_zero_mem_codiscreteWithin`).
 -/
+
+public section
 
 noncomputable section
 

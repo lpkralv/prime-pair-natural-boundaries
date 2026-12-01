@@ -1,4 +1,6 @@
-import PrimePairNB.Paper2.M1.Kernel
+module
+
+public import PrimePairNB.Paper2.M1.Kernel
 
 /-!
 # `differentiableOn_verticalIntegral'`
@@ -9,6 +11,8 @@ version `ThmA/Fill/differentiableOn_intervalIntegral_of_continuousOn.lean`. Fix 
 radius `R/2` bounds `‖∂ₛ F(s, c + iy)‖ ≤ g(y)/(R/2)` for `s ∈ ball s₀ (R/2)`; the derivative is ae-strongly
 measurable in `y` as a pointwise limit of difference quotients, each continuous in `y`.
 -/
+
+public section
 
 noncomputable section
 

@@ -1,8 +1,10 @@
-import PrimePairNB.HInf.Fill.every_path_S
-import PrimePairNB.HInf.Fill.exists_admS
-import PrimePairNB.HInf.Fill.Dth_eq
-import PrimePairNB.HInf.Fill.Dth_analyticOn
-import PrimePairNB.HInf.Fill.isPinchKernel_S
+module
+
+public import PrimePairNB.HInf.Fill.every_path_S
+public import PrimePairNB.HInf.Fill.exists_admS
+public import PrimePairNB.HInf.Fill.Dth_eq
+public import PrimePairNB.HInf.Fill.Dth_analyticOn
+public import PrimePairNB.HInf.Fill.isPinchKernel_S
 
 /-!
 # HInf: admissible germs of `S` exist at every point of `{σ > 0} ∖ catS`
@@ -22,6 +24,8 @@ to `s₁`, and its germ at `s₁` is admissible.
 
 Without `(H_∞)` the same argument gives the points with `2B_∞ < Re(2s + 1)` (`exists_admS_of_two_Binf_lt`).
 -/
+
+public section
 
 noncomputable section
 
@@ -53,7 +57,7 @@ theorem exists_slope_not_mem_cuts {v : ℂ} (hv : v ∉ Pinch) : ∃ κ : ℝ, v
   exact ⟨x, hx, Fill.slope_eq hne (by rw [hvx]; ring)⟩
 
 /-- The function used below: `D^κ(2s + 1)` on `Re(2s + 1) < 5/2`, `S` elsewhere. -/
-def sheetS (κ : ℝ) (s : ℂ) : ℂ := if (2 * s + 1).re < 5 / 2 then Dth kS κ (2 * s + 1) else Sser s
+@[expose] def sheetS (κ : ℝ) (s : ℂ) : ℂ := if (2 * s + 1).re < 5 / 2 then Dth kS κ (2 * s + 1) else Sser s
 
 lemma re_two_mul_add_one (s : ℂ) : (2 * s + 1).re = 2 * s.re + 1 := by
   simp

@@ -1,12 +1,16 @@
-import PrimePairNB.Paper2.M1.Kernel
-import PrimePairNB.Paper2.M1.Fill.BCommon
-import PrimePairNB.Paper2.M1.Fill.half_le_Binf
-import PrimePairNB.Paper2.M1.Fill.norm_negLogDerivZeta_le_strip
-import PrimePairNB.Paper2.M1.Fill.norm_sigmaTail_two_le
-import PrimePairNB.Paper2.M1.Fill.not_mem_poleSetQ_of_goodHeight
+module
+
+public import PrimePairNB.Paper2.M1.Kernel
+public import PrimePairNB.Paper2.M1.Fill.BCommon
+public import PrimePairNB.Paper2.M1.Fill.half_le_Binf
+public import PrimePairNB.Paper2.M1.Fill.norm_negLogDerivZeta_le_strip
+public import PrimePairNB.Paper2.M1.Fill.norm_sigmaTail_two_le
+public import PrimePairNB.Paper2.M1.Fill.not_mem_poleSetQ_of_goodHeight
 
 /-! `norm_Qcont_le_growth`. `Qcont = A + ∑_{k ≥ 2} μ(k) A(k ·)`; the strip bound
 for `A` on `Re w ≤ 2`, `‖A(w)‖ ≤ vmConst` on `Re w ≥ 2`, the bounded tail, and `log |Im w| ≥ log 2 > 0`. -/
+
+public section
 
 noncomputable section
 

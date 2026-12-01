@@ -1,7 +1,11 @@
-import PrimePairNB.HInf.Fill.arcInt_primitive
-import Mathlib.Analysis.Complex.Convex
+module
+
+public import PrimePairNB.HInf.Fill.arcInt_primitive
+public import Mathlib.Analysis.Complex.Convex
 
 /-! Primitive and polygon deformation for the one-log terms of `arc_model`. -/
+
+public section
 
 noncomputable section
 open Complex Filter Topology Set Metric MeasureTheory

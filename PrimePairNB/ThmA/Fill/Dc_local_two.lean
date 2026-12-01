@@ -1,7 +1,11 @@
-import PrimePairNB.ThmA.G18_LocalAccess
-import PrimePairNB.ThmA.Fill.FCommon
-import PrimePairNB.ThmA.Fill.Dc_eq_diag
-import PrimePairNB.ThmA.Fill.cauchyEnd
+module
+
+public import PrimePairNB.ThmA.G18_LocalAccess
+public import PrimePairNB.ThmA.Fill.FCommon
+public import PrimePairNB.ThmA.Fill.Dc_eq_diag
+public import PrimePairNB.ThmA.Fill.cauchyEnd
+
+public section
 
 noncomputable section
 set_option pp.proofs false

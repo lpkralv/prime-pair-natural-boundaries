@@ -1,6 +1,10 @@
-import PrimePairNB.Paper2.M4b.Fill.ACommon
-import PrimePairNB.Paper2.M4b.Fill.mellinInv_kMB
-import PrimePairNB.Paper2.M4b.Fill.tsum_eq_verticalIntegral'_of_mellin
+module
+
+public import PrimePairNB.Paper2.M4b.Fill.ACommon
+public import PrimePairNB.Paper2.M4b.Fill.mellinInv_kMB
+public import PrimePairNB.Paper2.M4b.Fill.tsum_eq_verticalIntegral'_of_mellin
+
+public section
 
 noncomputable section
 open Complex Filter Topology Set Metric ComplexConjugate MeasureTheory Asymptotics

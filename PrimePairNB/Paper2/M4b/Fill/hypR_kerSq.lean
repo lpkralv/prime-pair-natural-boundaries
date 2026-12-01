@@ -1,9 +1,13 @@
-import PrimePairNB.Paper2.M4b.Rising
-import PrimePairNB.Paper2.M4b.Fill.DCommon
-import PrimePairNB.Paper2.M4b.Fill.kerS_basic
-import PrimePairNB.Paper2.M4b.Fill.hypR_kerG_WG
-import PrimePairNB.Paper2.M4b.Fill.hypR_kerG_WT
-import PrimePairNB.Paper2.M4b.Fill.E1Common
+module
+
+public import PrimePairNB.Paper2.M4b.Rising
+public import PrimePairNB.Paper2.M4b.Fill.DCommon
+public import PrimePairNB.Paper2.M4b.Fill.kerS_basic
+public import PrimePairNB.Paper2.M4b.Fill.hypR_kerG_WG
+public import PrimePairNB.Paper2.M4b.Fill.hypR_kerG_WT
+public import PrimePairNB.Paper2.M4b.Fill.E1Common
+
+public section
 
 noncomputable section
 open Complex Filter Topology Set MeasureTheory

@@ -1,5 +1,7 @@
-import PrimePairNB.ThmA.G15_Kernel
-import PrimePairNB.ThmA.Fill.differentiableOn_intervalIntegral_of_continuousOn
+module
+
+public import PrimePairNB.ThmA.G15_Kernel
+public import PrimePairNB.ThmA.Fill.differentiableOn_intervalIntegral_of_continuousOn
 
 /-!
 # shared facts about `L(t) = ∫_𝒮 Γ(x) t^{-x} dx` and `Y`
@@ -14,6 +16,8 @@ Throughout `x_u = 1 - u v`, `u ∈ [0, 1-b]`, `Re x_u = 1 - u ∈ [b, 1]`.
 * `integral_Lf_cpow`: `∫_0^1 L(t) t^{z-1} dt = Y(z)` for `Re z > 1`.
 * `analyticOnNhd_Yf`: `Y` is holomorphic off `𝒮`.
 -/
+
+public section
 
 noncomputable section
 

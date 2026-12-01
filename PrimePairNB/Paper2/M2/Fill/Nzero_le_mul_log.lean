@@ -1,6 +1,10 @@
-import PrimePairNB.Paper2.M2.Fill.BCommon
+module
+
+public import PrimePairNB.Paper2.M2.Fill.BCommon
 
 /-! `Nzero_le_mul_log` (`Single.lean`). The proof is `Nzero_le_mul_logB` in `Fill/BCommon.lean`. -/
+
+public section
 
 noncomputable section
 

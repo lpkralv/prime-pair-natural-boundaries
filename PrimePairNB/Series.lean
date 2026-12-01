@@ -1,4 +1,6 @@
-import PrimePairNB.Defs
+module
+
+public import PrimePairNB.Defs
 
 /-!
 # The series `P` and `Q` on `Re z > 1`
@@ -19,6 +21,8 @@ summed once with `p` outermost (the inner double sum is `∑_N p^{-Nz} ∑_{d �
 prime powers `p^{j+1}`, `tsum_eq_tsum_primes_pow`).
 -/
 
+public section
+
 noncomputable section
 
 open Complex Filter Topology Set ArithmeticFunction LSeries
@@ -29,7 +33,7 @@ namespace GoldbachBoundaries
 /-! ## 1. `P`, `Q` as L-series; summability, holomorphy, `P' = -Q` -/
 
 /-- The indicator function of the primes, as an `ℕ → ℂ` coefficient sequence. -/
-def primeInd (n : ℕ) : ℂ := if n.Prime then 1 else 0
+@[expose] def primeInd (n : ℕ) : ℂ := if n.Prime then 1 else 0
 
 lemma term_primeInd_prime (z : ℂ) (p : Nat.Primes) :
     term primeInd z p = ((p : ℕ) : ℂ) ^ (-z) := by

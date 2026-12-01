@@ -1,4 +1,6 @@
-import PrimePairNB.HInf.Defs
+module
+
+public import PrimePairNB.HInf.Defs
 
 /-!
 # `isPinchKernel_G`
@@ -6,6 +8,8 @@ import PrimePairNB.HInf.Defs
 (K1) is `M4b.kerG_H2a`. (K3) is `M4b.hypR_kerG_WG` on `2 < Re v < 3`. (K2) is direct from (Z6), with `x` running up to
 `Re v - ε₀` for each `v`; a bound only for `x ≤ x₂` with a fixed `x₂ < Re v` would not do.
 -/
+
+public section
 
 noncomputable section
 

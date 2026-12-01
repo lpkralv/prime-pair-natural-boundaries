@@ -1,4 +1,8 @@
-import PrimePairNB.HInf.Fill.norm_KS_le
+module
+
+public import PrimePairNB.HInf.Fill.norm_KS_le
+
+public section
 
 noncomputable section
 open Complex Filter Topology Set Metric MeasureTheory

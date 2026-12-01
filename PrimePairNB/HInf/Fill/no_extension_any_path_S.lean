@@ -1,4 +1,6 @@
-import PrimePairNB.HInf.Fill.every_path_S
+module
+
+public import PrimePairNB.HInf.Fill.every_path_S
 
 /-!
 # `no_extension_any_path_S`
@@ -6,6 +8,8 @@ import PrimePairNB.HInf.Fill.every_path_S
 As `no_extension_any_path_G`: the end point is moved, inside the disc of holomorphy of the terminal germ, to a point off
 `catS`; `pathGoodS_all` makes the germ admissible there, and `boundary_S` applies.
 -/
+
+public section
 
 noncomputable section
 

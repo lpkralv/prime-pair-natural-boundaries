@@ -1,7 +1,11 @@
-import PrimePairNB.HInf.SqFollowTransport
-import PrimePairNB.HInf.MixFollowCommon
+module
+
+public import PrimePairNB.HInf.SqFollowTransport
+public import PrimePairNB.HInf.MixFollowCommon
 
 /-! Continuation and near-line non-vacuity for the prime-square series. -/
+
+public section
 noncomputable section
 open Complex Filter Topology Set Metric
 open GoldbachBoundaries GoldbachBoundaries.Paper2 GoldbachBoundaries.HInf.Fill

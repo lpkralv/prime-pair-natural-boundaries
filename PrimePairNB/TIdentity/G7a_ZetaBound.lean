@@ -1,5 +1,7 @@
-import PrimePairNB.TIdentity.Basic
-import PrimeNumberTheoremAnd.Mathlib.NumberTheory.LSeries.RiemannZetaAbelContinuation
+module
+
+public import PrimePairNB.TIdentity.Basic
+public import PrimeNumberTheoremAnd.Mathlib.NumberTheory.LSeries.RiemannZetaAbelContinuation
 
 /-!
 # `ζ(σ + it) = O(|t|)` on `σ ≥ 1/2`, `|t| ≥ 2`
@@ -11,6 +13,8 @@ Uses PNT+'s Abel-summation continuation (`riemannZeta_eq_zetaAbelContinuationFor
 `1/‖s-1‖ ≤ 1/2` and `‖s‖/Re s ≤ (Re s + |Im s|)/Re s ≤ 1 + 2|Im s|`, so
 `‖ζ s‖ ≤ 5/2 + 2|Im s| ≤ 4 |Im s|`.
 -/
+
+public section
 
 noncomputable section
 

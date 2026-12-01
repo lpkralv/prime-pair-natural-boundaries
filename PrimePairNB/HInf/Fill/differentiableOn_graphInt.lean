@@ -1,5 +1,9 @@
-import PrimePairNB.HInf.Defs
-import PrimePairNB.HInf.Fill.graphInt_line
+module
+
+public import PrimePairNB.HInf.Defs
+public import PrimePairNB.HInf.Fill.graphInt_line
+
+public section
 
 noncomputable section
 
@@ -113,7 +117,7 @@ theorem differentiableOn_graphInt {κ : ℝ} (Γ : SlantGraph κ) {W : Set ℂ} 
           gcongr
           exact (hL h hh).trans (le_max_left _ _)
   have hvmeas : AEStronglyMeasurable V volume := by
-    exact aestronglyMeasurable_const.piecewise Γ.brk.finite_toSet.measurableSet
+    exact aestronglyMeasurable_const.piecewise Γ.brk.finite_toSet.measurableSet.nullMeasurableSet
       (graph_velocity_measurable Γ).restrict
   have hmain : DifferentiableOn ℂ
       (fun v => ∫ h : ℝ, F v (Γ.pt h) * V h) W := by

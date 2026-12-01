@@ -1,11 +1,15 @@
-import PrimePairNB.TIdentity.Basic
-import Mathlib.Analysis.MellinTransform
+module
+
+public import PrimePairNB.TIdentity.Basic
+public import Mathlib.Analysis.MellinTransform
 
 /-!
 # holomorphy of a Mellin integral over `(0, 1]`
 
 Via `mellin_differentiableAt_of_isBigO_rpow` applied to the indicator of `(0, 1]`.
 -/
+
+public section
 
 noncomputable section
 

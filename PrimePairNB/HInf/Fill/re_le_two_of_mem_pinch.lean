@@ -1,6 +1,10 @@
-import PrimePairNB.HInf.Defs
+module
+
+public import PrimePairNB.HInf.Defs
 
 /-! Proofs of `re_le_two_of_mem_pinch`, `VInf_eq_of_Hinf`, `mem_Om_of_two_lt`. -/
+
+public section
 
 noncomputable section
 

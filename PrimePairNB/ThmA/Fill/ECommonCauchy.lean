@@ -1,4 +1,6 @@
-import PrimePairNB.ThmA.G15_Kernel
+module
+
+public import PrimePairNB.ThmA.G15_Kernel
 
 /-!
 # `∫_𝒮 dx/(z-x)` on vertical lines
@@ -16,6 +18,8 @@ Throughout `v = slantDir κ`, `x_u = 1 - u v`, and `cauchy_g κ t u z = Γ(z) t^
   product `|Γ(b+iy)| t^{-b} √(1+|κ|) |η|^{-1/2} · s^{-1/2}` of two integrable functions.
 -/
 
+public section
+
 noncomputable section
 
 open Complex Filter Topology Set Metric MeasureTheory
@@ -26,7 +30,7 @@ namespace GoldbachBoundaries.ThmA
 namespace GroupE
 
 /-- `Γ(z) t^{-z} / (z - x_u)` with `x_u = 1 - u v`. -/
-def cauchy_g (κ t u : ℝ) (z : ℂ) : ℂ :=
+@[expose] def cauchy_g (κ t u : ℝ) (z : ℂ) : ℂ :=
   Gamma z * (t : ℂ) ^ (-z) / (z - 1 + (u : ℂ) * slantDir κ)
 
 theorem cauchy_Gamma_CauchyS_eq (κ : ℝ) {b : ℝ} (hb : b ≤ 1) (t : ℝ) (z : ℂ) :

@@ -1,5 +1,7 @@
-import PrimePairNB.ThmA.G20_Branches
-import PrimePairNB.ThmA.Fill.slitDisc_facts
+module
+
+public import PrimePairNB.ThmA.G20_Branches
+public import PrimePairNB.ThmA.Fill.slitDisc_facts
 
 /-!
 # `no_analytic_across_log`
@@ -10,6 +12,8 @@ as `deriv X₀ α ≠ 0`). At `x`, `F` is continuous, but along `x + iηv`, `η 
 tends to `X₀(x)·Log(-t) + H(x)` resp. `X₀(x)·(log t - iπ) + H(x)`, whose imaginary parts of the
 logarithms are `π` and `-π`.
 -/
+
+public section
 
 noncomputable section
 

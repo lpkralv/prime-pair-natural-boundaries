@@ -1,17 +1,21 @@
-import PrimePairNB.HInf.Fill.Dth_eq
-import PrimePairNB.HInf.Fill.finite_inter_pinch
-import PrimePairNB.HInf.Fill.local_model_sheet
-import PrimePairNB.HInf.Fill.exists_separating_iff
-import PrimePairNB.HInf.Fill.isSeparating_eventually
-import PrimePairNB.HInf.Fill.differentiableOn_graphInt
-import PrimePairNB.HInf.Fill.isSeparating_line
-import PrimePairNB.HInf.Fill.graphInt_line
-import PrimePairNB.HInf.Fill.hasDerivAt_Pth
-import PrimePairNB.HInf.Fill.interpPt_mem_of_separating
-import PrimePairNB.HInf.Fill.re_le_two_of_mem_pinch
+module
+
+public import PrimePairNB.HInf.Fill.Dth_eq
+public import PrimePairNB.HInf.Fill.finite_inter_pinch
+public import PrimePairNB.HInf.Fill.local_model_sheet
+public import PrimePairNB.HInf.Fill.exists_separating_iff
+public import PrimePairNB.HInf.Fill.isSeparating_eventually
+public import PrimePairNB.HInf.Fill.differentiableOn_graphInt
+public import PrimePairNB.HInf.Fill.isSeparating_line
+public import PrimePairNB.HInf.Fill.graphInt_line
+public import PrimePairNB.HInf.Fill.hasDerivAt_Pth
+public import PrimePairNB.HInf.Fill.interpPt_mem_of_separating
+public import PrimePairNB.HInf.Fill.re_le_two_of_mem_pinch
 
 /-! The common eastward segment lies in both endpoint domains: a cut crossing
 it would give a cut through the initial point at an intermediate slope. -/
+
+public section
 
 noncomputable section
 

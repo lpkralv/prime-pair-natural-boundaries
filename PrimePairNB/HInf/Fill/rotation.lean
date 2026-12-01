@@ -1,8 +1,12 @@
-import PrimePairNB.HInf.Fill.jump_line
-import PrimePairNB.HInf.Fill.germ_const
+module
+
+public import PrimePairNB.HInf.Fill.jump_line
+public import PrimePairNB.HInf.Fill.germ_const
 
 /-! Finite induction over the catalogue points in the sector, using the
 the one-line jump and slope constancy proved in this folder. -/
+
+public section
 
 noncomputable section
 

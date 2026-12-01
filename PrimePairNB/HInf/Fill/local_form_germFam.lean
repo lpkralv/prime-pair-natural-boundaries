@@ -1,7 +1,9 @@
-import PrimePairNB.HInf.Fill.germFam_slope
-import PrimePairNB.HInf.Fill.Xc_analyticOn
-import PrimePairNB.HInf.Fill.finite_inter_pinch
-import PrimePairNB.HInf.Fill.local_model
+module
+
+public import PrimePairNB.HInf.Fill.germFam_slope
+public import PrimePairNB.HInf.Fill.Xc_analyticOn
+public import PrimePairNB.HInf.Fill.finite_inter_pinch
+public import PrimePairNB.HInf.Fill.local_model
 
 /-!
 # `local_form_germFam`
@@ -9,6 +11,8 @@ import PrimePairNB.HInf.Fill.local_model
 `local_model` (statement in `Local.lean`) at the slope `κ`, and `germFam_slope` to write every member of the family
 at that slope, so the `Log` term carries the same `X_x` on every branch.
 -/
+
+public section
 
 noncomputable section
 

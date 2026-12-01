@@ -1,4 +1,6 @@
-import PrimePairNB.Defs
+module
+
+public import PrimePairNB.Defs
 
 /-!
 # API for `HasResidue`
@@ -12,6 +14,8 @@ is non-zero).
 
 Every statement looks only at punctured neighbourhoods, so values at the pole (junk) never matter.
 -/
+
+public section
 
 noncomputable section
 

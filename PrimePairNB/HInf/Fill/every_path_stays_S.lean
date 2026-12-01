@@ -1,10 +1,14 @@
-import PrimePairNB.HInf.Fill.every_path_S
+module
+
+public import PrimePairNB.HInf.Fill.every_path_S
 
 /-!
 # `every_path_stays_S`
 
 The invariant `pathGoodS_all` has `γ t` in `σ > 0` at every time.
 -/
+
+public section
 
 noncomputable section
 

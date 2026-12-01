@@ -1,6 +1,10 @@
-import PrimePairNB.Paper2.M1.Fill.E2Common
-import PrimePairNB.Paper2.M1.Fill.IcQ_congr
-import PrimePairNB.Paper2.M1.Fill.isQCont_eventuallyEq
+module
+
+public import PrimePairNB.Paper2.M1.Fill.E2Common
+public import PrimePairNB.Paper2.M1.Fill.IcQ_congr
+public import PrimePairNB.Paper2.M1.Fill.isQCont_eventuallyEq
+
+public section
 
 noncomputable section
 open Complex Filter Topology Set Metric ComplexConjugate MeasureTheory

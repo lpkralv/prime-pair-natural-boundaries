@@ -1,18 +1,20 @@
-import PrimePairNB.HInf.Branches
-import PrimePairNB.HInf.Arith
-import PrimePairNB.HInf.Fill.boundary_G
-import PrimePairNB.HInf.Fill.boundary_S
-import PrimePairNB.HInf.Fill.cor_domain_G
-import PrimePairNB.HInf.Fill.cor_domain_S
-import PrimePairNB.HInf.Fill.every_path_G
-import PrimePairNB.HInf.Fill.every_path_S
-import PrimePairNB.HInf.Fill.every_path_stays_G
-import PrimePairNB.HInf.Fill.every_path_stays_S
-import PrimePairNB.HInf.Fill.no_extension_any_path_G
-import PrimePairNB.HInf.Fill.no_extension_any_path_S
-import PrimePairNB.HInf.Fill.no_extension_any_path_Sq
-import PrimePairNB.HInf.Fill.no_extension_any_path_mix
-import PrimePairNB.HInf.Fill.not_analytic_of_germFam
+module
+
+public import PrimePairNB.HInf.Branches
+public import PrimePairNB.HInf.Arith
+public import PrimePairNB.HInf.Fill.boundary_G
+public import PrimePairNB.HInf.Fill.boundary_S
+public import PrimePairNB.HInf.Fill.cor_domain_G
+public import PrimePairNB.HInf.Fill.cor_domain_S
+public import PrimePairNB.HInf.Fill.every_path_G
+public import PrimePairNB.HInf.Fill.every_path_S
+public import PrimePairNB.HInf.Fill.every_path_stays_G
+public import PrimePairNB.HInf.Fill.every_path_stays_S
+public import PrimePairNB.HInf.Fill.no_extension_any_path_G
+public import PrimePairNB.HInf.Fill.no_extension_any_path_S
+public import PrimePairNB.HInf.Fill.no_extension_any_path_Sq
+public import PrimePairNB.HInf.Fill.no_extension_any_path_mix
+public import PrimePairNB.HInf.Fill.not_analytic_of_germFam
 
 /-!
 # HInf: the natural boundary
@@ -24,6 +26,8 @@ Reuse: `ThmA.no_analytic_across_log` (in `v`, where `Re x > 1`), `ThmA.exists_pa
 `ThmA.exists_meromorphic_update`, `ThmA.isTerminalGerm_trans_proof`, `ThmA.exists_component_reaching_line`,
 `ThmA.exists_firstExit`, `ThmA.isTerminalGerm_restrict`.
 -/
+
+public section
 
 noncomputable section
 

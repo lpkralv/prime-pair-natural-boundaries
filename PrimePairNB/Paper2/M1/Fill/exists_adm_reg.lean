@@ -1,5 +1,9 @@
-import PrimePairNB.Paper2.M1.Fill.E2Common
-import PrimePairNB.Paper2.M1.Fill.Fdelta_spec
+module
+
+public import PrimePairNB.Paper2.M1.Fill.E2Common
+public import PrimePairNB.Paper2.M1.Fill.Fdelta_spec
+
+public section
 
 noncomputable section
 open Complex Filter Topology Set Metric ComplexConjugate MeasureTheory

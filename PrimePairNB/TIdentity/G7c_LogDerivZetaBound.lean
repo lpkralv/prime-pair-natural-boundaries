@@ -1,5 +1,7 @@
-import PrimePairNB.TIdentity.G7a_ZetaBound
-import PrimePairNB.TIdentity.G7b_LogDerivBound
+module
+
+public import PrimePairNB.TIdentity.G7a_ZetaBound
+public import PrimePairNB.TIdentity.G7b_LogDerivBound
 
 /-!
 # under RH, `ζ'/ζ(x + iy) ≪_ε log |y|` on `x ≥ 1/2 + ε`, `|y| ≥ 4`
@@ -14,6 +16,8 @@ Proof. Put `ε' = min ε (1/2)`.
   PNT+ `StrongPNT.lean`, `ZetaFixedLowerBound`, Apache-2.0). With `M = 5|y|/c₀ + 2`,
   `log M ≤ log(5/c₀ + 2) + log |y|`, and the bound is `16 log M R²/(R-r)³ ≤ 128 log M / ε'³`.
 -/
+
+public section
 
 noncomputable section
 

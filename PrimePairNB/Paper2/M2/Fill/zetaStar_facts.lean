@@ -1,5 +1,9 @@
-import PrimePairNB.Paper2.M2.QCount
-import PrimePairNB.Paper2.M2.Fill.rep_facts
+module
+
+public import PrimePairNB.Paper2.M2.QCount
+public import PrimePairNB.Paper2.M2.Fill.rep_facts
+
+public section
 
 noncomputable section
 open Complex ComplexConjugate

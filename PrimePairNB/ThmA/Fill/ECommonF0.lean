@@ -1,4 +1,6 @@
-import PrimePairNB.ThmA.G15_Kernel
+module
+
+public import PrimePairNB.ThmA.G15_Kernel
 
 /-!
 # shared facts about `F₀(t) = ∑_p e^{-pt}`
@@ -11,6 +13,8 @@ Helpers live in the namespace `GoldbachBoundaries.ThmA.GroupE`.
   `TIdentity.mellin_Fw`, `mellin_Fw_sq`).
 * `differentiable_e0inf`: `e_∞` is entire (as `TIdentity.differentiable_e1`).
 -/
+
+public section
 
 noncomputable section
 

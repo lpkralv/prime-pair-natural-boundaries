@@ -1,7 +1,11 @@
-import PrimePairNB.HInf.Fill.isOpen_Uth
-import PrimePairNB.HInf.Fill.add_mem_Uth
+module
+
+public import PrimePairNB.HInf.Fill.isOpen_Uth
+public import PrimePairNB.HInf.Fill.add_mem_Uth
 
 /-! Proofs of `hasDerivAt_Pth` and `Pth_eq_P`. -/
+
+public section
 
 noncomputable section
 

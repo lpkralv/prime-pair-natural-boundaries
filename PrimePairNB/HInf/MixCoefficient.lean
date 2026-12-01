@@ -1,5 +1,9 @@
-import PrimePairNB.HInf.MixDefs
-import PrimePairNB.HInf.Fill.Xc_analyticOn
+module
+
+public import PrimePairNB.HInf.MixDefs
+public import PrimePairNB.HInf.Fill.Xc_analyticOn
+
+public section
 
 noncomputable section
 open Complex Filter Topology Set Metric MeasureTheory

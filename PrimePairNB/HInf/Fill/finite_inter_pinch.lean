@@ -1,7 +1,11 @@
-import PrimePairNB.HInf.Defs
-import PrimePairNB.HInf.Fill.re_le_two_of_mem_pinch
+module
+
+public import PrimePairNB.HInf.Defs
+public import PrimePairNB.HInf.Fill.re_le_two_of_mem_pinch
 
 /-! Proofs of `finite_inter_pinch` and `isOpen_Om`. -/
+
+public section
 
 noncomputable section
 

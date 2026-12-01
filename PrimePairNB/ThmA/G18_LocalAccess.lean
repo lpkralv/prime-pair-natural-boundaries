@@ -1,4 +1,6 @@
-import PrimePairNB.ThmA.G15_Kernel
+module
+
+public import PrimePairNB.ThmA.G15_Kernel
 
 /-!
 # The local model and access across the cuts
@@ -18,6 +20,8 @@ The lemmas `logEnd`, `logInt`, `cauchyEnd`, `cauchyInt`, `N1A_local`, `N1A_acces
 `Dc_local_two`, `Dc_access_two`, `Gnat_local`, `Gnat_access` are proved in `Fill/<name>.lean`;
 `isPrincipalSheet_Gnat` is in `Assembly.lean`.
 -/
+
+public section
 
 noncomputable section
 

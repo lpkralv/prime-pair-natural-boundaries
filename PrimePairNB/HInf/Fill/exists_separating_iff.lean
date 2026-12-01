@@ -1,5 +1,7 @@
-import PrimePairNB.HInf.Fill.absc_lt_iff_re_lt
-import PrimePairNB.HInf.Fill.exists_trapezoid_graph
+module
+
+public import PrimePairNB.HInf.Fill.absc_lt_iff_re_lt
+public import PrimePairNB.HInf.Fill.exists_trapezoid_graph
 
 /-! Proof of `exists_separating_iff`: the tent construction.
 
@@ -8,6 +10,8 @@ Margins, in the real-part coordinate `R h = Γ.ξ h - κ h`. `c = Re v / 2`, `ε
 `v - F`, so the only left or right points on the wrong side of the line sit at heights in `S`. A tip `t i` is chosen for
 every height (`exists_tip`). The gap set `G` holds `S` and the heights in `|h| ≤ Hm + 1` of the points of `Σ` and
 `v - Σ` of depth at least `ε₀`, and `w` is below half its gaps, so a band meets no such point except at its centre. -/
+
+public section
 
 noncomputable section
 

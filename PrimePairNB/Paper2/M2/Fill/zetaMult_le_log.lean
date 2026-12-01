@@ -1,4 +1,8 @@
-import PrimePairNB.Paper2.M2.Defs
+module
+
+public import PrimePairNB.Paper2.M2.Defs
+
+public section
 
 noncomputable section
 open Complex Set

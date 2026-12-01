@@ -1,6 +1,10 @@
-import PrimePairNB.Paper2.M2.Fill.BCommon
+module
+
+public import PrimePairNB.Paper2.M2.Fill.BCommon
 
 /-! `ncard_zeros_le_Nzero` (`Single.lean`). The proof is `ncard_zeros_le_NzeroB` in `Fill/BCommon.lean`. -/
+
+public section
 
 noncomputable section
 

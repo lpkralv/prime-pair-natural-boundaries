@@ -1,5 +1,7 @@
-import PrimePairNB.Paper2.M1.Fill.KernelCommon
-import PrimePairNB.Paper2.M1.Fill.one_add_cpow_neg_eq_verticalIntegral'
+module
+
+public import PrimePairNB.Paper2.M1.Fill.KernelCommon
+public import PrimePairNB.Paper2.M1.Fill.one_add_cpow_neg_eq_verticalIntegral'
 
 /-!
 # `T_eq_verticalIntegral'_KerS`: the Mellin–Barnes representation of `T` without (Z6)
@@ -10,6 +12,8 @@ Sum over pairs and interchange (`integral_tsum_of_summable_integral_norm`): the 
 `(p, q)` integrand is `‖K_s‖_{L¹(c)} · log p p^{-c} · log q q^{c-σ}`, summable over pairs. The inner sum
 is `K_s(w) Q(w) Q(s-w)` (`tsum_mul_tsum_of_summable_norm`).
 -/
+
+public section
 
 noncomputable section
 

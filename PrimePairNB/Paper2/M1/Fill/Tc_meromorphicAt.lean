@@ -1,9 +1,13 @@
-import PrimePairNB.Paper2.M1.Fill.E2Common
-import PrimePairNB.Paper2.M1.Fill.Fdelta_spec
-import PrimePairNB.Paper2.M1.Fill.Ic_differentiableOn
-import PrimePairNB.Paper2.M1.Fill.half_le_Binf
-import PrimePairNB.Paper2.M1.Fill.isOpen_RegC
-import PrimePairNB.Paper2.M1.Fill.meromorphicOrderAt_Qcont_ge
+module
+
+public import PrimePairNB.Paper2.M1.Fill.E2Common
+public import PrimePairNB.Paper2.M1.Fill.Fdelta_spec
+public import PrimePairNB.Paper2.M1.Fill.Ic_differentiableOn
+public import PrimePairNB.Paper2.M1.Fill.half_le_Binf
+public import PrimePairNB.Paper2.M1.Fill.isOpen_RegC
+public import PrimePairNB.Paper2.M1.Fill.meromorphicOrderAt_Qcont_ge
+
+public section
 
 noncomputable section
 open Complex Filter Topology Set Metric ComplexConjugate MeasureTheory

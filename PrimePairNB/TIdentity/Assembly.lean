@@ -1,11 +1,13 @@
-import PrimePairNB.TIdentity.G8c_IntegrableRH
-import PrimePairNB.TIdentity.G8d_ContourShift
-import PrimePairNB.TIdentity.G9a_FwBasic
-import PrimePairNB.TIdentity.G9d_MellinInversion
-import PrimePairNB.TIdentity.G9e_SplitQ
-import PrimePairNB.TIdentity.G9f_SplitT
-import PrimePairNB.TIdentity.G9g_HolomorphyIoc
-import PrimePairNB.TIdentity.G9h_HolomorphyIoi
+module
+
+public import PrimePairNB.TIdentity.G8c_IntegrableRH
+public import PrimePairNB.TIdentity.G8d_ContourShift
+public import PrimePairNB.TIdentity.G9a_FwBasic
+public import PrimePairNB.TIdentity.G9d_MellinInversion
+public import PrimePairNB.TIdentity.G9e_SplitQ
+public import PrimePairNB.TIdentity.G9f_SplitT
+public import PrimePairNB.TIdentity.G9g_HolomorphyIoc
+public import PrimePairNB.TIdentity.G9h_HolomorphyIoi
 
 /-!
 # The identity for `T` and the pole description of `T`: assembly
@@ -16,6 +18,8 @@ holomorphy of `R` on `ℍ` (`differentiableOn_Rr`, where RH enters), then `thm_T
 `cor_T_poles_proof`; the second has the statement of `cor_T_poles` in
 `Statements.lean`.
 -/
+
+public section
 
 noncomputable section
 

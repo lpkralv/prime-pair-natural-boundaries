@@ -1,7 +1,11 @@
-import PrimePairNB.Paper2.M1.BNumbers
-import PrimePairNB.Paper2.M1.Fill.BCommon
+module
+
+public import PrimePairNB.Paper2.M1.BNumbers
+public import PrimePairNB.Paper2.M1.Fill.BCommon
 
 /-! `finite_zeros_re_gt` (`BNumbers.lean`). -/
+
+public section
 
 noncomputable section
 

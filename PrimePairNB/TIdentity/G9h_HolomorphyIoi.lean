@@ -1,11 +1,15 @@
-import PrimePairNB.TIdentity.Basic
-import Mathlib.Analysis.MellinTransform
+module
+
+public import PrimePairNB.TIdentity.Basic
+public import Mathlib.Analysis.MellinTransform
 
 /-!
 # a Mellin integral over `(1, ∞)` of an exponentially decaying function is entire
 
 Via `mellin_differentiableAt_of_isBigO_rpow` applied to the indicator of `(1, ∞)`.
 -/
+
+public section
 
 noncomputable section
 

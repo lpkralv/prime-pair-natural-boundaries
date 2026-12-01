@@ -6,11 +6,11 @@ pp.unicode.fun = true
 autoImplicit = false
 relaxedAutoImplicit = false
 
-# PrimeNumberTheoremAnd, pinned to a fixed commit; it fixes the Mathlib version (v4.34.0).
+# PrimeNumberTheoremAnd, pinned to a fixed commit; it fixes the Mathlib version (v4.35.0).
 [[require]]
 name = "PrimeNumberTheoremAnd"
 git = "https://github.com/AlexKontorovich/PrimeNumberTheoremAnd.git"
-rev = "c39a751132c88b6e8080b74c74023fd95b3d8be0"
+rev = "a4fb6989b07e9c76b511807ae93e33e25b820e9b"
 
 [[lean_lib]]
 name = "PrimePairNB"

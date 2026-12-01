@@ -1,7 +1,11 @@
-import PrimePairNB.Paper2.M4b.Defs
-import PrimePairNB.Paper2.M4b.Fill.verticalIntegral'_comp_affine
-import PrimePairNB.Paper2.M1.Fill.KernelCommon
-import PrimePairNB.Paper2.M1.Fill.one_add_cpow_neg_eq_verticalIntegral'
+module
+
+public import PrimePairNB.Paper2.M4b.Defs
+public import PrimePairNB.Paper2.M4b.Fill.verticalIntegral'_comp_affine
+public import PrimePairNB.Paper2.M1.Fill.KernelCommon
+public import PrimePairNB.Paper2.M1.Fill.one_add_cpow_neg_eq_verticalIntegral'
+
+public section
 
 noncomputable section
 open Complex Filter Topology Set Metric ComplexConjugate MeasureTheory Asymptotics

@@ -1,5 +1,9 @@
-import PrimePairNB.HInf.MixDefs
-import PrimePairNB.HInf.Fill.re_le_two_of_mem_pinch
+module
+
+public import PrimePairNB.HInf.MixDefs
+public import PrimePairNB.HInf.Fill.re_le_two_of_mem_pinch
+
+public section
 
 noncomputable section
 open Complex Filter Topology Set Metric MeasureTheory

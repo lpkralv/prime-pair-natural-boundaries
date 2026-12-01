@@ -1,6 +1,10 @@
-import PrimePairNB.HInf.Fill.arc_model_pinch_family
+module
+
+public import PrimePairNB.HInf.Fill.arc_model_pinch_family
 
 /-! A smooth arc supplies the holomorphic constant of integration. -/
+
+public section
 noncomputable section
 open Complex Filter Topology Set Metric MeasureTheory
 open scoped Interval

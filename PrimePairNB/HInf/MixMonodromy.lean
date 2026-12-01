@@ -1,10 +1,14 @@
-import PrimePairNB.HInf.MixCoefficient
+module
+
+public import PrimePairNB.HInf.MixCoefficient
+
+public section
 noncomputable section
 open Complex Filter Topology Set Metric MeasureTheory
 open GoldbachBoundaries GoldbachBoundaries.Paper2 GoldbachBoundaries.HInf.Fill
 namespace GoldbachBoundaries.HInf.MixProof
 
-def sumMcMix (A : Set ℂ) (v : ℂ) : ℂ := ∑ᶠ x ∈ A ∩ Xcat, McMix x v
+@[expose] def sumMcMix (A : Set ℂ) (v : ℂ) : ℂ := ∑ᶠ x ∈ A ∩ Xcat, McMix x v
 
 lemma MSpanK_analyticOn (hZ1 : Z1) (_hK : IsPinchKernel kerG ⊤ G)
     {m : ℂ → ℂ} (hm : m ∈ MSpanMix) : AnalyticOnNhd ℂ m (Vt ⊤) :=

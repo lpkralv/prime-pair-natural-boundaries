@@ -1,8 +1,10 @@
-import PrimePairNB.ThmA.G20_Branches
-import PrimePairNB.ThmA.Fill.GCommon
-import PrimePairNB.ThmA.Fill.jump_of_access
-import PrimePairNB.ThmA.Fill.J_spec
-import PrimePairNB.ThmA.Fill.cutDisc_facts
+module
+
+public import PrimePairNB.ThmA.G20_Branches
+public import PrimePairNB.ThmA.Fill.GCommon
+public import PrimePairNB.ThmA.Fill.jump_of_access
+public import PrimePairNB.ThmA.Fill.J_spec
+public import PrimePairNB.ThmA.Fill.cutDisc_facts
 
 /-!
 # `isBranch_uniform_cut` (the branch proposition, the discs `V_p` at cut points)
@@ -14,6 +16,8 @@ identity theorem on a small ball carries `f = Gp + m₀` back to `q`. `Gp + m₀
 and is a branch at every point of `V` (its germ at points of `Ω_ℍ ∩ V` is `Gn + m₀` or
 `Gn + (M_α + m₀)`).
 -/
+
+public section
 
 noncomputable section
 

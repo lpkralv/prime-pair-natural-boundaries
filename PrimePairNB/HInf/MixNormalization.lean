@@ -1,7 +1,11 @@
-import PrimePairNB.HInf.MixMellin
-import PrimePairNB.HInf.MixSheetAnalytic
-import PrimePairNB.HInf.Fill.germ_const
-import PrimePairNB.Paper2.M1.Fill.one_add_cpow_neg_eq_verticalIntegral'
+module
+
+public import PrimePairNB.HInf.MixMellin
+public import PrimePairNB.HInf.MixSheetAnalytic
+public import PrimePairNB.HInf.Fill.germ_const
+public import PrimePairNB.Paper2.M1.Fill.one_add_cpow_neg_eq_verticalIntegral'
+
+public section
 
 noncomputable section
 open Complex Filter Topology Set Metric MeasureTheory

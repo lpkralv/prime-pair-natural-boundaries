@@ -1,6 +1,10 @@
-import PrimePairNB.HInf.MixLocalAssembly
-import PrimePairNB.HInf.MixGermConst
-import PrimePairNB.HInf.Fill.jump_line_transport
+module
+
+public import PrimePairNB.HInf.MixLocalAssembly
+public import PrimePairNB.HInf.MixGermConst
+public import PrimePairNB.HInf.Fill.jump_line_transport
+
+public section
 noncomputable section
 open Complex Filter Topology Set Metric MeasureTheory
 open GoldbachBoundaries GoldbachBoundaries.Paper2 GoldbachBoundaries.HInf.Fill

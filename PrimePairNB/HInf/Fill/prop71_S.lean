@@ -1,5 +1,9 @@
-import PrimePairNB.HInf.Fill.bracketK_ne_zero
-import PrimePairNB.HInf.Fill.pairSumS_ne_zero_of_not_nearBad
+module
+
+public import PrimePairNB.HInf.Fill.bracketK_ne_zero
+public import PrimePairNB.HInf.Fill.pairSumS_ne_zero_of_not_nearBad
+
+public section
 
 noncomputable section
 open Complex Filter Topology Set Metric MeasureTheory ComplexConjugate
@@ -39,7 +43,7 @@ lemma bracketK_lower {y ε : ℝ} (hε : 0 < ε) (hεy : ε < y) :
   exact ⟨_, norm_pos_iff.mpr (bracketK_ne_zero (him u hu)), hmin⟩
 
 /-- Single representations are retained for the joint conclusion. -/
-def arithPoints (T : ℂ → Prop) (y ε : ℝ) : Set ℂ :=
+@[expose] def arithPoints (T : ℂ → Prop) (y ε : ℝ) : Set ℂ :=
   {s₀ : ℂ | ∃ ρ ∈ NontrivialZeros, ρ.re = 1 / 2 ∧ ∃ q : ℕ, q.Prime ∧ s₀ = 1 + ρ / (q : ℂ) ∧
     IsSingleRep ρ q ∧ s₀ ∈ ball (1 + (y : ℂ) * I) ε ∧ T s₀}
 

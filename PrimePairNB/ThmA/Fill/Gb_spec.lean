@@ -1,9 +1,13 @@
-import PrimePairNB.ThmA.G15_Kernel
-import PrimePairNB.ThmA.Fill.FCommon
-import PrimePairNB.ThmA.Fill.Pv_spec
-import PrimePairNB.ThmA.Fill.analyticAt_N1A
-import PrimePairNB.ThmA.Fill.analyticOn_Dc
-import PrimePairNB.ThmA.Fill.decomp_exists
+module
+
+public import PrimePairNB.ThmA.G15_Kernel
+public import PrimePairNB.ThmA.Fill.FCommon
+public import PrimePairNB.ThmA.Fill.Pv_spec
+public import PrimePairNB.ThmA.Fill.analyticAt_N1A
+public import PrimePairNB.ThmA.Fill.analyticOn_Dc
+public import PrimePairNB.ThmA.Fill.decomp_exists
+
+public section
 
 noncomputable section
 

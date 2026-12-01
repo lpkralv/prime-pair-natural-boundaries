@@ -1,7 +1,9 @@
-import PrimePairNB.HInf.Defs
-import PrimePairNB.HInf.Fill.hasDerivAt_Pth
-import PrimePairNB.HInf.Fill.interpPt_mem_of_separating
-import PrimePairNB.HInf.Fill.norm_Pth_le
+module
+
+public import PrimePairNB.HInf.Defs
+public import PrimePairNB.HInf.Fill.hasDerivAt_Pth
+public import PrimePairNB.HInf.Fill.interpPt_mem_of_separating
+public import PrimePairNB.HInf.Fill.norm_Pth_le
 
 /-!
 # `norm_pairIntegrand_le`
@@ -10,6 +12,8 @@ The bound is proved uniformly in `v` over a compact set (`sheet_norm_uniform`), 
 Tails: (K2) gives `(1 + |y|)^{-2}`, `norm_Pth_le` gives two logarithms, each at most a constant times `(1 + |y|)^{1/8}`.
 The rest is a continuous function on a compact set inside the domain of holomorphy.
 -/
+
+public section
 
 noncomputable section
 

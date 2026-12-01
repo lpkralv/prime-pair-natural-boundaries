@@ -1,12 +1,16 @@
-import PrimePairNB.HInf.Fill.continuesAlong_G
-import PrimePairNB.HInf.Fill.isPinchKernel_G
-import PrimePairNB.HInf.Fill.uniformFamily_germFam
+module
+
+public import PrimePairNB.HInf.Fill.continuesAlong_G
+public import PrimePairNB.HInf.Fill.isPinchKernel_G
+public import PrimePairNB.HInf.Fill.uniformFamily_germFam
 
 /-!
 # `germFam_of_admissible_G`
 
 The family is uniform and a property of germs, so `ThmA.continuationAlong_preserve` carries membership along the path.
 -/
+
+public section
 
 noncomputable section
 

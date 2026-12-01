@@ -1,7 +1,11 @@
-import PrimePairNB.ThmA.G15_Kernel
-import PrimePairNB.ThmA.Fill.Gb_spec
-import PrimePairNB.ThmA.Fill.cuts_locallyFinite
-import PrimePairNB.ThmA.Fill.isPreconnected_Omega_inter
+module
+
+public import PrimePairNB.ThmA.G15_Kernel
+public import PrimePairNB.ThmA.Fill.Gb_spec
+public import PrimePairNB.ThmA.Fill.cuts_locallyFinite
+public import PrimePairNB.ThmA.Fill.isPreconnected_Omega_inter
+
+public section
 
 noncomputable section
 

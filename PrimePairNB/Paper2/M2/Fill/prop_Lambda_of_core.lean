@@ -1,7 +1,11 @@
-import PrimePairNB.Paper2.M2.Far
-import PrimePairNB.Paper2.M2.Fill.pairSum_conj
+module
+
+public import PrimePairNB.Paper2.M2.Far
+public import PrimePairNB.Paper2.M2.Fill.pairSum_conj
 
 /-! `prop_Lambda_of_core` (`Lambda.lean`). -/
+
+public section
 
 noncomputable section
 

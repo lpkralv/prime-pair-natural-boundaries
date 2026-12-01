@@ -1,4 +1,6 @@
-import PrimePairNB.HInf.Defs
+module
+
+public import PrimePairNB.HInf.Defs
 
 /-!
 # `isPinchKernel_S`
@@ -7,6 +9,8 @@ import PrimePairNB.HInf.Defs
 from `K(w) = (1 - w)π / sin πw`, with no (Z6): for `|Im w| ≥ 1` this and `|sin πw| ≥ sinh π|Im w|` give the decay, and on
 `|Im w| ≤ 1` the kernel is continuous on a compact rectangle.
 -/
+
+public section
 
 noncomputable section
 

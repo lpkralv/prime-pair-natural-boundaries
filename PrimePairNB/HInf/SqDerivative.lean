@@ -1,6 +1,10 @@
-import PrimePairNB.HInf.SqKernel
-import PrimePairNB.HInf.Fill.Xc_analyticOn
-import PrimePairNB.HInf.Fill.Jv_analyticOn
+module
+
+public import PrimePairNB.HInf.SqKernel
+public import PrimePairNB.HInf.Fill.Xc_analyticOn
+public import PrimePairNB.HInf.Fill.Jv_analyticOn
+
+public section
 
 noncomputable section
 open Complex Filter Topology Set Metric MeasureTheory

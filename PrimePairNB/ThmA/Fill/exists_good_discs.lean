@@ -1,6 +1,10 @@
-import PrimePairNB.ThmA.G14_Geometry
-import PrimePairNB.ThmA.Fill.GeometryCommon
-import PrimePairNB.ThmA.Fill.cuts_locallyFinite
+module
+
+public import PrimePairNB.ThmA.G14_Geometry
+public import PrimePairNB.ThmA.Fill.GeometryCommon
+public import PrimePairNB.ThmA.Fill.cuts_locallyFinite
+
+public section
 
 noncomputable section
 open Complex Filter Topology Set Metric

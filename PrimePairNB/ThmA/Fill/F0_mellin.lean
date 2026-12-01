@@ -1,6 +1,10 @@
-import PrimePairNB.ThmA.Fill.ECommonF0
+module
+
+public import PrimePairNB.ThmA.Fill.ECommonF0
 
 /-! Mellin transforms and inversion, adapted from TIdentity/G9d_MellinInversion.lean. -/
+
+public section
 
 noncomputable section
 

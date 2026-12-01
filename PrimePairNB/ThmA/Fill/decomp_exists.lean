@@ -1,9 +1,11 @@
-import PrimePairNB.ThmA.Fill.ECommonF0
-import PrimePairNB.ThmA.Fill.ECommonLf
-import PrimePairNB.ThmA.Fill.F0_split
-import PrimePairNB.ThmA.Fill.M0_identity
-import PrimePairNB.ThmA.Fill.Pv_spec
-import PrimePairNB.ThmA.Fill.differentiableOn_intervalIntegral_of_continuousOn
+module
+
+public import PrimePairNB.ThmA.Fill.ECommonF0
+public import PrimePairNB.ThmA.Fill.ECommonLf
+public import PrimePairNB.ThmA.Fill.F0_split
+public import PrimePairNB.ThmA.Fill.M0_identity
+public import PrimePairNB.ThmA.Fill.Pv_spec
+public import PrimePairNB.ThmA.Fill.differentiableOn_intervalIntegral_of_continuousOn
 
 /-!
 # `decomp_exists` (the decomposition)
@@ -20,6 +22,8 @@ expand `F₀ = L + h₀` on `(0, 1]` (`F0_split`), and evaluate `∫_0^1 L² t^{
 `M0_identity`, `Pv_spec`).
 -/
 
+public section
+
 noncomputable section
 
 open Complex Filter Topology Set Metric MeasureTheory
@@ -30,15 +34,15 @@ namespace GoldbachBoundaries.ThmA
 namespace GroupE
 
 /-- `E_∞(s) = ∫_1^∞ F₀(t)² t^{s-1} dt`. -/
-def dec_Einf (s : ℂ) : ℂ := ∫ t in Ioi (1 : ℝ), ((F0 t ^ 2 : ℝ) : ℂ) * (t : ℂ) ^ (s - 1)
+@[expose] def dec_Einf (s : ℂ) : ℂ := ∫ t in Ioi (1 : ℝ), ((F0 t ^ 2 : ℝ) : ℂ) * (t : ℂ) ^ (s - 1)
 
 /-- `N₂(s) = ∫_𝒮 Γ(x) e_∞(s - x) dx`. -/
-def dec_N2 (κ b : ℝ) (s : ℂ) : ℂ :=
+@[expose] def dec_N2 (κ b : ℝ) (s : ℂ) : ℂ :=
   slantDir κ * ∫ u in (0 : ℝ)..(1 - b),
     Gamma (1 - (u : ℂ) * slantDir κ) * e0inf (s - 1 + (u : ℂ) * slantDir κ)
 
 /-- `R₀(s) = ∫_0^1 h₀(t)² t^{s-1} dt`. -/
-def dec_R0 (κ b : ℝ) (s : ℂ) : ℂ :=
+@[expose] def dec_R0 (κ b : ℝ) (s : ℂ) : ℂ :=
   ∫ t in Ioc (0 : ℝ) 1, (h0 κ b t * h0 κ b t) * (t : ℂ) ^ (s - 1)
 
 theorem dec_differentiable_Einf : Differentiable ℂ dec_Einf := by

@@ -1,6 +1,10 @@
-import PrimePairNB.HInf.Fill.absc_lt_iff_re_lt
+module
+
+public import PrimePairNB.HInf.Fill.absc_lt_iff_re_lt
 
 /-! Proof of `interpPt_mem_of_separating`. -/
+
+public section
 
 noncomputable section
 

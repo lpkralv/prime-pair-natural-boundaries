@@ -1,8 +1,12 @@
-import PrimePairNB.HInf.Fill.boundary_G
+module
+
+public import PrimePairNB.HInf.Fill.boundary_G
 
 /-!
 # `exists_admG`
 -/
+
+public section
 
 noncomputable section
 

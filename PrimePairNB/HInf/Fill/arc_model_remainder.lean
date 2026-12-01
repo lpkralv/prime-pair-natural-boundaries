@@ -1,5 +1,9 @@
-import PrimePairNB.HInf.Fill.arc_model_extension
-import PrimePairNB.HInf.Fill.arc_model_residue
+module
+
+public import PrimePairNB.HInf.Fill.arc_model_extension
+public import PrimePairNB.HInf.Fill.arc_model_residue
+
+public section
 
 noncomputable section
 open Complex Filter Topology Set Metric MeasureTheory
@@ -7,10 +11,10 @@ open scoped Interval
 open GoldbachBoundaries GoldbachBoundaries.Paper2
 namespace GoldbachBoundaries.HInf.Fill
 
-def arc_model_avg (f : ℂ → ℂ → ℂ) (ε μ : ℂ) : ℂ :=
+@[expose] def arc_model_avg (f : ℂ → ℂ → ℂ) (ε μ : ℂ) : ℂ :=
   ∫ τ in (0 : ℝ)..1, f ((τ : ℂ) * ε) μ
 
-def arc_model_east (r₀ : ℝ) (f : ℂ → ℂ → ℂ) (ε μ : ℂ) : ℂ :=
+@[expose] def arc_model_east (r₀ : ℝ) (f : ℂ → ℂ → ℂ) (ε μ : ℂ) : ℂ :=
   (1 / (2 * (Real.pi : ℂ) * I)) *
     (ThmA.segInt (fun t => f t μ * Complex.log t / (ε - t))
       ((-r₀ : ℝ) * I) ((r₀ / 2 : ℝ) : ℂ) +

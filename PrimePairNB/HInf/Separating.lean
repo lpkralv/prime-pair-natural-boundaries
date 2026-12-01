@@ -1,20 +1,24 @@
-import PrimePairNB.HInf.Branch
-import PrimePairNB.HInf.Defs
-import PrimePairNB.HInf.Fill.differentiableOn_graphInt
-import PrimePairNB.HInf.Fill.exists_trapezoid_graph
-import PrimePairNB.HInf.Fill.graphInt_eq_of_homotopy
-import PrimePairNB.HInf.Fill.graphInt_line
-import PrimePairNB.HInf.Fill.absc_lt_iff_re_lt
-import PrimePairNB.HInf.Fill.exists_separating_iff
-import PrimePairNB.HInf.Fill.interpPt_mem_of_separating
-import PrimePairNB.HInf.Fill.isSeparating_eventually
-import PrimePairNB.HInf.Fill.isSeparating_line
+module
+
+public import PrimePairNB.HInf.Branch
+public import PrimePairNB.HInf.Defs
+public import PrimePairNB.HInf.Fill.differentiableOn_graphInt
+public import PrimePairNB.HInf.Fill.exists_trapezoid_graph
+public import PrimePairNB.HInf.Fill.graphInt_eq_of_homotopy
+public import PrimePairNB.HInf.Fill.graphInt_line
+public import PrimePairNB.HInf.Fill.absc_lt_iff_re_lt
+public import PrimePairNB.HInf.Fill.exists_separating_iff
+public import PrimePairNB.HInf.Fill.interpPt_mem_of_separating
+public import PrimePairNB.HInf.Fill.isSeparating_eventually
+public import PrimePairNB.HInf.Fill.isSeparating_line
 
 /-!
 # HInf: separating graphs
 
 A separating graph for `v` exists exactly when `v` lies off every cut.
 -/
+
+public section
 
 noncomputable section
 

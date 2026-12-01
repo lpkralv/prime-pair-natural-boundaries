@@ -1,6 +1,8 @@
-import PrimePairNB.TIdentity.G8b_IntegrableOneLt
-import PrimePairNB.TIdentity.G9a_FwBasic
-import PrimePairNB.TIdentity.G9b_MellinFw
+module
+
+public import PrimePairNB.TIdentity.G8b_IntegrableOneLt
+public import PrimePairNB.TIdentity.G9a_FwBasic
+public import PrimePairNB.TIdentity.G9b_MellinFw
 
 /-!
 # `Fw_eq_verticalIntegral'`
@@ -8,6 +10,8 @@ import PrimePairNB.TIdentity.G9b_MellinFw
 Mellin inversion (`mellinInv_mellin_eq`) for `F`, then the normalization
 `mellinInv c g t = (2π)⁻¹ ∫ t^{-(c+iy)} g(c+iy) dy = (2πi)⁻¹ · (i ∫ ...) = VerticalIntegral' ...`.
 -/
+
+public section
 
 noncomputable section
 

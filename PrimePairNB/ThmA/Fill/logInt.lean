@@ -1,5 +1,7 @@
-import PrimePairNB.ThmA.G18_LocalAccess
-import PrimePairNB.ThmA.Fill.CCommon
+module
+
+public import PrimePairNB.ThmA.G18_LocalAccess
+public import PrimePairNB.ThmA.Fill.CCommon
 
 /-!
 # `logInt` (logarithmic interior point, continuation across)
@@ -9,6 +11,8 @@ Integration by parts over the whole interval (`GroupC.log_IBP`): for `Im δ > 0`
 `Log(δ+w₁) = Log(-δ-w₁) + iπ` (`Im(δ+w₁) > 0`), where `-δ-w₁` has positive real part on
 `ball 0 ρ`. Every term is then holomorphic on the whole ball.
 -/
+
+public section
 
 noncomputable section
 

@@ -1,4 +1,6 @@
-import PrimePairNB.Paper2.M1.QnoRH
+module
+
+public import PrimePairNB.Paper2.M1.QnoRH
 
 /-!
 # The numbers `B` and `B_∞`
@@ -9,6 +11,8 @@ above by `1`, so the suprema are genuine; the infimum is over a family bounded b
 numbers (`half_le_Binf`, `Binf_le_Bsup_le_one`, `finite_zeros_re_gt`, `Fdelta_spec`, `Bsup_lt_one_of_Hinf`,
 `exists_goodHeight`) are proved in `Fill/<name>.lean`.
 -/
+
+public section
 
 noncomputable section
 

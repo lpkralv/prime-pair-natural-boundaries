@@ -1,4 +1,6 @@
-import PrimePairNB.ThmA.G13_Continuation
+module
+
+public import PrimePairNB.ThmA.G13_Continuation
 
 /-!
 # `isContinuationAlong_concat`
@@ -6,6 +8,8 @@ import PrimePairNB.ThmA.G13_Continuation
 Proof: reparametrise `f₁` by `t ↦ projIcc (2t)` and `f₂` by `t ↦ projIcc (2t - 1)`
 (`continuationAlong_comp`), glue at `t = 1/2`, and use `hlink` at the junction.
 -/
+
+public section
 
 noncomputable section
 
@@ -16,11 +20,11 @@ namespace GoldbachBoundaries.ThmA
 namespace ConcatFill
 
 /-- `t ↦ 2t`, clamped to `[0,1]`. -/
-def m₁ : C(unitInterval, unitInterval) :=
+@[expose] def m₁ : C(unitInterval, unitInterval) :=
   ⟨fun t => projIcc 0 1 zero_le_one (2 * (t : ℝ)), continuous_projIcc.comp (by fun_prop)⟩
 
 /-- `t ↦ 2t - 1`, clamped to `[0,1]`. -/
-def m₂ : C(unitInterval, unitInterval) :=
+@[expose] def m₂ : C(unitInterval, unitInterval) :=
   ⟨fun t => projIcc 0 1 zero_le_one (2 * (t : ℝ) - 1), continuous_projIcc.comp (by fun_prop)⟩
 
 theorem concatPath_apply (γ₁ γ₂ : C(unitInterval, ℂ)) (h : γ₂ 0 = γ₁ 1) (t : unitInterval) :

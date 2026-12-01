@@ -1,7 +1,11 @@
-import PrimePairNB.HInf.MixNonvacuity
-import PrimePairNB.HInf.MixArithmetic
-import PrimePairNB.HInf.MixLocalAssembly
-import PrimePairNB.HInf.MixBoundaryProof
+module
+
+public import PrimePairNB.HInf.MixNonvacuity
+public import PrimePairNB.HInf.MixArithmetic
+public import PrimePairNB.HInf.MixLocalAssembly
+public import PrimePairNB.HInf.MixBoundaryProof
+
+public section
 
 noncomputable section
 open Complex Filter Topology Set Metric MeasureTheory

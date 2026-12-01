@@ -1,10 +1,12 @@
-import PrimePairNB.Paper2.M1.Kernel
-import PrimePairNB.Paper2.M1.Fill.Fdelta_spec
-import PrimePairNB.Paper2.M1.Fill.Ic_differentiableOn
-import PrimePairNB.Paper2.M1.Fill.half_le_Binf
-import PrimePairNB.Paper2.M1.Fill.hasResidue_Qcont_Rcoef
-import PrimePairNB.Paper2.M1.Fill.isOpen_RegC
-import PrimePairNB.Paper2.M1.Fill.poleSetQ_re_bounds
+module
+
+public import PrimePairNB.Paper2.M1.Kernel
+public import PrimePairNB.Paper2.M1.Fill.Fdelta_spec
+public import PrimePairNB.Paper2.M1.Fill.Ic_differentiableOn
+public import PrimePairNB.Paper2.M1.Fill.half_le_Binf
+public import PrimePairNB.Paper2.M1.Fill.hasResidue_Qcont_Rcoef
+public import PrimePairNB.Paper2.M1.Fill.isOpen_RegC
+public import PrimePairNB.Paper2.M1.Fill.poleSetQ_re_bounds
 
 /-!
 # `hasResidue_Tc`
@@ -20,6 +22,8 @@ import PrimePairNB.Paper2.M1.Fill.poleSetQ_re_bounds
 
 The residue of a term is then `ν(a, s₀) R_a K_{s₀}(a) R_{s₀ - a}` or `0`, and `K_{s₀}(a) = B(a, s₀ - a)`.
 -/
+
+public section
 
 noncomputable section
 

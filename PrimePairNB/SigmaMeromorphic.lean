@@ -1,8 +1,10 @@
-import PrimePairNB.Defs
-import PrimePairNB.Series
-import PrimePairNB.LogDerivZeta
-import PrimePairNB.ResidueAPI
-import PrimePairNB.ZetaRealNonvanishing
+module
+
+public import PrimePairNB.Defs
+public import PrimePairNB.Series
+public import PrimePairNB.LogDerivZeta
+public import PrimePairNB.ResidueAPI
+public import PrimePairNB.ZetaRealNonvanishing
 
 /-!
 # The meromorphic continuation of `Q` to `Re z > 0`
@@ -34,6 +36,8 @@ punctured neighbourhood (`HasResidue`, `meromorphicOrderAt`), so the junk value 
 irrelevant.
 -/
 
+public section
+
 noncomputable section
 
 open Complex Filter Topology Set Metric ArithmeticFunction LSeries
@@ -58,7 +62,7 @@ theorem sigmaMero_re_eq_half (hRH : RiemannHypothesis) {s : ℂ} (hz : riemannZe
 /-! ## 1. A bound for `A = -ζ'/ζ` on `Re w ≥ 2` -/
 
 /-- `C = ∑_m Λ(m) m^{-2}`. -/
-def vmConst : ℝ := ∑' m : ℕ, Λ m * (m : ℝ) ^ (-(2 : ℝ))
+@[expose] def vmConst : ℝ := ∑' m : ℕ, Λ m * (m : ℝ) ^ (-(2 : ℝ))
 
 lemma vmConst_nonneg : 0 ≤ vmConst :=
   tsum_nonneg fun _ => mul_nonneg vonMangoldt_nonneg (by positivity)
@@ -126,13 +130,13 @@ lemma ne_one_and_zeta_ne_zero_of_one_lt_re {w : ℂ} (h : 1 < w.re) :
 /-! ## 2. The terms `μ(n) A(n z)` and the continuation `Qcont` -/
 
 /-- Term `n` of the Möbius series for `Q`: `μ(n) A(n z)`. -/
-def sigmaTerm (n : ℕ) (z : ℂ) : ℂ := mu n * negLogDerivZeta (n * z)
+@[expose] def sigmaTerm (n : ℕ) (z : ℂ) : ℂ := mu n * negLogDerivZeta (n * z)
 
 /-- The continuation of `Q`: `Qcont z = ∑_n μ(n) A(n z)` (the `n = 0` term is `0`). -/
-def Qcont (z : ℂ) : ℂ := ∑' n : ℕ, sigmaTerm n z
+@[expose] def Qcont (z : ℂ) : ℂ := ∑' n : ℕ, sigmaTerm n z
 
 /-- The tail `∑_{m ≥ 0} μ(m + N) A((m + N) z)`. -/
-def sigmaTail (N : ℕ) (z : ℂ) : ℂ := ∑' m : ℕ, sigmaTerm (m + N) z
+@[expose] def sigmaTail (N : ℕ) (z : ℂ) : ℂ := ∑' m : ℕ, sigmaTerm (m + N) z
 
 lemma sigmaTerm_of_mu_eq_zero {n : ℕ} (h : mu n = 0) : sigmaTerm n = fun _ => 0 :=
   funext fun z => by simp [sigmaTerm, h]
@@ -402,7 +406,7 @@ theorem hasResidue_Qcont_zero (hRH : RiemannHypothesis) {n : ℕ} (hn : 1 ≤ n)
 
 open Classical in
 /-- The residue function of `Qcont`, chosen by uniqueness of residues (`0` where none exists). -/
-def sigmaRes (a : ℂ) : ℂ := if h : ∃ c, HasResidue Qcont a c then h.choose else 0
+@[expose] def sigmaRes (a : ℂ) : ℂ := if h : ∃ c, HasResidue Qcont a c then h.choose else 0
 
 lemma sigmaRes_eq {a c : ℂ} (h : HasResidue Qcont a c) : sigmaRes a = c := by
   unfold sigmaRes

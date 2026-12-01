@@ -1,4 +1,6 @@
-import PrimePairNB.ThmA.G13_Continuation
+module
+
+public import PrimePairNB.ThmA.G13_Continuation
 
 /-!
 # `germ_unique`
@@ -6,6 +8,8 @@ import PrimePairNB.ThmA.G13_Continuation
 Proof: the set `A = {t | f t =ᶠ[𝓝 (γ t)] g t}` is open and has open complement in the connected
 space `[0,1]`, and contains `0`.
 -/
+
+public section
 
 noncomputable section
 

@@ -1,8 +1,12 @@
-import PrimePairNB.Paper2.M1.BNumbers
-import PrimePairNB.Paper2.M1.Fill.BCommon
-import PrimePairNB.Paper2.M1.Fill.finite_zeros_re_gt
-import PrimePairNB.Paper2.M1.Fill.half_le_Binf
+module
+
+public import PrimePairNB.Paper2.M1.BNumbers
+public import PrimePairNB.Paper2.M1.Fill.BCommon
+public import PrimePairNB.Paper2.M1.Fill.finite_zeros_re_gt
+public import PrimePairNB.Paper2.M1.Fill.half_le_Binf
 /-! `Fdelta_spec` (`BNumbers.lean`). -/
+
+public section
 
 noncomputable section
 

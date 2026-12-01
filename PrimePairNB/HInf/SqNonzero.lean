@@ -1,4 +1,8 @@
-import PrimePairNB.HInf.SqFarTail
+module
+
+public import PrimePairNB.HInf.SqFarTail
+
+public section
 
 noncomputable section
 open Complex Filter Topology Set Metric MeasureTheory ComplexConjugate
@@ -6,7 +10,7 @@ open GoldbachBoundaries GoldbachBoundaries.Paper2 GoldbachBoundaries.Paper2.M1 G
 namespace GoldbachBoundaries.HInf.Fill
 
 /-- The symmetrized main-pair bracket, in `v = 1 + u`. -/
-def betaSq (u : ℂ) : ℂ := betaB (1 / 2) (u / 2)
+@[expose] def betaSq (u : ℂ) : ℂ := betaB (1 / 2) (u / 2)
 
 lemma betaSq_ne_zero {u : ℂ} (hu : u.im ≠ 0) : betaSq u ≠ 0 := by
   have h (w : ℂ) (hw : w.im ≠ 0) : Gamma w ≠ 0 := by

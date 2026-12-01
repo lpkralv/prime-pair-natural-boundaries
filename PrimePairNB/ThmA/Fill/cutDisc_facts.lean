@@ -1,5 +1,9 @@
-import PrimePairNB.ThmA.G14_Geometry
-import PrimePairNB.ThmA.Fill.GeometryCommon
+module
+
+public import PrimePairNB.ThmA.G14_Geometry
+public import PrimePairNB.ThmA.Fill.GeometryCommon
+
+public section
 
 noncomputable section
 open Complex Filter Topology Set Metric

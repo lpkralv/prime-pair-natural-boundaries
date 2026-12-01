@@ -1,5 +1,9 @@
-import PrimePairNB.HInf.MixGermFamily
-import PrimePairNB.HInf.Fill.not_analytic_of_germFam
+module
+
+public import PrimePairNB.HInf.MixGermFamily
+public import PrimePairNB.HInf.Fill.not_analytic_of_germFam
+
+public section
 
 noncomputable section
 open Complex Filter Topology Set Metric MeasureTheory

@@ -1,6 +1,10 @@
-import PrimePairNB.HInf.SqBoundary
+module
+
+public import PrimePairNB.HInf.SqBoundary
 
 /-! Transport of continuation and admissibility through `v = 2s`. -/
+
+public section
 noncomputable section
 open Complex Filter Topology Set Metric
 open GoldbachBoundaries GoldbachBoundaries.Paper2 GoldbachBoundaries.HInf.Fill

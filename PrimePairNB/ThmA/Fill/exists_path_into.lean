@@ -1,4 +1,6 @@
-import PrimePairNB.ThmA.G20_Branches
+module
+
+public import PrimePairNB.ThmA.G20_Branches
 
 /-!
 # `exists_path_into`
@@ -10,6 +12,8 @@ of whose points off `S` are joined to `a` inside `U ∖ S` is open, contains `a`
 `closure A ∩ U ⊆ A`; as `U` is connected, `U ⊆ A`. Pick `b ∈ V ∖ S` (a point near any `v ∈ V`, other
 than `v`) and take a path from `a` to `b`.
 -/
+
+public section
 
 noncomputable section
 

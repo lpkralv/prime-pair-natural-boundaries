@@ -1,7 +1,9 @@
-import PrimePairNB.Paper2.M1.Fill.E1Common
-import PrimePairNB.Paper2.M1.Fill.differentiableOn_verticalIntegral'
-import PrimePairNB.Paper2.M1.Fill.half_le_Binf
-import PrimePairNB.Paper2.M1.Fill.isOpen_RegC
+module
+
+public import PrimePairNB.Paper2.M1.Fill.E1Common
+public import PrimePairNB.Paper2.M1.Fill.differentiableOn_verticalIntegral'
+public import PrimePairNB.Paper2.M1.Fill.half_le_Binf
+public import PrimePairNB.Paper2.M1.Fill.isOpen_RegC
 
 /-!
 # `Ic_differentiableOn`
@@ -12,6 +14,8 @@ On the line `Re w = c` no point is in `Σ_Q` (it would be in `F_δ` with `Re = c
 (`E1_norm_gs_le_far` far out, compactness of `K × [-|Y|, |Y|]` near the real axis). Then
 `differentiableOn_verticalIntegral'`.
 -/
+
+public section
 
 noncomputable section
 

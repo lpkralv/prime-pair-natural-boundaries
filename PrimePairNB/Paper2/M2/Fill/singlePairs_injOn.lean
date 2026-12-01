@@ -1,6 +1,10 @@
-import PrimePairNB.Paper2.M2.Rigidity
+module
+
+public import PrimePairNB.Paper2.M2.Rigidity
 
 /-! `singlePairs_injOn` of `Paper2/M2/Single.lean`. -/
+
+public section
 
 noncomputable section
 

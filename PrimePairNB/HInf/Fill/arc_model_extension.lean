@@ -1,9 +1,13 @@
-import PrimePairNB.HInf.Defs
-import Mathlib.Analysis.Complex.Convex
-import PrimePairNB.HInf.Fill.arc_model_mixed
+module
+
+public import PrimePairNB.HInf.Defs
+public import Mathlib.Analysis.Complex.Convex
+public import PrimePairNB.HInf.Fill.arc_model_mixed
 
 /-! A version of the derivative assembly using scalar parameter integrals.
 Joint continuity and holomorphy along the required affine lines suffice. -/
+
+public section
 noncomputable section
 open Complex Filter Topology Set Metric MeasureTheory
 open scoped Interval

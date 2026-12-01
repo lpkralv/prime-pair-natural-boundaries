@@ -1,4 +1,6 @@
-import PrimePairNB.Paper2.M1.Skeleton
+module
+
+public import PrimePairNB.Paper2.M1.Skeleton
 
 /-!
 # The kernel class (Section 4): definitions and small facts
@@ -9,6 +11,8 @@ paper's `k(z, s)`). This file needs only the facts about `Σ_Q` and `R_a` withou
 `Paper2.M1.Skeleton`. Nothing imports `Paper2/Statements.lean`.
 
 -/
+
+public section
 
 noncomputable section
 

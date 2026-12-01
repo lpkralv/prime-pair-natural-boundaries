@@ -1,5 +1,7 @@
-import PrimePairNB.ThmA.G18_LocalAccess
-import PrimePairNB.ThmA.Fill.CCommon
+module
+
+public import PrimePairNB.ThmA.G18_LocalAccess
+public import PrimePairNB.ThmA.Fill.CCommon
 
 /-!
 # `cauchyInt` (Cauchy-kernel interior point, continuation across)
@@ -8,6 +10,8 @@ For `Im δ > 0`, `∫_{w₁}^{w₂} f/(δ+u) = ∫ Q(δ,u) du + f(-δ)(Log(δ+w�
 (`GroupC.cauchy_split`) and `Log(δ+w₁) = Log(-δ-w₁) + iπ`; every term is holomorphic on
 `ball 0 ρ`.
 -/
+
+public section
 
 noncomputable section
 

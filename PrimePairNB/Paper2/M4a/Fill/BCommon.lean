@@ -1,5 +1,9 @@
-import PrimePairNB.Paper2.M4a.Fill.segment_subset_Str
-import PrimePairNB.ThmA.Fill.CCommon
+module
+
+public import PrimePairNB.Paper2.M4a.Fill.segment_subset_Str
+public import PrimePairNB.ThmA.Fill.CCommon
+
+public section
 
 noncomputable section
 open Complex Filter Topology Set Metric ComplexConjugate MeasureTheory

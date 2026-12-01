@@ -1,6 +1,10 @@
-import PrimePairNB.HInf.MixContinuation
-import PrimePairNB.HInf.MixObstruction
-import PrimePairNB.HInf.MixArithmetic
+module
+
+public import PrimePairNB.HInf.MixContinuation
+public import PrimePairNB.HInf.MixObstruction
+public import PrimePairNB.HInf.MixArithmetic
+
+public section
 
 noncomputable section
 open Complex Filter Topology Set Metric MeasureTheory

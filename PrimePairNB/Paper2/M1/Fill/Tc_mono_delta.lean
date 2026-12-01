@@ -1,5 +1,7 @@
-import PrimePairNB.Paper2.M1.Kernel
-import PrimePairNB.Paper2.M1.Fill.Fdelta_spec
+module
+
+public import PrimePairNB.Paper2.M1.Kernel
+public import PrimePairNB.Paper2.M1.Fill.Fdelta_spec
 
 /-!
 # `Tc_mono_delta`
@@ -7,6 +9,8 @@ import PrimePairNB.Paper2.M1.Fill.Fdelta_spec
 Shrinking `δ` to `δ' ≤ δ` adds to `F_δ` only points `a` with `Re a ≤ B_∞ + δ < c` and `σ - Re a > c + δ`, where
 both indicators of `ν` vanish.
 -/
+
+public section
 
 noncomputable section
 

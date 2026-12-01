@@ -1,7 +1,11 @@
-import PrimePairNB.HInf.Defs
+module
+
+public import PrimePairNB.HInf.Defs
 
 /-! Proof of `isOpen_Uth`. The helpers `rayW_eq`, `isClosed_rayW_Uth`, `exists_finite_cuts` are also used by
 `Fill/Pth_local.lean`. -/
+
+public section
 
 noncomputable section
 

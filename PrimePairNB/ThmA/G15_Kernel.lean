@@ -1,4 +1,6 @@
-import PrimePairNB.ThmA.G14_Geometry
+module
+
+public import PrimePairNB.ThmA.G14_Geometry
 
 /-!
 # Parametric integrals, the kernel, `X_α`, the branch `P_v`, and `P` along `s - 𝒮`
@@ -11,6 +13,8 @@ The lemmas `differentiableOn_intervalIntegral_of_continuousOn`, `J_spec`, `X_der
 `Fill/<name>.lean`; `X_differentiableOn`, `Mon_analyticOn` and `MSpan_analyticOn` are in
 `Fill/J_spec.lean` and `Eaux_spec` is in `Fill/exists_Eaux.lean`.
 -/
+
+public section
 
 noncomputable section
 

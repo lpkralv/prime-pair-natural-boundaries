@@ -1,6 +1,10 @@
-import PrimePairNB.Paper2.M2.Fill.BCommon
+module
+
+public import PrimePairNB.Paper2.M2.Fill.BCommon
 
 /-! `eventually_four_mul_log_le` (`Single.lean`). The proof is `eventually_four_mul_log_leB` in `Fill/BCommon.lean`. -/
+
+public section
 
 noncomputable section
 

@@ -1,5 +1,9 @@
-import PrimePairNB.ThmA.G15_Kernel
-import PrimePairNB.ThmA.Fill.differentiableOn_intervalIntegral_of_continuousOn
+module
+
+public import PrimePairNB.ThmA.G15_Kernel
+public import PrimePairNB.ThmA.Fill.differentiableOn_intervalIntegral_of_continuousOn
+
+public section
 
 noncomputable section
 

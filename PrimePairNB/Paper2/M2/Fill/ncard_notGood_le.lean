@@ -1,6 +1,8 @@
-import PrimePairNB.Paper2.M2.Rigidity
-import PrimePairNB.Paper2.M2.Fill.ncard_zeros_le_Nzero
-import PrimePairNB.Paper2.M2.Fill.Nzero_le_mul_log
+module
+
+public import PrimePairNB.Paper2.M2.Rigidity
+public import PrimePairNB.Paper2.M2.Fill.ncard_zeros_le_Nzero
+public import PrimePairNB.Paper2.M2.Fill.Nzero_le_mul_log
 
 /-! `ncard_notGood_le` of `Paper2/M2/Single.lean`.
 
@@ -8,6 +10,8 @@ For each bad pair `p = (ρ, q)` choose a representation `(ρ', k) ≠ (ρ, q)` o
 `lem_rigidity_proof` puts `Φ p` among the zeros with `0 < Im ≤ 2X`; `lem_rigidity_converse_proof` bounds each fibre
 of `Φ` by `2` (the fibre lies in `rigPairs z`). So `#bad ≤ 2 N(2X) ≤ 4X log(2X)`. If the bad set is infinite its
 `ncard` is `0` and the bound is trivial. -/
+
+public section
 
 noncomputable section
 
@@ -18,11 +22,11 @@ namespace GoldbachBoundaries.Paper2.M2
 open GoldbachBoundaries GoldbachBoundaries.Paper2 GoldbachBoundaries.Paper2.M1
 
 /-- `p` has a representation other than itself. -/
-def notGoodHasOtherRep (p : ℂ × ℕ) : Prop :=
+@[expose] def notGoodHasOtherRep (p : ℂ × ℕ) : Prop :=
   ∃ ρ' : ℂ, ∃ k : ℕ, IsRep (p.1 / (p.2 : ℂ)) ρ' k ∧ (ρ', k) ≠ p
 
 /-- The chosen zero `ζ*` of a pair with another representation (junk `0` otherwise). -/
-def notGoodZeta (p : ℂ × ℕ) : ℂ := by
+@[expose] def notGoodZeta (p : ℂ × ℕ) : ℂ := by
   classical
   exact if h : notGoodHasOtherRep p then zetaStar (Classical.choose h) (Classical.choose (Classical.choose_spec h)) p.2
     else 0

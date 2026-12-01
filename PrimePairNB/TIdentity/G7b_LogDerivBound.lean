@@ -1,5 +1,7 @@
-import PrimePairNB.TIdentity.Basic
-import Mathlib.Analysis.Complex.BorelCaratheodory
+module
+
+public import PrimePairNB.TIdentity.Basic
+public import Mathlib.Analysis.Complex.BorelCaratheodory
 
 /-!
 # logarithmic-derivative bound from Borel–Carathéodory
@@ -16,6 +18,8 @@ circle of radius `r' = (R+r)/2` and Borel–Carathéodory there: `4A(R+r)²/(R-r
 With `J` a logarithm of `f(z₀ + ·)/f(z₀)`, `Re J = log|f| - log|f z₀| ≤ log M = A > 0` (as
 `M > 1`), and `J' = f'/f`. This is exactly the constant in the statement, `16 log M R²/(R-r)³`.
 -/
+
+public section
 
 noncomputable section
 
@@ -99,7 +103,7 @@ theorem BorelCaratheodoryDeriv {M r R : ℝ} {f : ℂ → ℂ} {z : ℂ}
     (hyp_z : z ∈ Metric.closedBall 0 r) :
     ‖deriv f z‖ ≤ 16 * M * R ^ 2 / (R - r) ^ 3 := by
   have hr' : 2 * M * ((R + r) / 2) ^ 2 / ((R - (R + r) / 2) * ((R + r) / 2 - r) ^ 2) =
-      4 * M * (R + r) ^ 2 / (R - r) ^ 3 := by field_simp; ring
+      4 * M * (R + r) ^ 2 / (R - r) ^ 3 := by field_simp (disch := linarith); ring
   calc ‖deriv f z‖
     _ ≤ 4 * M * (R + r) ^ 2 / (R - r) ^ 3 := hr' ▸
       DerivativeBound Mpos rpos (by linarith) (by linarith)

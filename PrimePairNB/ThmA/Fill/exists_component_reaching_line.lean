@@ -1,4 +1,6 @@
-import PrimePairNB.ThmA.G20_Branches
+module
+
+public import PrimePairNB.ThmA.G20_Branches
 
 /-!
 # `exists_component_reaching_line`
@@ -8,6 +10,8 @@ the connected `W` (else `W ⊆ U ⊆ ℍ`, but `W` meets `σ = 1`), so some `x �
 outside `U`; `x ∉ ℍ` (else a ball about `x` inside `W ∩ ℍ` meets `U`, so lies in `U`), and
 `Re x ≥ 1`, so `x = 1 + iy`. A ball `Δ(x, r) ⊆ W` has `Δ ∩ ℍ` convex and meeting `U`, so inside `U`.
 -/
+
+public section
 
 noncomputable section
 

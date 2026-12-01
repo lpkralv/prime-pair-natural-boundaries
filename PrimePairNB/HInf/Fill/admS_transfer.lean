@@ -1,10 +1,14 @@
-import PrimePairNB.HInf.Fill.exists_admS
+module
+
+public import PrimePairNB.HInf.Fill.exists_admS
 
 /-!
 # `admS_transfer`
 
 The change of variable `v = 2s + 1` on germ chains: the path is scaled and each function is precomposed with `(v - 1)/2`.
 -/
+
+public section
 
 noncomputable section
 

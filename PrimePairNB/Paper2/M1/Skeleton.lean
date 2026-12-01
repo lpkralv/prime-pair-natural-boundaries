@@ -1,59 +1,61 @@
-import PrimePairNB.Paper2.M1.Kernel
-import PrimePairNB.Paper2.M1.Fill.Binf_le_Bsup_le_one
-import PrimePairNB.Paper2.M1.BNumbers
-import PrimePairNB.Paper2.M1.Fill.BCommon
-import PrimePairNB.Paper2.M1.Fill.finite_zeros_re_gt
-import PrimePairNB.Paper2.M1.Fill.Bsup_facts
-import PrimePairNB.Paper2.M1.Fill.Bsup_lt_one_of_Hinf
-import PrimePairNB.Paper2.M1.Fill.Fdelta_spec
-import PrimePairNB.Paper2.M1.Fill.IcQ_congr
-import PrimePairNB.Paper2.M1.Fill.Ic_differentiableOn
-import PrimePairNB.Paper2.M1.Fill.Ic_sub_Ic
-import PrimePairNB.Paper2.M1.Fill.Qcont_conj
-import PrimePairNB.Paper2.M1.Fill.Rcoef_eq_finsum
-import PrimePairNB.Paper2.M1.Fill.Rcoef_inv
-import PrimePairNB.Paper2.M1.Fill.Rcoef_real_conj
-import PrimePairNB.Paper2.M1.Fill.T_differentiableOn
-import PrimePairNB.Paper2.M1.Fill.T_eq_verticalIntegral'_KerS
-import PrimePairNB.Paper2.M1.Fill.TcQ_congr
-import PrimePairNB.Paper2.M1.Fill.Tc_analyticAt
-import PrimePairNB.Paper2.M1.Fill.Tc_eq_T
-import PrimePairNB.Paper2.M1.Fill.Tc_indep
-import PrimePairNB.Paper2.M1.Fill.Tc_meromorphicAt
-import PrimePairNB.Paper2.M1.Fill.Tc_mono_delta
-import PrimePairNB.Paper2.M1.Fill.Tcont_conj
-import PrimePairNB.Paper2.M1.Fill.Tcont_props
-import PrimePairNB.Paper2.M1.Fill.conj_mem_poleSetQ
-import PrimePairNB.Paper2.M1.Fill.differentiableOn_verticalIntegral'
-import PrimePairNB.Paper2.M1.Fill.eventuallyEq_Tcont_of_codiscrete
-import PrimePairNB.Paper2.M1.Fill.exists_adm_reg
-import PrimePairNB.Paper2.M1.Fill.exists_goodHeight
-import PrimePairNB.Paper2.M1.Fill.finsum_nu_eq_pairSum
-import PrimePairNB.Paper2.M1.Fill.half_le_Binf
-import PrimePairNB.Paper2.M1.Fill.hasResidue_Qcont_Rcoef
-import PrimePairNB.Paper2.M1.Fill.hasResidue_Tc
-import PrimePairNB.Paper2.M1.Fill.hasResidue_Tcont
-import PrimePairNB.Paper2.M1.Fill.KernelCommon
-import PrimePairNB.Paper2.M1.Fill.isOpen_RegC
-import PrimePairNB.Paper2.M1.Fill.isQCont_eventuallyEq
-import PrimePairNB.Paper2.M1.Fill.mellin_one_add_cpow_neg
-import PrimePairNB.Paper2.M1.Fill.meromorphicOn_term
-import PrimePairNB.Paper2.M1.Fill.meromorphicOrderAt_Qcont_ge
-import PrimePairNB.Paper2.M1.Fill.meromorphicOrderAt_Qcont_neg_iff
-import PrimePairNB.Paper2.M1.Fill.norm_KerS_mul_pow_le
-import PrimePairNB.Paper2.M1.Fill.norm_Qcont_le_growth
-import PrimePairNB.Paper2.M1.Fill.E1Common
-import PrimePairNB.Paper2.M1.Fill.norm_negLogDerivZeta_le_strip
-import PrimePairNB.Paper2.M1.Fill.norm_sigmaTail_two_le
-import PrimePairNB.Paper2.M1.Fill.not_mem_poleSetQ_of_goodHeight
-import PrimePairNB.Paper2.M1.Fill.one_add_cpow_neg_eq_verticalIntegral'
-import PrimePairNB.Paper2.M1.Fill.pinchPairs_finite
-import PrimePairNB.Paper2.M1.Fill.poleSetQ_re_le_Bsup
-import PrimePairNB.Paper2.M1.Fill.pinch_locallyFinite
-import PrimePairNB.Paper2.M1.Fill.poleSetQ_locallyFinite
-import PrimePairNB.Paper2.M1.Fill.poleSetQ_re_bounds
-import PrimePairNB.Paper2.M1.Fill.sum_zetaMult_window_le
-import PrimePairNB.Paper2.M1.Fill.verticalIntegral'_eq_add_sum_of_simplePoles
+module
+
+public import PrimePairNB.Paper2.M1.Kernel
+public import PrimePairNB.Paper2.M1.Fill.Binf_le_Bsup_le_one
+public import PrimePairNB.Paper2.M1.BNumbers
+public import PrimePairNB.Paper2.M1.Fill.BCommon
+public import PrimePairNB.Paper2.M1.Fill.finite_zeros_re_gt
+public import PrimePairNB.Paper2.M1.Fill.Bsup_facts
+public import PrimePairNB.Paper2.M1.Fill.Bsup_lt_one_of_Hinf
+public import PrimePairNB.Paper2.M1.Fill.Fdelta_spec
+public import PrimePairNB.Paper2.M1.Fill.IcQ_congr
+public import PrimePairNB.Paper2.M1.Fill.Ic_differentiableOn
+public import PrimePairNB.Paper2.M1.Fill.Ic_sub_Ic
+public import PrimePairNB.Paper2.M1.Fill.Qcont_conj
+public import PrimePairNB.Paper2.M1.Fill.Rcoef_eq_finsum
+public import PrimePairNB.Paper2.M1.Fill.Rcoef_inv
+public import PrimePairNB.Paper2.M1.Fill.Rcoef_real_conj
+public import PrimePairNB.Paper2.M1.Fill.T_differentiableOn
+public import PrimePairNB.Paper2.M1.Fill.T_eq_verticalIntegral'_KerS
+public import PrimePairNB.Paper2.M1.Fill.TcQ_congr
+public import PrimePairNB.Paper2.M1.Fill.Tc_analyticAt
+public import PrimePairNB.Paper2.M1.Fill.Tc_eq_T
+public import PrimePairNB.Paper2.M1.Fill.Tc_indep
+public import PrimePairNB.Paper2.M1.Fill.Tc_meromorphicAt
+public import PrimePairNB.Paper2.M1.Fill.Tc_mono_delta
+public import PrimePairNB.Paper2.M1.Fill.Tcont_conj
+public import PrimePairNB.Paper2.M1.Fill.Tcont_props
+public import PrimePairNB.Paper2.M1.Fill.conj_mem_poleSetQ
+public import PrimePairNB.Paper2.M1.Fill.differentiableOn_verticalIntegral'
+public import PrimePairNB.Paper2.M1.Fill.eventuallyEq_Tcont_of_codiscrete
+public import PrimePairNB.Paper2.M1.Fill.exists_adm_reg
+public import PrimePairNB.Paper2.M1.Fill.exists_goodHeight
+public import PrimePairNB.Paper2.M1.Fill.finsum_nu_eq_pairSum
+public import PrimePairNB.Paper2.M1.Fill.half_le_Binf
+public import PrimePairNB.Paper2.M1.Fill.hasResidue_Qcont_Rcoef
+public import PrimePairNB.Paper2.M1.Fill.hasResidue_Tc
+public import PrimePairNB.Paper2.M1.Fill.hasResidue_Tcont
+public import PrimePairNB.Paper2.M1.Fill.KernelCommon
+public import PrimePairNB.Paper2.M1.Fill.isOpen_RegC
+public import PrimePairNB.Paper2.M1.Fill.isQCont_eventuallyEq
+public import PrimePairNB.Paper2.M1.Fill.mellin_one_add_cpow_neg
+public import PrimePairNB.Paper2.M1.Fill.meromorphicOn_term
+public import PrimePairNB.Paper2.M1.Fill.meromorphicOrderAt_Qcont_ge
+public import PrimePairNB.Paper2.M1.Fill.meromorphicOrderAt_Qcont_neg_iff
+public import PrimePairNB.Paper2.M1.Fill.norm_KerS_mul_pow_le
+public import PrimePairNB.Paper2.M1.Fill.norm_Qcont_le_growth
+public import PrimePairNB.Paper2.M1.Fill.E1Common
+public import PrimePairNB.Paper2.M1.Fill.norm_negLogDerivZeta_le_strip
+public import PrimePairNB.Paper2.M1.Fill.norm_sigmaTail_two_le
+public import PrimePairNB.Paper2.M1.Fill.not_mem_poleSetQ_of_goodHeight
+public import PrimePairNB.Paper2.M1.Fill.one_add_cpow_neg_eq_verticalIntegral'
+public import PrimePairNB.Paper2.M1.Fill.pinchPairs_finite
+public import PrimePairNB.Paper2.M1.Fill.poleSetQ_re_le_Bsup
+public import PrimePairNB.Paper2.M1.Fill.pinch_locallyFinite
+public import PrimePairNB.Paper2.M1.Fill.poleSetQ_locallyFinite
+public import PrimePairNB.Paper2.M1.Fill.poleSetQ_re_bounds
+public import PrimePairNB.Paper2.M1.Fill.sum_zetaMult_window_le
+public import PrimePairNB.Paper2.M1.Fill.verticalIntegral'_eq_add_sum_of_simplePoles
 
 /-!
 # Targets for `Paper2/Statements.lean` from the lemmas of this directory
@@ -65,6 +67,8 @@ Each `*_proof` theorem has the statement of the theorem of the same name (withou
 `thm_cont` and `thm_residue` carry (Z6) in their statements; the proofs here use the polynomial Gamma decay
 of the RH development instead of Stirling, so they do not use it.
 -/
+
+public section
 
 noncomputable section
 

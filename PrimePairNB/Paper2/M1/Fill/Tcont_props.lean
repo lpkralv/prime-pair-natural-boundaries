@@ -1,12 +1,16 @@
-import PrimePairNB.Paper2.M1.Fill.Binf_le_Bsup_le_one
-import PrimePairNB.Paper2.M1.Fill.E2Common
-import PrimePairNB.Paper2.M1.Fill.T_differentiableOn
-import PrimePairNB.Paper2.M1.Fill.Tc_analyticAt
-import PrimePairNB.Paper2.M1.Fill.Tc_indep
-import PrimePairNB.Paper2.M1.Fill.Tc_meromorphicAt
-import PrimePairNB.Paper2.M1.Fill.exists_adm_reg
-import PrimePairNB.Paper2.M1.Fill.isOpen_RegC
-import PrimePairNB.Paper2.M1.Fill.pinch_locallyFinite
+module
+
+public import PrimePairNB.Paper2.M1.Fill.Binf_le_Bsup_le_one
+public import PrimePairNB.Paper2.M1.Fill.E2Common
+public import PrimePairNB.Paper2.M1.Fill.T_differentiableOn
+public import PrimePairNB.Paper2.M1.Fill.Tc_analyticAt
+public import PrimePairNB.Paper2.M1.Fill.Tc_indep
+public import PrimePairNB.Paper2.M1.Fill.Tc_meromorphicAt
+public import PrimePairNB.Paper2.M1.Fill.exists_adm_reg
+public import PrimePairNB.Paper2.M1.Fill.isOpen_RegC
+public import PrimePairNB.Paper2.M1.Fill.pinch_locallyFinite
+
+public section
 
 noncomputable section
 open Complex Filter Topology Set Metric ComplexConjugate MeasureTheory

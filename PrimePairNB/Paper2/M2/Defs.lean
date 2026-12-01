@@ -1,59 +1,61 @@
-import PrimePairNB.Paper2.M1.Kernel
-import PrimePairNB.Paper2.M1.Fill.Binf_le_Bsup_le_one
-import PrimePairNB.Paper2.M1.BNumbers
-import PrimePairNB.Paper2.M1.Fill.BCommon
-import PrimePairNB.Paper2.M1.Fill.finite_zeros_re_gt
-import PrimePairNB.Paper2.M1.Fill.Bsup_facts
-import PrimePairNB.Paper2.M1.Fill.Bsup_lt_one_of_Hinf
-import PrimePairNB.Paper2.M1.Fill.Fdelta_spec
-import PrimePairNB.Paper2.M1.Fill.IcQ_congr
-import PrimePairNB.Paper2.M1.Fill.Ic_differentiableOn
-import PrimePairNB.Paper2.M1.Fill.Ic_sub_Ic
-import PrimePairNB.Paper2.M1.Fill.Qcont_conj
-import PrimePairNB.Paper2.M1.Fill.Rcoef_eq_finsum
-import PrimePairNB.Paper2.M1.Fill.Rcoef_inv
-import PrimePairNB.Paper2.M1.Fill.Rcoef_real_conj
-import PrimePairNB.Paper2.M1.Fill.T_differentiableOn
-import PrimePairNB.Paper2.M1.Fill.T_eq_verticalIntegral'_KerS
-import PrimePairNB.Paper2.M1.Fill.TcQ_congr
-import PrimePairNB.Paper2.M1.Fill.Tc_analyticAt
-import PrimePairNB.Paper2.M1.Fill.Tc_eq_T
-import PrimePairNB.Paper2.M1.Fill.Tc_indep
-import PrimePairNB.Paper2.M1.Fill.Tc_meromorphicAt
-import PrimePairNB.Paper2.M1.Fill.Tc_mono_delta
-import PrimePairNB.Paper2.M1.Fill.Tcont_conj
-import PrimePairNB.Paper2.M1.Fill.Tcont_props
-import PrimePairNB.Paper2.M1.Fill.conj_mem_poleSetQ
-import PrimePairNB.Paper2.M1.Fill.differentiableOn_verticalIntegral'
-import PrimePairNB.Paper2.M1.Fill.eventuallyEq_Tcont_of_codiscrete
-import PrimePairNB.Paper2.M1.Fill.exists_adm_reg
-import PrimePairNB.Paper2.M1.Fill.exists_goodHeight
-import PrimePairNB.Paper2.M1.Fill.finsum_nu_eq_pairSum
-import PrimePairNB.Paper2.M1.Fill.half_le_Binf
-import PrimePairNB.Paper2.M1.Fill.hasResidue_Qcont_Rcoef
-import PrimePairNB.Paper2.M1.Fill.hasResidue_Tc
-import PrimePairNB.Paper2.M1.Fill.hasResidue_Tcont
-import PrimePairNB.Paper2.M1.Fill.KernelCommon
-import PrimePairNB.Paper2.M1.Fill.isOpen_RegC
-import PrimePairNB.Paper2.M1.Fill.isQCont_eventuallyEq
-import PrimePairNB.Paper2.M1.Fill.mellin_one_add_cpow_neg
-import PrimePairNB.Paper2.M1.Fill.meromorphicOn_term
-import PrimePairNB.Paper2.M1.Fill.meromorphicOrderAt_Qcont_ge
-import PrimePairNB.Paper2.M1.Fill.meromorphicOrderAt_Qcont_neg_iff
-import PrimePairNB.Paper2.M1.Fill.norm_KerS_mul_pow_le
-import PrimePairNB.Paper2.M1.Fill.norm_Qcont_le_growth
-import PrimePairNB.Paper2.M1.Fill.E1Common
-import PrimePairNB.Paper2.M1.Fill.norm_negLogDerivZeta_le_strip
-import PrimePairNB.Paper2.M1.Fill.norm_sigmaTail_two_le
-import PrimePairNB.Paper2.M1.Fill.not_mem_poleSetQ_of_goodHeight
-import PrimePairNB.Paper2.M1.Fill.one_add_cpow_neg_eq_verticalIntegral'
-import PrimePairNB.Paper2.M1.Fill.pinchPairs_finite
-import PrimePairNB.Paper2.M1.Fill.poleSetQ_re_le_Bsup
-import PrimePairNB.Paper2.M1.Fill.pinch_locallyFinite
-import PrimePairNB.Paper2.M1.Fill.poleSetQ_locallyFinite
-import PrimePairNB.Paper2.M1.Fill.poleSetQ_re_bounds
-import PrimePairNB.Paper2.M1.Fill.sum_zetaMult_window_le
-import PrimePairNB.Paper2.M1.Fill.verticalIntegral'_eq_add_sum_of_simplePoles
+module
+
+public import PrimePairNB.Paper2.M1.Kernel
+public import PrimePairNB.Paper2.M1.Fill.Binf_le_Bsup_le_one
+public import PrimePairNB.Paper2.M1.BNumbers
+public import PrimePairNB.Paper2.M1.Fill.BCommon
+public import PrimePairNB.Paper2.M1.Fill.finite_zeros_re_gt
+public import PrimePairNB.Paper2.M1.Fill.Bsup_facts
+public import PrimePairNB.Paper2.M1.Fill.Bsup_lt_one_of_Hinf
+public import PrimePairNB.Paper2.M1.Fill.Fdelta_spec
+public import PrimePairNB.Paper2.M1.Fill.IcQ_congr
+public import PrimePairNB.Paper2.M1.Fill.Ic_differentiableOn
+public import PrimePairNB.Paper2.M1.Fill.Ic_sub_Ic
+public import PrimePairNB.Paper2.M1.Fill.Qcont_conj
+public import PrimePairNB.Paper2.M1.Fill.Rcoef_eq_finsum
+public import PrimePairNB.Paper2.M1.Fill.Rcoef_inv
+public import PrimePairNB.Paper2.M1.Fill.Rcoef_real_conj
+public import PrimePairNB.Paper2.M1.Fill.T_differentiableOn
+public import PrimePairNB.Paper2.M1.Fill.T_eq_verticalIntegral'_KerS
+public import PrimePairNB.Paper2.M1.Fill.TcQ_congr
+public import PrimePairNB.Paper2.M1.Fill.Tc_analyticAt
+public import PrimePairNB.Paper2.M1.Fill.Tc_eq_T
+public import PrimePairNB.Paper2.M1.Fill.Tc_indep
+public import PrimePairNB.Paper2.M1.Fill.Tc_meromorphicAt
+public import PrimePairNB.Paper2.M1.Fill.Tc_mono_delta
+public import PrimePairNB.Paper2.M1.Fill.Tcont_conj
+public import PrimePairNB.Paper2.M1.Fill.Tcont_props
+public import PrimePairNB.Paper2.M1.Fill.conj_mem_poleSetQ
+public import PrimePairNB.Paper2.M1.Fill.differentiableOn_verticalIntegral'
+public import PrimePairNB.Paper2.M1.Fill.eventuallyEq_Tcont_of_codiscrete
+public import PrimePairNB.Paper2.M1.Fill.exists_adm_reg
+public import PrimePairNB.Paper2.M1.Fill.exists_goodHeight
+public import PrimePairNB.Paper2.M1.Fill.finsum_nu_eq_pairSum
+public import PrimePairNB.Paper2.M1.Fill.half_le_Binf
+public import PrimePairNB.Paper2.M1.Fill.hasResidue_Qcont_Rcoef
+public import PrimePairNB.Paper2.M1.Fill.hasResidue_Tc
+public import PrimePairNB.Paper2.M1.Fill.hasResidue_Tcont
+public import PrimePairNB.Paper2.M1.Fill.KernelCommon
+public import PrimePairNB.Paper2.M1.Fill.isOpen_RegC
+public import PrimePairNB.Paper2.M1.Fill.isQCont_eventuallyEq
+public import PrimePairNB.Paper2.M1.Fill.mellin_one_add_cpow_neg
+public import PrimePairNB.Paper2.M1.Fill.meromorphicOn_term
+public import PrimePairNB.Paper2.M1.Fill.meromorphicOrderAt_Qcont_ge
+public import PrimePairNB.Paper2.M1.Fill.meromorphicOrderAt_Qcont_neg_iff
+public import PrimePairNB.Paper2.M1.Fill.norm_KerS_mul_pow_le
+public import PrimePairNB.Paper2.M1.Fill.norm_Qcont_le_growth
+public import PrimePairNB.Paper2.M1.Fill.E1Common
+public import PrimePairNB.Paper2.M1.Fill.norm_negLogDerivZeta_le_strip
+public import PrimePairNB.Paper2.M1.Fill.norm_sigmaTail_two_le
+public import PrimePairNB.Paper2.M1.Fill.not_mem_poleSetQ_of_goodHeight
+public import PrimePairNB.Paper2.M1.Fill.one_add_cpow_neg_eq_verticalIntegral'
+public import PrimePairNB.Paper2.M1.Fill.pinchPairs_finite
+public import PrimePairNB.Paper2.M1.Fill.poleSetQ_re_le_Bsup
+public import PrimePairNB.Paper2.M1.Fill.pinch_locallyFinite
+public import PrimePairNB.Paper2.M1.Fill.poleSetQ_locallyFinite
+public import PrimePairNB.Paper2.M1.Fill.poleSetQ_re_bounds
+public import PrimePairNB.Paper2.M1.Fill.sum_zetaMult_window_le
+public import PrimePairNB.Paper2.M1.Fill.verticalIntegral'_eq_add_sum_of_simplePoles
 
 /-!
 # Definitions for the proof of the boundary theorem for `T` (Paper, Theorem 1.1)
@@ -76,6 +78,8 @@ the targets restate its statements verbatim. The files in dependency order: `QCo
 * `LambdaSet y ε`: the set of `prop_Lambda_proof`.
 -/
 
+public section
+
 noncomputable section
 
 open Complex Filter Topology Set Metric ComplexConjugate MeasureTheory
@@ -85,30 +89,30 @@ namespace GoldbachBoundaries.Paper2.M2
 open GoldbachBoundaries GoldbachBoundaries.Paper2 GoldbachBoundaries.Paper2.M1
 
 /-- `𝒮_H = {a ∈ Σ_Q ∖ {1} : Re a > 1 - B, |Im a| ≤ H}` (proof of the boundary theorem). -/
-def SH (H : ℝ) : Set ℂ := {a | a ∈ PoleSetQ ∧ a ≠ 1 ∧ 1 - Bsup < a.re ∧ |a.im| ≤ H}
+@[expose] def SH (H : ℝ) : Set ℂ := {a | a ∈ PoleSetQ ∧ a ≠ 1 ∧ 1 - Bsup < a.re ∧ |a.im| ≤ H}
 
 /-- The points `u` with `0 < Re u ≤ 1`, `|Im u| ≤ Y` that have a competing pair below height `H`: an ordered pair
 `(a, b) ∈ Σ_Q²`, `a + b = 1 + u`, other than `(1, u)`, `(u, 1)`, with `|Im a| ≤ H`. A good pair `(ρ, q)` is
 *near-bad* exactly when `ρ/q ∈ NearBad H Y`. -/
-def NearBad (H Y : ℝ) : Set ℂ :=
+@[expose] def NearBad (H Y : ℝ) : Set ℂ :=
   {u | 0 < u.re ∧ u.re ≤ 1 ∧ |u.im| ≤ Y ∧
     ∃ p ∈ pinchPairs (1 + u), p ≠ (1, u) ∧ p ≠ (u, 1) ∧ |p.1.im| ≤ H}
 
 /-- The pairs `(ρ, q)` of the rigidity lemma (converse; Paper, Lemma 3.2) with `ζ* = z`: `ρ = 1/2 + iγ` a zero, `γ > 0`, `q` prime, and a
 representation `(ρ', k) ≠ (ρ, q)` of `ρ/q` with `zetaStar ρ' k q = z`. The same set as in `lem_rigidity_converse`. -/
-def rigPairs (z : ℂ) : Set (ℂ × ℕ) :=
+@[expose] def rigPairs (z : ℂ) : Set (ℂ × ℕ) :=
   {p : ℂ × ℕ | p.1 ∈ NontrivialZeros ∧ p.1.re = 1 / 2 ∧ 0 < p.1.im ∧ p.2.Prime ∧
     ∃ ρ' : ℂ, ∃ k : ℕ, IsRep (p.1 / (p.2 : ℂ)) ρ' k ∧ (ρ', k) ≠ p ∧ zetaStar ρ' k p.2 = z}
 
 /-- The pair `(ρ, q)` recovered from `q` and `ρ' = w`: `k = 2q Re w`, `ρ = q w / k`. -/
-def pairOf (q : ℕ) (w : ℂ) : ℂ × ℕ := ((q : ℂ) * w / ((2 * q * w.re : ℝ) : ℂ), q)
+@[expose] def pairOf (q : ℕ) (w : ℂ) : ℂ × ℕ := ((q : ℂ) * w / ((2 * q * w.re : ℝ) : ℂ), q)
 
 /-- The recipe of the rigidity lemma (Paper, Lemma 3.2): `q = d` if `d` is odd, `q = d/2` if `d` is even. -/
-def qOfDen (d : ℕ) : ℕ := if Odd d then d else d / 2
+@[expose] def qOfDen (d : ℕ) : ℕ := if Odd d then d else d / 2
 
 /-- The set of `prop_Lambda_proof`: points `s₀ = 1 + ρ/q` (`ρ` a zero on the critical line, `q` prime) in
 `Δ(1 + iy, ε)` with `𝓡(s₀) ≠ 0`. -/
-def LambdaSet (y ε : ℝ) : Set ℂ :=
+@[expose] def LambdaSet (y ε : ℝ) : Set ℂ :=
   {s₀ : ℂ | ∃ ρ ∈ NontrivialZeros, ρ.re = 1 / 2 ∧ ∃ q : ℕ, q.Prime ∧ s₀ = 1 + ρ / (q : ℂ) ∧
     s₀ ∈ ball (1 + (y : ℂ) * I) ε ∧ pairSum s₀ ≠ 0}
 

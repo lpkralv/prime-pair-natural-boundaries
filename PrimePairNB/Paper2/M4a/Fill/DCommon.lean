@@ -1,15 +1,19 @@
-import PrimePairNB.Paper2.M4a.Defs
-import PrimePairNB.SigmaFinite
-import PrimePairNB.Density
-import PrimePairNB.Paper2.M4a.Fill.segment_subset_Str
-import PrimePairNB.Paper2.M4a.Fill.BCommon
-import PrimePairNB.Paper2.M4a.Fill.hasDerivAt_Jseg_of_H2b
+module
+
+public import PrimePairNB.Paper2.M4a.Defs
+public import PrimePairNB.SigmaFinite
+public import PrimePairNB.Density
+public import PrimePairNB.Paper2.M4a.Fill.segment_subset_Str
+public import PrimePairNB.Paper2.M4a.Fill.BCommon
+public import PrimePairNB.Paper2.M4a.Fill.hasDerivAt_Jseg_of_H2b
 
 /-!
 # Shared helpers for the kernel bounds
 
 Helpers for the bounds on the Mellin–Barnes kernel.
 -/
+
+public section
 
 noncomputable section
 

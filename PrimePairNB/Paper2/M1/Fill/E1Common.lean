@@ -1,11 +1,13 @@
-import PrimePairNB.Paper2.M1.Kernel
-import PrimePairNB.TIdentity.G8d_ContourShift
-import PrimePairNB.Paper2.M1.Fill.exists_goodHeight
-import PrimePairNB.Paper2.M1.Fill.half_le_Binf
-import PrimePairNB.Paper2.M1.Fill.hasResidue_Qcont_Rcoef
-import PrimePairNB.Paper2.M1.Fill.norm_KerS_mul_pow_le
-import PrimePairNB.Paper2.M1.Fill.norm_Qcont_le_growth
-import PrimePairNB.Paper2.M1.Fill.verticalIntegral'_eq_add_sum_of_simplePoles
+module
+
+public import PrimePairNB.Paper2.M1.Kernel
+public import PrimePairNB.TIdentity.G8d_ContourShift
+public import PrimePairNB.Paper2.M1.Fill.exists_goodHeight
+public import PrimePairNB.Paper2.M1.Fill.half_le_Binf
+public import PrimePairNB.Paper2.M1.Fill.hasResidue_Qcont_Rcoef
+public import PrimePairNB.Paper2.M1.Fill.norm_KerS_mul_pow_le
+public import PrimePairNB.Paper2.M1.Fill.norm_Qcont_le_growth
+public import PrimePairNB.Paper2.M1.Fill.verticalIntegral'_eq_add_sum_of_simplePoles
 
 /-!
 # Shared helpers for the contour shifts
@@ -15,6 +17,8 @@ Real proofs of the bound `E1_norm_gs_le_far`, the generic shift of the integrand
 `a ∈ Σ_Q` and right points `s - b`), and the bookkeeping of `F_δ` sums. The contour-shift files in this directory
 are thin wrappers around these.
 -/
+
+public section
 
 noncomputable section
 

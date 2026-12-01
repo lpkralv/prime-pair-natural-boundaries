@@ -1,6 +1,8 @@
-import PrimePairNB.Paper2.M1.Fill.E1Common
-import PrimePairNB.Paper2.M1.Fill.Fdelta_spec
-import PrimePairNB.Paper2.M1.Fill.half_le_Binf
+module
+
+public import PrimePairNB.Paper2.M1.Fill.E1Common
+public import PrimePairNB.Paper2.M1.Fill.Fdelta_spec
+public import PrimePairNB.Paper2.M1.Fill.half_le_Binf
 
 /-!
 # `Ic_sub_Ic`: the shift between two admissible lines
@@ -10,6 +12,8 @@ Between the lines `c' < c` the poles of `g_s(w) = K_s(w) Q(w) Q(s - w)` are the 
 (residue `-R_b K_s(b) Q(s - b)`). The two sets are disjoint because `s ∉ Π`; no pole lies on either line by
 admissibility and the two region conditions.
 -/
+
+public section
 
 noncomputable section
 

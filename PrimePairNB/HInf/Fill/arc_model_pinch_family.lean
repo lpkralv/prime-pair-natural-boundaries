@@ -1,5 +1,9 @@
-import PrimePairNB.HInf.Fill.arc_model_family
-import PrimePairNB.HInf.Fill.exists_arc
+module
+
+public import PrimePairNB.HInf.Fill.arc_model_family
+public import PrimePairNB.HInf.Fill.exists_arc
+
+public section
 
 noncomputable section
 open Complex Filter Topology Set Metric MeasureTheory

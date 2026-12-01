@@ -1,4 +1,8 @@
-import PrimePairNB.HInf.Fill.prop71_S
+module
+
+public import PrimePairNB.HInf.Fill.prop71_S
+
+public section
 
 noncomputable section
 open Complex Filter Topology Set Metric MeasureTheory ComplexConjugate

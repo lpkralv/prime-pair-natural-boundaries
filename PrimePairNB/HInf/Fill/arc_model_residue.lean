@@ -1,7 +1,11 @@
-import PrimePairNB.HInf.Fill.arc_model_mixed
-import Mathlib.Analysis.Complex.RemovableSingularity
+module
+
+public import PrimePairNB.HInf.Fill.arc_model_mixed
+public import Mathlib.Analysis.Complex.RemovableSingularity
 
 /-! The clockwise pole computation, reduced to primitives of divided differences. -/
+
+public section
 noncomputable section
 open Complex Filter Topology Set Metric MeasureTheory
 open GoldbachBoundaries GoldbachBoundaries.Paper2

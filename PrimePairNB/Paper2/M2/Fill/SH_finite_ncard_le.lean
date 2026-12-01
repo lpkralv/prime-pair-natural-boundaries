@@ -1,6 +1,10 @@
-import PrimePairNB.Paper2.M2.Far
+module
+
+public import PrimePairNB.Paper2.M2.Far
 
 /-! `SH_finite_ncard_le` (`Lambda.lean`). -/
+
+public section
 
 noncomputable section
 

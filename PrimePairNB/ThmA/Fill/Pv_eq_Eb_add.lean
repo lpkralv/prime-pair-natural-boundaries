@@ -1,10 +1,14 @@
-import PrimePairNB.ThmA.G15_Kernel
+module
+
+public import PrimePairNB.ThmA.G15_Kernel
 
 /-!
 # `Pv_eq_Eb_add`
 
 `P_v = E_b + ∫_𝒮 dx/(z-x)` off the ray `1 - [0,∞)v`. Pure calculus, no RH.
 -/
+
+public section
 
 noncomputable section
 

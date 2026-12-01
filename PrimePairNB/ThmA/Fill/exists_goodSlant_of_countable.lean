@@ -1,5 +1,9 @@
-import PrimePairNB.ThmA.G14_Geometry
-import Mathlib.Topology.Algebra.Module.Cardinality
+module
+
+public import PrimePairNB.ThmA.G14_Geometry
+public import Mathlib.Topology.Algebra.Module.Cardinality
+
+public section
 
 noncomputable section
 open Complex Filter Topology Set Metric

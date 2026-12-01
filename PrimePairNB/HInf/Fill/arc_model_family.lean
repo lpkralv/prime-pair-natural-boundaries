@@ -1,10 +1,14 @@
-import PrimePairNB.HInf.Fill.arc_model_pinch_derivative
-import PrimePairNB.HInf.Fill.arc_model_residue
-import PrimePairNB.HInf.Fill.exists_arc
-import Mathlib.Analysis.Normed.Module.Convex
+module
+
+public import PrimePairNB.HInf.Fill.arc_model_pinch_derivative
+public import PrimePairNB.HInf.Fill.arc_model_residue
+public import PrimePairNB.HInf.Fill.exists_arc
+public import Mathlib.Analysis.Normed.Module.Convex
 
 /-! Arc independence and the two-parameter pinch family. Horizontal connectors
 have local primitives on convex neighborhoods; their endpoint values vanish. -/
+
+public section
 
 noncomputable section
 open Complex Filter Topology Set Metric MeasureTheory

@@ -1,50 +1,52 @@
-import PrimePairNB.ThmA.G20_Branches
-import PrimePairNB.ThmA.Fill.Dc_access_two
-import PrimePairNB.ThmA.Fill.Dc_eq_diag
-import PrimePairNB.ThmA.Fill.Dc_local_two
-import PrimePairNB.ThmA.Fill.F0_mellin
-import PrimePairNB.ThmA.Fill.F0_split
-import PrimePairNB.ThmA.Fill.Gb_spec
-import PrimePairNB.ThmA.Fill.Gnat_access
-import PrimePairNB.ThmA.Fill.Gnat_local
-import PrimePairNB.ThmA.Fill.Gnat_spec
-import PrimePairNB.ThmA.Fill.J_spec
-import PrimePairNB.ThmA.Fill.M0_identity
-import PrimePairNB.ThmA.Fill.N1A_access
-import PrimePairNB.ThmA.Fill.N1A_local
-import PrimePairNB.ThmA.Fill.PsegA_split
-import PrimePairNB.ThmA.Fill.Pv_eq_Eb_add
-import PrimePairNB.ThmA.Fill.Pv_spec
-import PrimePairNB.ThmA.Fill.Qcont_pole_split
-import PrimePairNB.ThmA.Fill.X_deriv_spec
-import PrimePairNB.ThmA.Fill.analyticAt_N1A
-import PrimePairNB.ThmA.Fill.analyticOn_Dc
-import PrimePairNB.ThmA.Fill.catalogue_countable
-import PrimePairNB.ThmA.Fill.catalogue_locallyFinite
-import PrimePairNB.ThmA.Fill.cauchyEnd
-import PrimePairNB.ThmA.Fill.cauchyInt
-import PrimePairNB.ThmA.Fill.cutDisc_facts
-import PrimePairNB.ThmA.Fill.cuts_locallyFinite
-import PrimePairNB.ThmA.Fill.decomp_exists
-import PrimePairNB.ThmA.Fill.differentiableOn_intervalIntegral_of_continuousOn
-import PrimePairNB.ThmA.Fill.exists_Eaux
-import PrimePairNB.ThmA.Fill.exists_component_reaching_line
-import PrimePairNB.ThmA.Fill.exists_continuationAlong_of_uniform
-import PrimePairNB.ThmA.Fill.exists_goodSlant_of_countable
-import PrimePairNB.ThmA.Fill.exists_good_discs
-import PrimePairNB.ThmA.Fill.exists_path_into
-import PrimePairNB.ThmA.Fill.germ_unique
-import PrimePairNB.ThmA.Fill.isBranch_uniform_cut
-import PrimePairNB.ThmA.Fill.isContinuationAlong_concat
-import PrimePairNB.ThmA.Fill.isPreconnected_Omega_inter
-import PrimePairNB.ThmA.Fill.jump_of_access
-import PrimePairNB.ThmA.Fill.logEnd
-import PrimePairNB.ThmA.Fill.logInt
-import PrimePairNB.ThmA.Fill.no_analytic_across_log
-import PrimePairNB.ThmA.Fill.norm_Eaux_le
-import PrimePairNB.ThmA.Fill.slitDisc_facts
-import PrimePairNB.ThmA.Fill.verticalIntegral_CauchyS_shift
-import PrimePairNB.ThmA.Fill.verticalIntegral_Eb_shift
+module
+
+public import PrimePairNB.ThmA.G20_Branches
+public import PrimePairNB.ThmA.Fill.Dc_access_two
+public import PrimePairNB.ThmA.Fill.Dc_eq_diag
+public import PrimePairNB.ThmA.Fill.Dc_local_two
+public import PrimePairNB.ThmA.Fill.F0_mellin
+public import PrimePairNB.ThmA.Fill.F0_split
+public import PrimePairNB.ThmA.Fill.Gb_spec
+public import PrimePairNB.ThmA.Fill.Gnat_access
+public import PrimePairNB.ThmA.Fill.Gnat_local
+public import PrimePairNB.ThmA.Fill.Gnat_spec
+public import PrimePairNB.ThmA.Fill.J_spec
+public import PrimePairNB.ThmA.Fill.M0_identity
+public import PrimePairNB.ThmA.Fill.N1A_access
+public import PrimePairNB.ThmA.Fill.N1A_local
+public import PrimePairNB.ThmA.Fill.PsegA_split
+public import PrimePairNB.ThmA.Fill.Pv_eq_Eb_add
+public import PrimePairNB.ThmA.Fill.Pv_spec
+public import PrimePairNB.ThmA.Fill.Qcont_pole_split
+public import PrimePairNB.ThmA.Fill.X_deriv_spec
+public import PrimePairNB.ThmA.Fill.analyticAt_N1A
+public import PrimePairNB.ThmA.Fill.analyticOn_Dc
+public import PrimePairNB.ThmA.Fill.catalogue_countable
+public import PrimePairNB.ThmA.Fill.catalogue_locallyFinite
+public import PrimePairNB.ThmA.Fill.cauchyEnd
+public import PrimePairNB.ThmA.Fill.cauchyInt
+public import PrimePairNB.ThmA.Fill.cutDisc_facts
+public import PrimePairNB.ThmA.Fill.cuts_locallyFinite
+public import PrimePairNB.ThmA.Fill.decomp_exists
+public import PrimePairNB.ThmA.Fill.differentiableOn_intervalIntegral_of_continuousOn
+public import PrimePairNB.ThmA.Fill.exists_Eaux
+public import PrimePairNB.ThmA.Fill.exists_component_reaching_line
+public import PrimePairNB.ThmA.Fill.exists_continuationAlong_of_uniform
+public import PrimePairNB.ThmA.Fill.exists_goodSlant_of_countable
+public import PrimePairNB.ThmA.Fill.exists_good_discs
+public import PrimePairNB.ThmA.Fill.exists_path_into
+public import PrimePairNB.ThmA.Fill.germ_unique
+public import PrimePairNB.ThmA.Fill.isBranch_uniform_cut
+public import PrimePairNB.ThmA.Fill.isContinuationAlong_concat
+public import PrimePairNB.ThmA.Fill.isPreconnected_Omega_inter
+public import PrimePairNB.ThmA.Fill.jump_of_access
+public import PrimePairNB.ThmA.Fill.logEnd
+public import PrimePairNB.ThmA.Fill.logInt
+public import PrimePairNB.ThmA.Fill.no_analytic_across_log
+public import PrimePairNB.ThmA.Fill.norm_Eaux_le
+public import PrimePairNB.ThmA.Fill.slitDisc_facts
+public import PrimePairNB.ThmA.Fill.verticalIntegral_CauchyS_shift
+public import PrimePairNB.ThmA.Fill.verticalIntegral_Eb_shift
 
 /-!
 # The 46 lemmas, assembled
@@ -57,6 +59,8 @@ them: `continuationAlong_preserve` (from `G13_Continuation`), `isPrincipalSheet_
 lemma they use: `Eaux_spec` in `Fill/exists_Eaux.lean`; `X_differentiableOn`, `Mon_analyticOn`,
 `MSpan_analyticOn` in `Fill/J_spec.lean`; `Htil_spec` in `Fill/decomp_exists.lean`.
 -/
+
+public section
 
 noncomputable section
 

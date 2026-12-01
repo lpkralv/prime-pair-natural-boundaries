@@ -1,6 +1,10 @@
-import PrimePairNB.HInf.MixOuterBounds
-import PrimePairNB.HInf.MixOuterHolomorphy
-import PrimePairNB.HInf.Fill.outer_contour_integral
+module
+
+public import PrimePairNB.HInf.MixOuterBounds
+public import PrimePairNB.HInf.MixOuterHolomorphy
+public import PrimePairNB.HInf.Fill.outer_contour_integral
+
+public section
 
 noncomputable section
 open Complex Filter Topology Set Metric MeasureTheory

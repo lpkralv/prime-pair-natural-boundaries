@@ -1,16 +1,20 @@
-import PrimePairNB.HInf.Fill.local_model_sheet
-import PrimePairNB.HInf.Fill.arc_model
-import PrimePairNB.HInf.Fill.Pth_local
-import PrimePairNB.HInf.Fill.exists_outer_contour
-import PrimePairNB.HInf.Fill.exists_glued_graph
-import PrimePairNB.HInf.Fill.graphInt_eq_outer_add_arcs
-import PrimePairNB.HInf.Fill.Dth_analyticOn
-import PrimePairNB.HInf.Fill.Xc_analyticOn
-import PrimePairNB.HInf.Fill.exists_arc
-import PrimePairNB.HInf.Fill.interpPt_mem_of_separating
+module
+
+public import PrimePairNB.HInf.Fill.local_model_sheet
+public import PrimePairNB.HInf.Fill.arc_model
+public import PrimePairNB.HInf.Fill.Pth_local
+public import PrimePairNB.HInf.Fill.exists_outer_contour
+public import PrimePairNB.HInf.Fill.exists_glued_graph
+public import PrimePairNB.HInf.Fill.graphInt_eq_outer_add_arcs
+public import PrimePairNB.HInf.Fill.Dth_analyticOn
+public import PrimePairNB.HInf.Fill.Xc_analyticOn
+public import PrimePairNB.HInf.Fill.exists_arc
+public import PrimePairNB.HInf.Fill.interpPt_mem_of_separating
 
 /-! Assembly of the local model, in the coordinate `t = (z-a)/slantDir κ`.
 All local and contour inputs are imported from the files of this folder. -/
+
+public section
 noncomputable section
 open Complex Filter Topology Set Metric MeasureTheory
 open GoldbachBoundaries GoldbachBoundaries.Paper2

@@ -1,8 +1,12 @@
-import PrimePairNB.HInf.Defs
-import PrimePairNB.HInf.Fill.finite_inter_pinch
-import PrimePairNB.HInf.Fill.re_le_two_of_mem_pinch
+module
+
+public import PrimePairNB.HInf.Defs
+public import PrimePairNB.HInf.Fill.finite_inter_pinch
+public import PrimePairNB.HInf.Fill.re_le_two_of_mem_pinch
 
 /-! Radius and band choices for the outer contour. No contour existence statement is used here. -/
+
+public section
 noncomputable section
 
 open Complex Filter Topology Set Metric MeasureTheory

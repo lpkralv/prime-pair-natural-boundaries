@@ -1,8 +1,12 @@
-import PrimePairNB.Paper2.M4a.Defs
-import PrimePairNB.SigmaFinite
-import PrimePairNB.Density
-import PrimePairNB.Paper2.M4a.Fill.segment_subset_Str
-import PrimePairNB.Paper2.M4a.Fill.BCommon
+module
+
+public import PrimePairNB.Paper2.M4a.Defs
+public import PrimePairNB.SigmaFinite
+public import PrimePairNB.Density
+public import PrimePairNB.Paper2.M4a.Fill.segment_subset_Str
+public import PrimePairNB.Paper2.M4a.Fill.BCommon
+
+public section
 
 noncomputable section
 open Complex Filter Topology Set Metric ComplexConjugate MeasureTheory

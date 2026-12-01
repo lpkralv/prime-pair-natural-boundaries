@@ -1,4 +1,6 @@
-import PrimePairNB.Paper2.M4b.Rising
+module
+
+public import PrimePairNB.Paper2.M4b.Rising
 
 /-!
 # Shared helpers for the example kernels
@@ -7,6 +9,8 @@ import PrimePairNB.Paper2.M4b.Rising
   meromorphic for analytic `f`.
 * `differentiableAt_Gamma_of_re_pos`.
 -/
+
+public section
 
 noncomputable section
 

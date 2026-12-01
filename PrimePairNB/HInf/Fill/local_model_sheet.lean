@@ -1,12 +1,16 @@
-import PrimePairNB.HInf.Fill.norm_pairIntegrand_le
-import PrimePairNB.HInf.Fill.norm_Pth_le
-import PrimePairNB.HInf.Fill.interpPt_mem_of_separating
-import PrimePairNB.HInf.Fill.graphInt_eq_of_homotopy
-import PrimePairNB.HInf.Fill.isOpen_Uth
-import PrimePairNB.HInf.Fill.hasDerivAt_Pth
+module
+
+public import PrimePairNB.HInf.Fill.norm_pairIntegrand_le
+public import PrimePairNB.HInf.Fill.norm_Pth_le
+public import PrimePairNB.HInf.Fill.interpPt_mem_of_separating
+public import PrimePairNB.HInf.Fill.graphInt_eq_of_homotopy
+public import PrimePairNB.HInf.Fill.isOpen_Uth
+public import PrimePairNB.HInf.Fill.hasDerivAt_Pth
 
 /-! Sheet estimates for the local assembly, with every input resolved to the proved lemmas of this
 folder. Elementary helpers come from the other sheet files. -/
+
+public section
 noncomputable section
 open Complex Filter Topology Set Metric MeasureTheory
 open GoldbachBoundaries GoldbachBoundaries.Paper2

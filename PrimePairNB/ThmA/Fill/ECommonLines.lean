@@ -1,8 +1,10 @@
-import PrimePairNB.ThmA.G15_Kernel
-import PrimePairNB.ThmA.Fill.ECommonDom
-import PrimePairNB.ThmA.Fill.norm_Eaux_le
-import PrimePairNB.ThmA.Fill.Pv_eq_Eb_add
-import PrimePairNB.ThmA.Fill.exists_Eaux
+module
+
+public import PrimePairNB.ThmA.G15_Kernel
+public import PrimePairNB.ThmA.Fill.ECommonDom
+public import PrimePairNB.ThmA.Fill.norm_Eaux_le
+public import PrimePairNB.ThmA.Fill.Pv_eq_Eb_add
+public import PrimePairNB.ThmA.Fill.exists_Eaux
 
 /-!
 # vertical-line tools and `E_b` on vertical lines
@@ -20,6 +22,8 @@ Helpers (prefix `lines_`):
 * `lines_norm_integrand_le`: the uniform bound `‖Γ E_b t^{-z}‖ ≤ C · logDom(Im z)` on the strip.
 * `lines_aestronglyMeasurable`: measurability of `y ↦ Γ E_b t^{-z}` on `Re z = σ > 1/2`.
 -/
+
+public section
 
 noncomputable section
 

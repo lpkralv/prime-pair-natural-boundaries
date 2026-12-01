@@ -1,5 +1,9 @@
-import PrimePairNB.HInf.MixRotation
-import PrimePairNB.HInf.Fill.uniformFamily_germFam
+module
+
+public import PrimePairNB.HInf.MixRotation
+public import PrimePairNB.HInf.Fill.uniformFamily_germFam
+
+public section
 noncomputable section
 open Complex Filter Topology Set Metric MeasureTheory
 open GoldbachBoundaries GoldbachBoundaries.Paper2 GoldbachBoundaries.HInf.Fill

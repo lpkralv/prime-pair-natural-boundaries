@@ -1,13 +1,17 @@
-import PrimePairNB.HInf.Fill.uniformFamily_germFam
-import PrimePairNB.HInf.Fill.Dth_eq
-import PrimePairNB.HInf.Fill.isPinchKernel_G
-import PrimePairNB.HInf.Fill.re_le_two_of_mem_pinch
+module
+
+public import PrimePairNB.HInf.Fill.uniformFamily_germFam
+public import PrimePairNB.HInf.Fill.Dth_eq
+public import PrimePairNB.HInf.Fill.isPinchKernel_G
+public import PrimePairNB.HInf.Fill.re_le_two_of_mem_pinch
 
 /-!
 # `continuesAlong_G`
 
 On `σ > 2` the germ of `G` is in the family (`Dth_eq_G`), and a uniform family continues along every path.
 -/
+
+public section
 
 noncomputable section
 

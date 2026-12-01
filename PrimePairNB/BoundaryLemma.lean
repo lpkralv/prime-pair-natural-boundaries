@@ -1,4 +1,6 @@
-import PrimePairNB.Defs
+module
+
+public import PrimePairNB.Defs
 
 /-!
 # The abstract natural-boundary lemma
@@ -18,6 +20,8 @@ Only `IsOpen U` and the accumulation hypothesis are used. Meromorphy of `F` on `
 `F` is not meromorphic at `a`), and the accumulation hypothesis already forces `z₀ ∈ closure U`.
 The paper states the lemma with those hypotheses; the form here, without them, implies it.
 -/
+
+public section
 
 open Complex Filter Topology Set Metric
 

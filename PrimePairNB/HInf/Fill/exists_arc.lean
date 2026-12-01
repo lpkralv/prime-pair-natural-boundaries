@@ -1,8 +1,12 @@
-import PrimePairNB.HInf.Defs
-import Mathlib.Analysis.Calculus.BumpFunction.FiniteDimension
-import Mathlib.Analysis.Calculus.Deriv.Support
+module
+
+public import PrimePairNB.HInf.Defs
+public import Mathlib.Analysis.Calculus.BumpFunction.FiniteDimension
+public import Mathlib.Analysis.Calculus.Deriv.Support
 
 /-! Arcs made from disjoint smooth tents. No HInf theorem is used. -/
+
+public section
 
 noncomputable section
 open Complex Filter Topology Set Metric MeasureTheory

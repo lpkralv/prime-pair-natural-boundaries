@@ -1,10 +1,14 @@
-import PrimePairNB.HInf.Fill.hasDerivAt_Pth
+module
+
+public import PrimePairNB.HInf.Fill.hasDerivAt_Pth
 
 /-! Proof of `Pth_local`.
 
 `Q = R_a/(z-a) + g` near `a` with `g` analytic (`M1.hasResidue_Qcont_Rcoef`, order `≥ 0` of the difference). With `Φ` a
 primitive of `g` on a small ball, `P^θ` and `c(a) Log_θ(z-a) - Φ` have the same derivative on the slit disc, which is
 open and connected, so they differ by a constant. -/
+
+public section
 
 noncomputable section
 

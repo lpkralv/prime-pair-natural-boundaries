@@ -1,4 +1,6 @@
-import PrimePairNB.Paper2.M2.Rigidity
+module
+
+public import PrimePairNB.Paper2.M2.Rigidity
 
 /-! Shared helpers (zero and prime counts) for `Single.lean`.
 
@@ -10,6 +12,8 @@ content:
 * facts on `M(X) = ⌈2 log X/A₀⌉₊`: `2 log X/A₀ ≤ M`, eventually `M ≤ 3 log X/A₀`, `X/M → ∞`.
 * `ncard_lineZeros_window_geB`, `ncard_primes_window_geB`: the zero and prime counts.
 -/
+
+public section
 
 noncomputable section
 

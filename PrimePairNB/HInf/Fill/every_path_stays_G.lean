@@ -1,4 +1,6 @@
-import PrimePairNB.HInf.Fill.every_path_G
+module
+
+public import PrimePairNB.HInf.Fill.every_path_G
 
 /-!
 # `every_path_stays_G`
@@ -6,6 +8,8 @@ import PrimePairNB.HInf.Fill.every_path_G
 The invariant `pathGood_all` has `γ t` in `σ > 1` at every time. This rests on `boundary_G`, which `pathGood_all` uses at any
 time when the path would reach the line, in place of the docstring's route through `no_extension_any_path_G`.
 -/
+
+public section
 
 noncomputable section
 

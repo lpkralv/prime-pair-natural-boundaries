@@ -1,4 +1,6 @@
-import PrimePairNB.Paper2.M1.Defs
+module
+
+public import PrimePairNB.Paper2.M1.Defs
 
 /-!
 # The singularities of `Q` without RH
@@ -17,6 +19,8 @@ The lemmas `poleSetQ_locallyFinite`, `conj_mem_poleSetQ`, `poleSetQ_re_bounds`, 
 `isQCont_eventuallyEq`, `Rcoef_real_conj`, `Rcoef_inv`, `Rcoef_eq_finsum`, `poleSetQ_re_le_Bsup` are proved in
 `Fill/<name>.lean`.
 -/
+
+public section
 
 noncomputable section
 

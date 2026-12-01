@@ -1,9 +1,11 @@
-import PrimePairNB.HInf.Fill.graphInt_eq_of_separating
-import PrimePairNB.HInf.Fill.differentiableOn_graphInt
-import PrimePairNB.HInf.Fill.exists_separating_iff
-import PrimePairNB.HInf.Fill.finite_inter_pinch
-import PrimePairNB.HInf.Fill.interpPt_mem_of_separating
-import PrimePairNB.HInf.Fill.isSeparating_eventually
+module
+
+public import PrimePairNB.HInf.Fill.graphInt_eq_of_separating
+public import PrimePairNB.HInf.Fill.differentiableOn_graphInt
+public import PrimePairNB.HInf.Fill.exists_separating_iff
+public import PrimePairNB.HInf.Fill.finite_inter_pinch
+public import PrimePairNB.HInf.Fill.interpPt_mem_of_separating
+public import PrimePairNB.HInf.Fill.isSeparating_eventually
 
 /-!
 # `Dth_analyticOn`
@@ -11,6 +13,8 @@ import PrimePairNB.HInf.Fill.isSeparating_eventually
 Near `v₁` a fixed graph separates, so `D^θ` is one integral over one contour; the integrand is holomorphic in `v` and
 dominated by `sheet_norm_uniform`.
 -/
+
+public section
 
 noncomputable section
 

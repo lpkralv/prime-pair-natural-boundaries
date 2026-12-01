@@ -1,7 +1,11 @@
-import PrimePairNB.HInf.Fill.hasDerivAt_Pth
+module
+
+public import PrimePairNB.HInf.Fill.hasDerivAt_Pth
 
 /-! Proof of `norm_Pth_le`, with (Z1), (Z2), (Z3) through
 `M1.norm_Qcont_le_growth`. -/
+
+public section
 
 noncomputable section
 

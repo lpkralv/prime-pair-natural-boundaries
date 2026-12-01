@@ -1,5 +1,7 @@
-import PrimePairNB.HInf.Fill.boundary_S
-import PrimePairNB.HInf.Fill.pinch_countable
+module
+
+public import PrimePairNB.HInf.Fill.boundary_S
+public import PrimePairNB.HInf.Fill.pinch_countable
 
 /-!
 # `every_path_S`
@@ -10,6 +12,8 @@ and admissible at each point off `catS`. It holds on a clopen set of times, henc
 `no_extension_any_path_S` and `every_path_stays_S` read off the same invariant.
 -/
 
+public section
+
 noncomputable section
 
 open Complex Filter Topology Set Metric MeasureTheory
@@ -18,7 +22,7 @@ open GoldbachBoundaries GoldbachBoundaries.Paper2
 namespace GoldbachBoundaries.HInf.Fill
 
 /-- On a disc about `p` inside `σ > 0`, `h` is analytic, and admissible at each point off `catS`. -/
-def PathGoodS (h : ℂ → ℂ) (p : ℂ) : Prop :=
+@[expose] def PathGoodS (h : ℂ → ℂ) (p : ℂ) : Prop :=
   ∃ ρ > 0, ball p ρ ⊆ halfPlane 0 ∧ AnalyticOnNhd ℂ h (ball p ρ) ∧ ∀ w ∈ ball p ρ, w ∉ catS → AdmS h w
 
 /-- An analytic admissible germ stays admissible along a joined set off the catalogue. -/

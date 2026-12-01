@@ -1,10 +1,14 @@
-import PrimePairNB.Paper2.M1.Fill.E2Common
-import PrimePairNB.Paper2.M1.Fill.Fdelta_spec
-import PrimePairNB.Paper2.M1.Fill.Qcont_conj
-import PrimePairNB.Paper2.M1.Fill.Rcoef_real_conj
-import PrimePairNB.Paper2.M1.Fill.Tc_indep
-import PrimePairNB.Paper2.M1.Fill.conj_mem_poleSetQ
-import PrimePairNB.Paper2.M1.Fill.exists_adm_reg
+module
+
+public import PrimePairNB.Paper2.M1.Fill.E2Common
+public import PrimePairNB.Paper2.M1.Fill.Fdelta_spec
+public import PrimePairNB.Paper2.M1.Fill.Qcont_conj
+public import PrimePairNB.Paper2.M1.Fill.Rcoef_real_conj
+public import PrimePairNB.Paper2.M1.Fill.Tc_indep
+public import PrimePairNB.Paper2.M1.Fill.conj_mem_poleSetQ
+public import PrimePairNB.Paper2.M1.Fill.exists_adm_reg
+
+public section
 
 noncomputable section
 open Complex Filter Topology Set Metric ComplexConjugate MeasureTheory

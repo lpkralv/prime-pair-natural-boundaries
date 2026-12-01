@@ -1,5 +1,9 @@
-import PrimePairNB.HInf.MixSheet
-import PrimePairNB.HInf.Fill.local_model
+module
+
+public import PrimePairNB.HInf.MixSheet
+public import PrimePairNB.HInf.Fill.local_model
+
+public section
 
 noncomputable section
 open Complex Filter Topology Set Metric MeasureTheory

@@ -1,5 +1,9 @@
-import PrimePairNB.ThmA.G14_Geometry
-import Mathlib.NumberTheory.LSeries.ZetaZeros
+module
+
+public import PrimePairNB.ThmA.G14_Geometry
+public import Mathlib.NumberTheory.LSeries.ZetaZeros
+
+public section
 
 noncomputable section
 open Complex Filter Topology Set Metric

@@ -1,8 +1,10 @@
-import PrimePairNB.ThmA.G18_LocalAccess
-import PrimePairNB.ThmA.Fill.PsegA_split
-import PrimePairNB.ThmA.Fill.Qcont_pole_split
-import PrimePairNB.ThmA.Fill.differentiableOn_intervalIntegral_of_continuousOn
-import PrimePairNB.ThmA.Fill.logInt
+module
+
+public import PrimePairNB.ThmA.G18_LocalAccess
+public import PrimePairNB.ThmA.Fill.PsegA_split
+public import PrimePairNB.ThmA.Fill.Qcont_pole_split
+public import PrimePairNB.ThmA.Fill.differentiableOn_intervalIntegral_of_continuousOn
+public import PrimePairNB.ThmA.Fill.logInt
 
 /-!
 # `N1A_access` (the access lemma(i), and (ii) for `N₁`)
@@ -22,6 +24,8 @@ compact box and the parameter `u'` to `[0, 1-b]`, which changes nothing on the b
 around `[-t₀, 1-b-t₀]`.
 -/
 
+public section
+
 noncomputable section
 
 open Complex Filter Topology Set Metric MeasureTheory
@@ -30,7 +34,7 @@ open scoped Interval
 namespace GoldbachBoundaries.ThmA
 
 /-- Clamp of a real number to `[lo, hi]`. -/
-def n1aClampR (lo hi x : ℝ) : ℝ := max lo (min hi x)
+@[expose] def n1aClampR (lo hi x : ℝ) : ℝ := max lo (min hi x)
 
 theorem continuous_n1aClampR (lo hi : ℝ) : Continuous (n1aClampR lo hi) :=
   continuous_const.max (continuous_const.min continuous_id)
@@ -43,7 +47,7 @@ theorem n1aClampR_of_mem {lo hi x : ℝ} (hx : x ∈ Icc lo hi) : n1aClampR lo h
   rw [min_eq_right hx.2, max_eq_right hx.1]
 
 /-- Clamp of a complex number to the closed box of half-width `β` about `c`. -/
-def n1aClamp (c : ℂ) (β : ℝ) (s : ℂ) : ℂ :=
+@[expose] def n1aClamp (c : ℂ) (β : ℝ) (s : ℂ) : ℂ :=
   (n1aClampR (c.re - β) (c.re + β) s.re : ℂ) + (n1aClampR (c.im - β) (c.im + β) s.im : ℂ) * I
 
 theorem continuous_n1aClamp (c : ℂ) (β : ℝ) : Continuous (n1aClamp c β) := by

@@ -1,4 +1,8 @@
-import PrimePairNB.Paper2.M4b.Rising
+module
+
+public import PrimePairNB.Paper2.M4b.Rising
+
+public section
 
 noncomputable section
 open Complex Filter Topology Set MeasureTheory

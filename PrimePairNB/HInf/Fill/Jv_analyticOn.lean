@@ -1,4 +1,6 @@
-import PrimePairNB.HInf.Defs
+module
+
+public import PrimePairNB.HInf.Defs
 
 /-!
 # `Jv_analyticOn`, `hasDerivAt_Jv`
@@ -6,6 +8,8 @@ import PrimePairNB.HInf.Defs
 The segment from `a` to `v - b` stays in `0 < Re z < Re v` for every `v ∈ 𝒱`, because `0 < Re a ≤ 1 < Re v` and
 `0 < Re b ≤ 1 < Re v`. `ThmA.differentiableOn_intervalIntegral_of_continuousOn` then gives the integral.
 -/
+
+public section
 
 noncomputable section
 

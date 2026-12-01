@@ -1,15 +1,19 @@
-import PrimePairNB.Paper2.M4b.Rising
-import PrimePairNB.Paper2.M4b.Fill.DCommon
-import PrimePairNB.Paper2.M4b.Fill.kerS_basic
-import PrimePairNB.Paper2.M4b.Fill.hypR_kerG_WG
-import PrimePairNB.Paper2.M4b.Fill.hypR_kerG_WT
-import PrimePairNB.Paper2.M4b.Fill.E1Common
-import PrimePairNB.Paper2.M4b.Fill.hypR_kerSq
-import PrimePairNB.Paper2.M4b.Fill.hypR_kerS
-import PrimePairNB.Paper2.M1.Fill.KernelCommon
-import PrimePairNB.Paper2.M1.Fill.one_add_cpow_neg_eq_verticalIntegral'
-import PrimePairNB.Paper2.M1.Fill.verticalIntegral'_eq_add_sum_of_simplePoles
-import PrimePairNB.Paper2.M1.Fill.BCommon
+module
+
+public import PrimePairNB.Paper2.M4b.Rising
+public import PrimePairNB.Paper2.M4b.Fill.DCommon
+public import PrimePairNB.Paper2.M4b.Fill.kerS_basic
+public import PrimePairNB.Paper2.M4b.Fill.hypR_kerG_WG
+public import PrimePairNB.Paper2.M4b.Fill.hypR_kerG_WT
+public import PrimePairNB.Paper2.M4b.Fill.E1Common
+public import PrimePairNB.Paper2.M4b.Fill.hypR_kerSq
+public import PrimePairNB.Paper2.M4b.Fill.hypR_kerS
+public import PrimePairNB.Paper2.M1.Fill.KernelCommon
+public import PrimePairNB.Paper2.M1.Fill.one_add_cpow_neg_eq_verticalIntegral'
+public import PrimePairNB.Paper2.M1.Fill.verticalIntegral'_eq_add_sum_of_simplePoles
+public import PrimePairNB.Paper2.M1.Fill.BCommon
+
+public section
 
 noncomputable section
 

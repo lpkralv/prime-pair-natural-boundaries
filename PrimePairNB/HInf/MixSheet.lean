@@ -1,8 +1,12 @@
-import PrimePairNB.HInf.MixDefs
-import PrimePairNB.HInf.Fill.isPinchKernel_G
-import PrimePairNB.HInf.Fill.local_model_sheet
+module
+
+public import PrimePairNB.HInf.MixDefs
+public import PrimePairNB.HInf.Fill.isPinchKernel_G
+public import PrimePairNB.HInf.Fill.local_model_sheet
 
 /-! Contour estimates for one logarithmic and one meromorphic prime factor. -/
+
+public section
 noncomputable section
 open Complex Filter Topology Set Metric MeasureTheory
 open GoldbachBoundaries GoldbachBoundaries.Paper2 GoldbachBoundaries.HInf.Fill

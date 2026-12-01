@@ -1,9 +1,13 @@
-import PrimePairNB.HInf.Defs
-import PrimePairNB.HInf.Fill.graphInt_line
-import Mathlib.Analysis.SpecialFunctions.Pow.Asymptotics
-import Mathlib.Analysis.SpecialFunctions.JapaneseBracket
-import Mathlib.MeasureTheory.Integral.DivergenceTheorem
-import Mathlib.Analysis.Calculus.ParametricIntervalIntegral
+module
+
+public import PrimePairNB.HInf.Defs
+public import PrimePairNB.HInf.Fill.graphInt_line
+public import Mathlib.Analysis.SpecialFunctions.Pow.Asymptotics
+public import Mathlib.Analysis.SpecialFunctions.JapaneseBracket
+public import Mathlib.MeasureTheory.Integral.DivergenceTheorem
+public import Mathlib.Analysis.Calculus.ParametricIntervalIntegral
+
+public section
 
 noncomputable section
 

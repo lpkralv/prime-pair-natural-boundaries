@@ -1,4 +1,6 @@
-import PrimePairNB.ThmA.Assembly
+module
+
+public import PrimePairNB.ThmA.Assembly
 
 /-!
 # The theorem on `G`: the statements
@@ -12,6 +14,8 @@ as `Statements.lean`'s). Each proof is assembled from the lemmas of `G13_Continu
 
 `Statements.lean` imports this file and closes each of its five statements with `exact`.
 -/
+
+public section
 
 noncomputable section
 

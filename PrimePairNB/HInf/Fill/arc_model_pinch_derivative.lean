@@ -1,8 +1,12 @@
-import PrimePairNB.HInf.Fill.arcInt_primitive
-import PrimePairNB.HInf.Fill.arc_model_pinch
-import Mathlib.Analysis.Calculus.ParametricIntervalIntegral
+module
+
+public import PrimePairNB.HInf.Fill.arcInt_primitive
+public import PrimePairNB.HInf.Fill.arc_model_pinch
+public import Mathlib.Analysis.Calculus.ParametricIntervalIntegral
 
 /-! Differentiating the pinch term on a frozen arc. -/
+
+public section
 noncomputable section
 open Complex Filter Topology Set Metric MeasureTheory
 open scoped Interval

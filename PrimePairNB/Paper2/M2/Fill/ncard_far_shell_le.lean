@@ -1,6 +1,10 @@
-import PrimePairNB.Paper2.M2.Single
-import PrimePairNB.ThmA.Fill.germ_unique
-import PrimePairNB.Paper2.M2.Fill.pinchPairs_other_mem
+module
+
+public import PrimePairNB.Paper2.M2.Single
+public import PrimePairNB.ThmA.Fill.germ_unique
+public import PrimePairNB.Paper2.M2.Fill.pinchPairs_other_mem
+
+public section
 
 noncomputable section
 open Complex Filter Topology Set Metric ComplexConjugate MeasureTheory

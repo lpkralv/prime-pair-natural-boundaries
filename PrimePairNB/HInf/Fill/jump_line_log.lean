@@ -1,6 +1,10 @@
-import PrimePairNB.HInf.Fill.Pth_local
+module
+
+public import PrimePairNB.HInf.Fill.Pth_local
 
 /-! The two logarithms used when crossing a catalogue point. -/
+
+public section
 noncomputable section
 open Complex Filter Topology Set Metric
 open GoldbachBoundaries GoldbachBoundaries.Paper2

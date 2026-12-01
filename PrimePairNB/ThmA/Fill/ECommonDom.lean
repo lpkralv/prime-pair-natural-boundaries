@@ -1,4 +1,6 @@
-import PrimePairNB.ThmA.G15_Kernel
+module
+
+public import PrimePairNB.ThmA.G15_Kernel
 
 /-!
 # general tools for vertical-line integrals
@@ -12,6 +14,8 @@ Namespace `GoldbachBoundaries.ThmA.GroupE`, names prefixed `dom_`.
   `f` is holomorphic (the pole-shift lemma `verticalIntegral'_eq_add_of_simplePole` with no pole).
 * `dom_tendsto_horizontal`: horizontal integrals tend to `0` under a `K (1+|y|)⁻¹` bound.
 -/
+
+public section
 
 noncomputable section
 

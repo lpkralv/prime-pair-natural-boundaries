@@ -1,4 +1,6 @@
-import PrimePairNB.HInf.Fill.boundary_S
+module
+
+public import PrimePairNB.HInf.Fill.boundary_S
 
 /-!
 # `cor_domain_S`
@@ -6,6 +8,8 @@ import PrimePairNB.HInf.Fill.boundary_S
 As `cor_domain_G`: move the germ along a path in the component of `W ∩ {σ > 0}` to a disc on the line `σ = 0`, and apply
 `boundary_S` there. `ThmA.exists_component_reaching_line` is about `σ = 1`, so it is applied to `W` shifted by `1`.
 -/
+
+public section
 
 noncomputable section
 

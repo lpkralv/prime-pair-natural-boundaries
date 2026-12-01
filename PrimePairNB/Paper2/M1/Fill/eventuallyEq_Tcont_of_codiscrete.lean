@@ -1,7 +1,9 @@
-import PrimePairNB.Paper2.M1.Kernel
-import PrimePairNB.Paper2.M1.Fill.Binf_le_Bsup_le_one
-import PrimePairNB.Paper2.M1.Fill.Tc_eq_T
-import PrimePairNB.Paper2.M1.Fill.Tcont_props
+module
+
+public import PrimePairNB.Paper2.M1.Kernel
+public import PrimePairNB.Paper2.M1.Fill.Binf_le_Bsup_le_one
+public import PrimePairNB.Paper2.M1.Fill.Tc_eq_T
+public import PrimePairNB.Paper2.M1.Fill.Tcont_props
 
 /-!
 # `eventuallyEq_Tcont_of_codiscrete`
@@ -11,6 +13,8 @@ Near
 `F - Tcont` has order `⊤` at `3`; it is meromorphic on the connected half-plane `σ > 2B_∞` (`Tcont_props`), so its
 order is `⊤` everywhere there.
 -/
+
+public section
 
 noncomputable section
 

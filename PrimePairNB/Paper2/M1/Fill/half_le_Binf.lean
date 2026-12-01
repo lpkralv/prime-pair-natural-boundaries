@@ -1,8 +1,12 @@
-import PrimePairNB.Paper2.M1.BNumbers
-import PrimePairNB.Paper2.M1.Fill.BCommon
-import PrimePairNB.Paper2.M1.Fill.poleSetQ_re_bounds
+module
+
+public import PrimePairNB.Paper2.M1.BNumbers
+public import PrimePairNB.Paper2.M1.Fill.BCommon
+public import PrimePairNB.Paper2.M1.Fill.poleSetQ_re_bounds
 
 /-! `half_le_Binf` (`BNumbers.lean`). -/
+
+public section
 
 noncomputable section
 

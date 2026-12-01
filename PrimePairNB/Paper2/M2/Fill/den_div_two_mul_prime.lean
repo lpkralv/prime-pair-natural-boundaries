@@ -1,4 +1,8 @@
-import PrimePairNB.Paper2.M2.QCount
+module
+
+public import PrimePairNB.Paper2.M2.QCount
+
+public section
 
 noncomputable section
 namespace GoldbachBoundaries.Paper2.M2

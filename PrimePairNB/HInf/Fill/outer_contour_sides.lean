@@ -1,5 +1,9 @@
-import PrimePairNB.HInf.Fill.outer_contour_radii
-import PrimePairNB.HInf.Fill.graphInt_eq_outer_add_arcs
+module
+
+public import PrimePairNB.HInf.Fill.outer_contour_radii
+public import PrimePairNB.HInf.Fill.graphInt_eq_outer_add_arcs
+
+public section
 
 noncomputable section
 

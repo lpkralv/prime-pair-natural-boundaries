@@ -1,32 +1,34 @@
-import PrimePairNB.Paper2.Defs
-import PrimePairNB.Statements
-import PrimePairNB.Paper2.M1.Skeleton
-import PrimePairNB.Paper2.M2.Skeleton
-import PrimePairNB.TIdentity.Assembly
-import PrimeNumberTheoremAnd.Consequences
-import Mathlib.MeasureTheory.Function.L2Space
-import Mathlib.MeasureTheory.Function.JacobianOneDim
-import PrimePairNB.Paper2.M4a.Defs
-import PrimePairNB.SigmaFinite
-import PrimePairNB.Density
-import PrimePairNB.Paper2.M4a.Fill.segment_subset_Str
-import PrimePairNB.Paper2.M4a.Fill.BCommon
-import PrimePairNB.Paper2.M4a.Fill.hasDerivAt_Jseg_of_H2b
-import PrimePairNB.Paper2.M4a.Fill.DCommon
-import PrimePairNB.Paper2.M4b.Rising
-import PrimePairNB.Paper2.M4b.Fill.DCommon
-import PrimePairNB.Paper2.M4b.Fill.kerS_basic
-import PrimePairNB.Paper2.M4b.Fill.hypR_kerG_WG
-import PrimePairNB.Paper2.M4b.Fill.hypR_kerG_WT
-import PrimePairNB.Paper2.M4b.Fill.E1Common
-import PrimePairNB.Paper2.M4b.Fill.hypR_kerSq
-import PrimePairNB.Paper2.M4b.Fill.hypR_kerS
-import PrimePairNB.Paper2.M1.Fill.KernelCommon
-import PrimePairNB.Paper2.M1.Fill.one_add_cpow_neg_eq_verticalIntegral'
-import PrimePairNB.Paper2.M1.Fill.verticalIntegral'_eq_add_sum_of_simplePoles
-import PrimePairNB.Paper2.M1.Fill.BCommon
-import PrimePairNB.Paper2.M6.Fill.isOpen_OmegaP
-import PrimePairNB.Paper2.M6.Fill.BCommon
+module
+
+public import PrimePairNB.Paper2.Defs
+public import PrimePairNB.Statements
+public import PrimePairNB.Paper2.M1.Skeleton
+public import PrimePairNB.Paper2.M2.Skeleton
+public import PrimePairNB.TIdentity.Assembly
+public import PrimeNumberTheoremAnd.Consequences
+public import Mathlib.MeasureTheory.Function.L2Space
+public import Mathlib.MeasureTheory.Function.JacobianOneDim
+public import PrimePairNB.Paper2.M4a.Defs
+public import PrimePairNB.SigmaFinite
+public import PrimePairNB.Density
+public import PrimePairNB.Paper2.M4a.Fill.segment_subset_Str
+public import PrimePairNB.Paper2.M4a.Fill.BCommon
+public import PrimePairNB.Paper2.M4a.Fill.hasDerivAt_Jseg_of_H2b
+public import PrimePairNB.Paper2.M4a.Fill.DCommon
+public import PrimePairNB.Paper2.M4b.Rising
+public import PrimePairNB.Paper2.M4b.Fill.DCommon
+public import PrimePairNB.Paper2.M4b.Fill.kerS_basic
+public import PrimePairNB.Paper2.M4b.Fill.hypR_kerG_WG
+public import PrimePairNB.Paper2.M4b.Fill.hypR_kerG_WT
+public import PrimePairNB.Paper2.M4b.Fill.E1Common
+public import PrimePairNB.Paper2.M4b.Fill.hypR_kerSq
+public import PrimePairNB.Paper2.M4b.Fill.hypR_kerS
+public import PrimePairNB.Paper2.M1.Fill.KernelCommon
+public import PrimePairNB.Paper2.M1.Fill.one_add_cpow_neg_eq_verticalIntegral'
+public import PrimePairNB.Paper2.M1.Fill.verticalIntegral'_eq_add_sum_of_simplePoles
+public import PrimePairNB.Paper2.M1.Fill.BCommon
+public import PrimePairNB.Paper2.M6.Fill.isOpen_OmegaP
+public import PrimePairNB.Paper2.M6.Fill.BCommon
 
 /-!
 # Statements the paper cites
@@ -37,6 +39,8 @@ release README gives the table from the paper's results to these declarations. `
 (Z1)–(Z6) are `Prop` definitions in `Paper2/Defs.lean`, each an explicit premise exactly where the proof uses it.
 There are no `axiom`s.
 -/
+
+public section
 
 noncomputable section
 

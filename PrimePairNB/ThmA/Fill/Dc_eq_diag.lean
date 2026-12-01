@@ -1,6 +1,10 @@
-import PrimePairNB.ThmA.G18_LocalAccess
-import PrimePairNB.ThmA.Fill.FCommon
-import PrimePairNB.ThmA.Fill.analyticOn_Dc
+module
+
+public import PrimePairNB.ThmA.G18_LocalAccess
+public import PrimePairNB.ThmA.Fill.FCommon
+public import PrimePairNB.ThmA.Fill.analyticOn_Dc
+
+public section
 
 noncomputable section
 open Complex Filter Topology Set Metric MeasureTheory

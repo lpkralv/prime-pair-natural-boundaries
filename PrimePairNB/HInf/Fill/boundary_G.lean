@@ -1,10 +1,12 @@
-import PrimePairNB.HInf.Fill.not_analytic_of_germFam
-import PrimePairNB.HInf.Fill.germFam_of_admissible_G
-import PrimePairNB.HInf.Fill.deriv_Xc_G
-import PrimePairNB.HInf.Fill.prop71_G
-import PrimePairNB.HInf.Fill.finite_inter_pinch
-import PrimePairNB.HInf.Fill.isPinchKernel_G
-import PrimePairNB.HInf.Fill.re_le_two_of_mem_pinch
+module
+
+public import PrimePairNB.HInf.Fill.not_analytic_of_germFam
+public import PrimePairNB.HInf.Fill.germFam_of_admissible_G
+public import PrimePairNB.HInf.Fill.deriv_Xc_G
+public import PrimePairNB.HInf.Fill.prop71_G
+public import PrimePairNB.HInf.Fill.finite_inter_pinch
+public import PrimePairNB.HInf.Fill.isPinchKernel_G
+public import PrimePairNB.HInf.Fill.re_le_two_of_mem_pinch
 
 /-!
 # `boundary_G`
@@ -15,6 +17,8 @@ off the poles of the extension and off `catG`, carries the germ to the slit disc
 
 The helpers on `AdmG` here are used by the other `G` files of this group.
 -/
+
+public section
 
 noncomputable section
 

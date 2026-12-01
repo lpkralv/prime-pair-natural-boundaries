@@ -1,4 +1,8 @@
-import PrimePairNB.HInf.SqBoundaryV
+module
+
+public import PrimePairNB.HInf.SqBoundaryV
+
+public section
 
 noncomputable section
 open Complex Filter Topology Set Metric MeasureTheory

@@ -1,4 +1,6 @@
-import PrimePairNB.HInf.Fill.isPinchKernel_S
+module
+
+public import PrimePairNB.HInf.Fill.isPinchKernel_S
 
 /-!
 # `deriv_Jv_kS_extends`
@@ -6,6 +8,8 @@ import PrimePairNB.HInf.Fill.isPinchKernel_S
 In the variable `s = (v - 1)/2`, `J_{ab}` is `Paper2.Jseg Aff.twoOneL kerS a b`, and (H2b) for `kerS` gives its derivative
 (`M4a.hasDerivAt_Jseg_of_H2b`). The chain rule's factor `½` gives `J'_{ab}(v) = ¼ [K((v - 2b + 3)/4) + K((2a - v + 3)/4)]`.
 -/
+
+public section
 
 noncomputable section
 

@@ -1,4 +1,8 @@
-import PrimePairNB.Paper2.M4b.Fill.DCommon
+module
+
+public import PrimePairNB.Paper2.M4b.Fill.DCommon
+
+public section
 
 noncomputable section
 

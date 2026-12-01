@@ -1,7 +1,9 @@
-import PrimePairNB.ThmA.G20_Branches
-import PrimePairNB.ThmA.Fill.GCommon
-import PrimePairNB.ThmA.Fill.J_spec
-import PrimePairNB.ThmA.Fill.cutDisc_facts
+module
+
+public import PrimePairNB.ThmA.G20_Branches
+public import PrimePairNB.ThmA.Fill.GCommon
+public import PrimePairNB.ThmA.Fill.J_spec
+public import PrimePairNB.ThmA.Fill.cutDisc_facts
 
 /-!
 # `jump_of_access` (the jump corollary, one-sided form)
@@ -14,6 +16,8 @@ holds by the local form `Gn = X·Log_α + H` (the continuation of `Log` from `Im
 `α - tv`" is locally constant in `t ∈ (0, Re α - 1)` (access discs plus (1)), so it holds
 everywhere (`IsPreconnected.induction₂`).
 -/
+
+public section
 
 noncomputable section
 
@@ -53,7 +57,7 @@ theorem G_jump_transfer {κ : ℝ} {Gn : ℂ → ℂ} (hP : IsPrincipalSheet κ 
   exact hjump₁ ⟨hz.1.1, hz.2⟩
 
 /-- "The jump holds for every cut disc centred at `s₁`." -/
-def GJumpAt (κ : ℝ) (Gn : ℂ → ℂ) (α s₁ : ℂ) : Prop :=
+@[expose] def GJumpAt (κ : ℝ) (Gn : ℂ → ℂ) (α s₁ : ℂ) : Prop :=
   ∀ ρ : ℝ, ∀ F : ℂ → ℂ, 0 < ρ → IsCutDisc κ α s₁ ρ → AnalyticOnNhd ℂ F (ball s₁ ρ) →
     EqOn F Gn (upperPart κ α s₁ ρ) → EqOn F (fun s => Gn s + Mon α s) (lowerPart κ α s₁ ρ)
 

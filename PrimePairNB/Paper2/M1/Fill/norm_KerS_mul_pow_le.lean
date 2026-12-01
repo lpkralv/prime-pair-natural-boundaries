@@ -1,4 +1,6 @@
-import PrimePairNB.Paper2.M1.Kernel
+module
+
+public import PrimePairNB.Paper2.M1.Kernel
 
 /-!
 # `norm_KerS_mul_pow_le`
@@ -7,6 +9,8 @@ import PrimePairNB.Paper2.M1.Kernel
 `|Γ(s - w)|` is bounded on the strip `σ₁ - x₂ ≤ Re ≤ σ₂ - x₁` (same lemma with `n = 0`), and `1/Γ` is
 continuous (entire), hence bounded on the compact rectangle of `s`.
 -/
+
+public section
 
 noncomputable section
 

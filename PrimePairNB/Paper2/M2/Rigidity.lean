@@ -1,8 +1,10 @@
-import PrimePairNB.Paper2.M2.QCount
-import PrimePairNB.Paper2.M2.Fill.den_div_two_mul_prime
-import PrimePairNB.Paper2.M2.Fill.rep_facts
-import PrimePairNB.Paper2.M2.Fill.rigPairs_mem_pairOf
-import PrimePairNB.Paper2.M2.Fill.zetaStar_facts
+module
+
+public import PrimePairNB.Paper2.M2.QCount
+public import PrimePairNB.Paper2.M2.Fill.den_div_two_mul_prime
+public import PrimePairNB.Paper2.M2.Fill.rep_facts
+public import PrimePairNB.Paper2.M2.Fill.rigPairs_mem_pairOf
+public import PrimePairNB.Paper2.M2.Fill.zetaStar_facts
 
 /-!
 # Rigidity of representations on the critical line (Paper, Lemma 3.2)
@@ -17,6 +19,8 @@ The targets `lem_rigidity_proof`, `lem_rigidity_converse_proof` are at the end o
 The lemmas `rep_facts`, `zetaStar_facts`, `den_div_two_mul_prime`, `rigPairs_mem_pairOf` are proved in
 `Fill/<name>.lean`.
 -/
+
+public section
 
 noncomputable section
 

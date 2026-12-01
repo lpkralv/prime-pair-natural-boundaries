@@ -1,6 +1,10 @@
-import PrimePairNB.Paper2.M2.Defs
-import PrimePairNB.Paper2.M2.Fill.ncard_zeros_im_Icc_le
-import PrimePairNB.Paper2.M2.Fill.ACommon
+module
+
+public import PrimePairNB.Paper2.M2.Defs
+public import PrimePairNB.Paper2.M2.Fill.ncard_zeros_im_Icc_le
+public import PrimePairNB.Paper2.M2.Fill.ACommon
+
+public section
 
 noncomputable section
 open Complex Set

@@ -1,5 +1,9 @@
-import PrimePairNB.HInf.SqDefs
-import PrimePairNB.HInf.SqMixArithmetic
+module
+
+public import PrimePairNB.HInf.SqDefs
+public import PrimePairNB.HInf.SqMixArithmetic
+
+public section
 
 noncomputable section
 open Complex Filter Topology Set Metric MeasureTheory
@@ -14,7 +18,7 @@ lemma kSq_at_sum (a b : ℂ) : kSq a (a + b) = betaB (a / 2) (b / 2) / 2 := by
   rw [he, he']
   ring
 
-def pairTermSq (p : ℂ × ℂ) : ℂ :=
+@[expose] def pairTermSq (p : ℂ × ℂ) : ℂ :=
   Rcoef p.1 * Rcoef p.2 * (betaB (p.1 / 2) (p.2 / 2) / 2)
 
 theorem norm_far_term_Sq (hZ1 : Z1) (hZ2 : Z2) (hZ6 : Z6) (hB : Bsup < 1) {Y : ℝ} (hY : 0 < Y) :

@@ -1,14 +1,18 @@
-import PrimePairNB.HInf.Defs
-import PrimePairNB.HInf.Fill.germ_const
-import PrimePairNB.HInf.Fill.jump_line_transport
-import PrimePairNB.HInf.Fill.sumMc_mem
-import PrimePairNB.HInf.Fill.pinch_countable
-import PrimePairNB.HInf.Fill.Xc_analyticOn
-import PrimePairNB.HInf.Fill.finite_inter_pinch
-import PrimePairNB.HInf.Fill.re_le_two_of_mem_pinch
+module
+
+public import PrimePairNB.HInf.Defs
+public import PrimePairNB.HInf.Fill.germ_const
+public import PrimePairNB.HInf.Fill.jump_line_transport
+public import PrimePairNB.HInf.Fill.sumMc_mem
+public import PrimePairNB.HInf.Fill.pinch_countable
+public import PrimePairNB.HInf.Fill.Xc_analyticOn
+public import PrimePairNB.HInf.Fill.finite_inter_pinch
+public import PrimePairNB.HInf.Fill.re_le_two_of_mem_pinch
 
 /-! The one-line jump, transported east to west through its finite catalogue.
 All analytic and geometric inputs are imported from the lemmas proved in this folder. -/
+
+public section
 
 noncomputable section
 
@@ -17,7 +21,7 @@ open GoldbachBoundaries GoldbachBoundaries.Paper2
 
 namespace GoldbachBoundaries.HInf.Fill
 
-def lineSlope (v x : ℂ) : ℝ := (x - v).im / (x - v).re
+@[expose] def lineSlope (v x : ℂ) : ℝ := (x - v).im / (x - v).re
 
 theorem lineSlope_repr {v x : ℂ} (h : 0 < (x - v).re) :
     x = v + (((x - v).re : ℝ) : ℂ) * slantDir (lineSlope v x) := by

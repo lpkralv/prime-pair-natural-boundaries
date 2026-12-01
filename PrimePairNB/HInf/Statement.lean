@@ -1,7 +1,9 @@
-import PrimePairNB.HInf.Boundary
-import PrimePairNB.HInf.Fill.exists_admS
-import PrimePairNB.HInf.Fill.no_extension_any_path_G
-import PrimePairNB.HInf.Fill.exists_admG
+module
+
+public import PrimePairNB.HInf.Boundary
+public import PrimePairNB.HInf.Fill.exists_admS
+public import PrimePairNB.HInf.Fill.no_extension_any_path_G
+public import PrimePairNB.HInf.Fill.exists_admG
 
 /-!
 # HInf: the main statements
@@ -14,6 +16,8 @@ lemmas of `HInf/`: `boundary_GS` from `boundary_G`, `boundary_S`, and `every_pat
 
 The premises: `(H_∞)` is the hypothesis. (Z1) to (Z6) are `Paper2/Defs.lean`'s, the same `Prop`s.
 -/
+
+public section
 
 noncomputable section
 

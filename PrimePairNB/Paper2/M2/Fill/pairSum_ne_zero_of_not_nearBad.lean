@@ -1,6 +1,10 @@
-import PrimePairNB.Paper2.M2.Far
+module
+
+public import PrimePairNB.Paper2.M2.Far
 
 /-! `pairSum_ne_zero_of_not_nearBad` (`Lambda.lean`). -/
+
+public section
 
 noncomputable section
 
@@ -13,7 +17,7 @@ open GoldbachBoundaries GoldbachBoundaries.Paper2 GoldbachBoundaries.Paper2.M1
 namespace FillF
 
 /-- The summand of the pair sum, as a function on `ℂ × ℂ`. -/
-def pairTerm (p : ℂ × ℂ) : ℂ := Rcoef p.1 * Rcoef p.2 * betaB p.1 p.2
+@[expose] def pairTerm (p : ℂ × ℂ) : ℂ := Rcoef p.1 * Rcoef p.2 * betaB p.1 p.2
 
 /-- The two main terms: `R_1 R_u B(1, u) = R_u B(u, 1) R_1 = R_u / u` for `Re u > 0`. -/
 lemma pairTerm_one_left {u : ℂ} (hu : 0 < u.re) : pairTerm (1, u) = Rcoef u / u := by

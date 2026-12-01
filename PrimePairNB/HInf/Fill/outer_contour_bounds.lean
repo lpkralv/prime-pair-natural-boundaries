@@ -1,6 +1,10 @@
-import PrimePairNB.HInf.Fill.norm_pairIntegrand_le
-import PrimePairNB.HInf.Fill.norm_Pth_le
-import PrimePairNB.HInf.Fill.hasDerivAt_Pth
+module
+
+public import PrimePairNB.HInf.Fill.norm_pairIntegrand_le
+public import PrimePairNB.HInf.Fill.norm_Pth_le
+public import PrimePairNB.HInf.Fill.hasDerivAt_Pth
+
+public section
 
 noncomputable section
 open Complex Filter Topology Set Metric MeasureTheory

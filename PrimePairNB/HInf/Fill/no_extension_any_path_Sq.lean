@@ -1,5 +1,9 @@
-import PrimePairNB.HInf.MixFollowCommon
-import PrimePairNB.HInf.SqFollowTransport
+module
+
+public import PrimePairNB.HInf.MixFollowCommon
+public import PrimePairNB.HInf.SqFollowTransport
+
+public section
 
 noncomputable section
 

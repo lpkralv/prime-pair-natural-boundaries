@@ -1,12 +1,14 @@
-import PrimePairNB.HInf.Defs
-import PrimePairNB.HInf.Fill.finite_inter_pinch
-import PrimePairNB.HInf.Fill.re_le_two_of_mem_pinch
-import PrimePairNB.HInf.Fill.pinch_countable
-import PrimePairNB.HInf.Fill.Pth_local
-import PrimePairNB.HInf.Fill.add_mem_Uth
-import PrimePairNB.HInf.Fill.hasDerivAt_Pth
-import PrimePairNB.HInf.Fill.isOpen_Uth
-import PrimePairNB.HInf.Fill.norm_Pth_le
+module
+
+public import PrimePairNB.HInf.Defs
+public import PrimePairNB.HInf.Fill.finite_inter_pinch
+public import PrimePairNB.HInf.Fill.re_le_two_of_mem_pinch
+public import PrimePairNB.HInf.Fill.pinch_countable
+public import PrimePairNB.HInf.Fill.Pth_local
+public import PrimePairNB.HInf.Fill.add_mem_Uth
+public import PrimePairNB.HInf.Fill.hasDerivAt_Pth
+public import PrimePairNB.HInf.Fill.isOpen_Uth
+public import PrimePairNB.HInf.Fill.norm_Pth_le
 
 /-!
 # HInf: the branch `P^θ`
@@ -17,6 +19,8 @@ import PrimePairNB.HInf.Fill.norm_Pth_le
 real part only grows, `|Im|` changes by at most `2|κ|`, and `|P(z + 2 slantDir κ)| ≤ P(2)`. So (Z3) is a named premise;
 it could be replaced by a Borel–Carathéodory argument on `log ζ`.
 -/
+
+public section
 
 noncomputable section
 

@@ -1,6 +1,8 @@
-import PrimePairNB.HInf.Defs
-import PrimePairNB.HInf.Fill.rotation
-import PrimePairNB.HInf.Fill.sumMc_mem
+module
+
+public import PrimePairNB.HInf.Defs
+public import PrimePairNB.HInf.Fill.rotation
+public import PrimePairNB.HInf.Fill.sumMc_mem
 
 /-!
 # `germFam_slope`
@@ -8,6 +10,8 @@ import PrimePairNB.HInf.Fill.sumMc_mem
 By `rotation` and `sumMc_mem` (statements in `Rotation.lean`), a change of slope
 changes `D^θ` by a member of `𝓜`.
 -/
+
+public section
 
 noncomputable section
 

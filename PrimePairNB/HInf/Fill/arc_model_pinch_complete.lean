@@ -1,8 +1,12 @@
-import PrimePairNB.HInf.Fill.arc_model_base
-import PrimePairNB.HInf.Fill.arc_model_remainder
-import PrimePairNB.HInf.Fill.exists_arc
+module
+
+public import PrimePairNB.HInf.Fill.arc_model_base
+public import PrimePairNB.HInf.Fill.arc_model_remainder
+public import PrimePairNB.HInf.Fill.exists_arc
 
 /-! The pinch integral minus its logarithmic segment term extends through zero. -/
+
+public section
 noncomputable section
 open Complex Filter Topology Set Metric MeasureTheory
 open scoped Interval

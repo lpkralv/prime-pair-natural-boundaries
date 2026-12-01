@@ -1,6 +1,10 @@
-import PrimePairNB.HInf.SqContinuation
-import PrimePairNB.HInf.SqDerivative
-import PrimePairNB.HInf.SqNonzero
+module
+
+public import PrimePairNB.HInf.SqContinuation
+public import PrimePairNB.HInf.SqDerivative
+public import PrimePairNB.HInf.SqNonzero
+
+public section
 
 noncomputable section
 open Complex Filter Topology Set Metric MeasureTheory

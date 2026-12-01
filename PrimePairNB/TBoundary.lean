@@ -1,5 +1,7 @@
-import PrimePairNB.BoundaryLemma
-import PrimePairNB.TIdentity.Assembly
+module
+
+public import PrimePairNB.BoundaryLemma
+public import PrimePairNB.TIdentity.Assembly
 
 /-!
 # The natural boundary of `T`, taking the density lemma as a hypothesis
@@ -21,6 +23,8 @@ Route:
 
 RH enters only through `cor_T_poles_proof`.
 -/
+
+public section
 
 noncomputable section
 

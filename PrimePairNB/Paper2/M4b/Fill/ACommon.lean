@@ -1,5 +1,9 @@
-import PrimePairNB.Paper2.M4b.Defs
-import PrimePairNB.Paper2.M1.Fill.KernelCommon
+module
+
+public import PrimePairNB.Paper2.M4b.Defs
+public import PrimePairNB.Paper2.M1.Fill.KernelCommon
+
+public section
 
 noncomputable section
 open Complex Filter Topology Set Metric ComplexConjugate MeasureTheory Asymptotics

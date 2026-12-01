@@ -1,5 +1,7 @@
-import PrimePairNB.ThmA.G18_LocalAccess
-import PrimePairNB.ThmA.G13_Continuation
+module
+
+public import PrimePairNB.ThmA.G18_LocalAccess
+public import PrimePairNB.ThmA.G13_Continuation
 
 /-!
 # The jump identity, every branch, and tools for the boundary
@@ -12,6 +14,8 @@ The lemmas `jump_of_access`, `isBranch_uniform_cut`, `exists_path_into`,
 `exists_component_reaching_line`, `no_analytic_across_log` are proved in `Fill/<name>.lean`;
 `isBranch_uniform_omega`, `isBranch_uniform` and `isBranch_of_admissible` are in `Assembly.lean`.
 -/
+
+public section
 
 noncomputable section
 

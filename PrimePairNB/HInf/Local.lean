@@ -1,10 +1,12 @@
-import PrimePairNB.HInf.Sheet
-import PrimePairNB.HInf.Fill.arc_model
-import PrimePairNB.HInf.Fill.exists_arc
-import PrimePairNB.HInf.Fill.exists_glued_graph
-import PrimePairNB.HInf.Fill.exists_outer_contour
-import PrimePairNB.HInf.Fill.graphInt_eq_outer_add_arcs
-import PrimePairNB.HInf.Fill.local_model
+module
+
+public import PrimePairNB.HInf.Sheet
+public import PrimePairNB.HInf.Fill.arc_model
+public import PrimePairNB.HInf.Fill.exists_arc
+public import PrimePairNB.HInf.Fill.exists_glued_graph
+public import PrimePairNB.HInf.Fill.exists_outer_contour
+public import PrimePairNB.HInf.Fill.graphInt_eq_outer_add_arcs
+public import PrimePairNB.HInf.Fill.local_model
 
 /-!
 # HInf: the local model at every catalogue point
@@ -14,6 +16,8 @@ is the outer contour. `local_model` assembles them.
 
 An arc is a graph over `Im t` in `t = (z - a) / slantDir κ`, on `|Im t| ≤ r₀`.
 -/
+
+public section
 
 noncomputable section
 

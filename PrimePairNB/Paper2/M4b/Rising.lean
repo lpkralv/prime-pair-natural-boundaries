@@ -1,6 +1,8 @@
-import PrimePairNB.Paper2.M4b.MB
-import PrimePairNB.Paper2.M4b.Fill.rising_summable_eq
-import PrimePairNB.Paper2.M4b.Fill.rising_differentiableOn
+module
+
+public import PrimePairNB.Paper2.M4b.MB
+public import PrimePairNB.Paper2.M4b.Fill.rising_summable_eq
+public import PrimePairNB.Paper2.M4b.Fill.rising_differentiableOn
 
 /-!
 # (R) for the combinations `∑ c_{ij}(s) p^i q^j (p+q)^{-s-i-j}` (`L(s) = s`)
@@ -12,6 +14,8 @@ q^{-s} f(p/q)` with `f(t) = t^i(1+t)^{-(s+i+j)}`, whose kernel is `kMB 1 i (s+i+
 (`ω = 1`) or `Q` (`ω = log`). The weights `W_G = (p+q)^{-s}` (`N = 1`, `c = 1`), `W₀` (`N = 2`) and `W_H`
 (`cWH h`, definitionally) are instances; their kernels `K_s`, `k₀`, `k_H` equal `krise` on the lines used.
 -/
+
+public section
 
 noncomputable section
 

@@ -1,6 +1,10 @@
-import PrimePairNB.HInf.Defs
+module
+
+public import PrimePairNB.HInf.Defs
 
 /-! Coordinate helpers for separating graphs. -/
+
+public section
 
 noncomputable section
 

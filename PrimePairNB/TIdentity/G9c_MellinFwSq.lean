@@ -1,4 +1,6 @@
-import PrimePairNB.TIdentity.G9a_FwBasic
+module
+
+public import PrimePairNB.TIdentity.G9a_FwBasic
 
 /-!
 # `mellin_Fw_sq`
@@ -8,6 +10,8 @@ and `G9c_MellinFwSq`), which adds convergence (`MellinConvergent`) to
 Mathlib's `hasSum_mellin` (`Mathlib/NumberTheory/LSeries/MellinEqDirichlet.lean`, Apache-2.0,
 David Loeffler); the integrability and summability steps are copied from that proof.
 -/
+
+public section
 
 noncomputable section
 

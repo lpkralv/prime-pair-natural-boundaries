@@ -1,5 +1,9 @@
-import PrimePairNB.ThmA.G15_Kernel
-import PrimePairNB.ThmA.Fill.Qcont_pole_split
+module
+
+public import PrimePairNB.ThmA.G15_Kernel
+public import PrimePairNB.ThmA.Fill.Qcont_pole_split
+
+public section
 
 noncomputable section
 open Complex Filter Topology Set Metric MeasureTheory

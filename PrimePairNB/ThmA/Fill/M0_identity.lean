@@ -1,7 +1,9 @@
-import PrimePairNB.ThmA.Fill.ECommonLf
-import PrimePairNB.ThmA.Fill.ECommonF0
-import PrimePairNB.ThmA.Fill.F0_split
-import PrimePairNB.ThmA.Fill.Pv_spec
+module
+
+public import PrimePairNB.ThmA.Fill.ECommonLf
+public import PrimePairNB.ThmA.Fill.ECommonF0
+public import PrimePairNB.ThmA.Fill.F0_split
+public import PrimePairNB.ThmA.Fill.Pv_spec
 
 /-!
 # `M0_identity`
@@ -13,6 +15,8 @@ Uses as black boxes: `F0_split`, `Pv_spec`, `differentiableOn_intervalIntegral_o
 (through `analyticOnNhd_Yf`), and `GroupE.F0_continuousOn`, `GroupE.mellin_F0`,
 `GroupE.differentiable_e0inf` (ECommonF0).
 -/
+
+public section
 
 noncomputable section
 
@@ -31,7 +35,7 @@ theorem lf_slantDir_ne_zero (κ : ℝ) : slantDir κ ≠ 0 := by
   simp [slantDir] at this
 
 /-- The linear functional `ℓ'(z) = Im z - κ (Re z - 1)`; `𝒮 ⊆ {ℓ' = 0}`. -/
-def lf_ell (κ : ℝ) (z : ℂ) : ℝ := z.im - κ * (z.re - 1)
+@[expose] def lf_ell (κ : ℝ) (z : ℂ) : ℝ := z.im - κ * (z.re - 1)
 
 theorem lf_ell_Sseg {κ b : ℝ} {z : ℂ} (hz : z ∈ Sseg κ b) : lf_ell κ z = 0 ∧ z.re ≤ 1 := by
   obtain ⟨u, hu, rfl⟩ := hz

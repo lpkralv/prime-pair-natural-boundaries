@@ -1,4 +1,6 @@
-import PrimePairNB.ThmA.G20_Branches
+module
+
+public import PrimePairNB.ThmA.G20_Branches
 
 /-!
 # Shared helpers (access discs, jump, branches)
@@ -6,6 +8,8 @@ import PrimePairNB.ThmA.G20_Branches
 Elementary geometry of discs centred on the line `α + ℝ v` and the identity theorem from an open
 subset. Used by `jump_of_access` and `isBranch_uniform_cut`.
 -/
+
+public section
 
 noncomputable section
 

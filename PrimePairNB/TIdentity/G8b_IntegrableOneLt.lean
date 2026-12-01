@@ -1,4 +1,6 @@
-import PrimePairNB.TIdentity.Basic
+module
+
+public import PrimePairNB.TIdentity.Basic
 
 /-!
 # `Γ Q` is integrable on vertical lines `Re z = σ > 1`
@@ -6,6 +8,8 @@ import PrimePairNB.TIdentity.Basic
 The two line-integrability helpers `continuous_Gamma_line` and `integrable_Gamma_mul_of_bound`
 (shared with `G8c_IntegrableRH`) are in `Basic.lean`.
 -/
+
+public section
 
 noncomputable section
 

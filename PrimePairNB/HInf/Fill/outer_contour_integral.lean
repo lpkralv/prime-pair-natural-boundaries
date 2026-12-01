@@ -1,7 +1,11 @@
-import PrimePairNB.HInf.Fill.outer_contour_bounds
-import PrimePairNB.HInf.Fill.outer_contour_holomorphy
-import PrimePairNB.HInf.Fill.outer_contour_near
-import PrimePairNB.HInf.Fill.hasDerivAt_Pth
+module
+
+public import PrimePairNB.HInf.Fill.outer_contour_bounds
+public import PrimePairNB.HInf.Fill.outer_contour_holomorphy
+public import PrimePairNB.HInf.Fill.outer_contour_near
+public import PrimePairNB.HInf.Fill.hasDerivAt_Pth
+
+public section
 
 noncomputable section
 open Complex Filter Topology Set Metric MeasureTheory

@@ -1,8 +1,10 @@
-import PrimePairNB.Paper2.M4b.Defs
-import PrimePairNB.Paper2.M4b.Fill.verticalIntegral'_comp_affine
-import PrimePairNB.Paper2.M4b.Fill.mellinInv_kMB
-import PrimePairNB.Paper2.M4b.Fill.tsum_eq_verticalIntegral'_of_mellin
-import PrimePairNB.Paper2.M4b.Fill.differentiableOn_dser
+module
+
+public import PrimePairNB.Paper2.M4b.Defs
+public import PrimePairNB.Paper2.M4b.Fill.verticalIntegral'_comp_affine
+public import PrimePairNB.Paper2.M4b.Fill.mellinInv_kMB
+public import PrimePairNB.Paper2.M4b.Fill.tsum_eq_verticalIntegral'_of_mellin
+public import PrimePairNB.Paper2.M4b.Fill.differentiableOn_dser
 
 /-!
 # One Mellin–Barnes lemma for every weight of Section 4 (hypothesis (R))
@@ -20,6 +22,8 @@ M-test (`differentiableOn_dser`).
 
 No (Z6) here: the kernels' integrability on a line is the polynomial `Γ` decay (`integrable_KerS_line`).
 -/
+
+public section
 
 noncomputable section
 

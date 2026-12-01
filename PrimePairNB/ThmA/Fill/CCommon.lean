@@ -1,4 +1,6 @@
-import PrimePairNB.ThmA.Fill.differentiableOn_intervalIntegral_of_continuousOn
+module
+
+public import PrimePairNB.ThmA.Fill.differentiableOn_intervalIntegral_of_continuousOn
 
 /-!
 # shared helpers for the log and Cauchy kernel lemmas
@@ -12,6 +14,8 @@ import PrimePairNB.ThmA.Fill.differentiableOn_intervalIntegral_of_continuousOn
 * `log_IBP`, `cauchy_split`: the two identities (integration by parts against `Log(δ+u)`,
   splitting off `f(-δ)/(δ+u)`).
 -/
+
+public section
 
 noncomputable section
 
@@ -190,7 +194,7 @@ theorem continuousOn_param_intervalIntegral {X : Type*} [TopologicalSpace X]
       (fun x hx => ⟨hx, uIoc_subset_uIcc ht⟩)
 
 /-- `segR φ δ u = ∫_0^1 φ(δ, -δ + τ(u + δ)) dτ`. -/
-def segR (φ : ℂ → ℂ → ℂ) (δ u : ℂ) : ℂ := ∫ τ in (0 : ℝ)..1, φ δ (-δ + (τ : ℂ) * (u + δ))
+@[expose] def segR (φ : ℂ → ℂ → ℂ) (δ u : ℂ) : ℂ := ∫ τ in (0 : ℝ)..1, φ δ (-δ + (τ : ℂ) * (u + δ))
 
 theorem segInt_eq_segR (φ : ℂ → ℂ → ℂ) (δ u : ℂ) :
     segInt (φ δ) (-δ) u = (u + δ) * segR φ δ u := by

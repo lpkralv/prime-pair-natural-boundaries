@@ -1,6 +1,10 @@
-import PrimePairNB.HInf.Fill.outer_contour_sides
-import PrimePairNB.HInf.Fill.exists_separating_iff
-import PrimePairNB.HInf.Fill.exists_trapezoid_graph
+module
+
+public import PrimePairNB.HInf.Fill.outer_contour_sides
+public import PrimePairNB.HInf.Fill.exists_separating_iff
+public import PrimePairNB.HInf.Fill.exists_trapezoid_graph
+
+public section
 
 noncomputable section
 open Complex Filter Topology Set Metric MeasureTheory

@@ -1,6 +1,10 @@
-import PrimePairNB.HInf.MixJumpTransport
-import PrimePairNB.HInf.MixMonodromy
-import PrimePairNB.HInf.Fill.jump_line
+module
+
+public import PrimePairNB.HInf.MixJumpTransport
+public import PrimePairNB.HInf.MixMonodromy
+public import PrimePairNB.HInf.Fill.jump_line
+
+public section
 noncomputable section
 open Complex Filter Topology Set Metric MeasureTheory
 open GoldbachBoundaries GoldbachBoundaries.Paper2 GoldbachBoundaries.HInf.Fill

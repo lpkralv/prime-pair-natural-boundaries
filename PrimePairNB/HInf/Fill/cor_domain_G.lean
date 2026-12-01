@@ -1,4 +1,6 @@
-import PrimePairNB.HInf.Fill.boundary_G
+module
+
+public import PrimePairNB.HInf.Fill.boundary_G
 
 /-!
 # `cor_domain_G`
@@ -6,6 +8,8 @@ import PrimePairNB.HInf.Fill.boundary_G
 Move the germ along a path in the component of `W ∩ {σ > 1}` to
 a disc on the line, and apply `boundary_G` there.
 -/
+
+public section
 
 noncomputable section
 

@@ -1,5 +1,7 @@
-import PrimePairNB.Paper2.M1.Kernel
-import PrimePairNB.Paper2.M1.Fill.Fdelta_spec
+module
+
+public import PrimePairNB.Paper2.M1.Kernel
+public import PrimePairNB.Paper2.M1.Fill.Fdelta_spec
 
 /-!
 # `pinchPairs_finite`
@@ -7,6 +9,8 @@ import PrimePairNB.Paper2.M1.Fill.Fdelta_spec
 With `δ = (Re s₀ - 2B_∞)/4 > 0`, every ordered pair `(a, b) ∈ Σ_Q²` with `a + b = s₀` has a member of real part
 `> B_∞ + δ`, i.e. in the finite `F_δ` (`Fdelta_spec`), and that member determines the pair.
 -/
+
+public section
 
 noncomputable section
 

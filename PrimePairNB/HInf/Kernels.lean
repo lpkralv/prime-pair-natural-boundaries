@@ -1,13 +1,15 @@
-import PrimePairNB.HInf.Defs
-import PrimePairNB.HInf.Fill.finite_inter_pinch
-import PrimePairNB.HInf.Fill.re_le_two_of_mem_pinch
-import PrimePairNB.HInf.Fill.pinch_countable
-import PrimePairNB.HInf.Fill.Jv_analyticOn
-import PrimePairNB.HInf.Fill.Xc_analyticOn
-import PrimePairNB.HInf.Fill.deriv_Xc_G
-import PrimePairNB.HInf.Fill.deriv_Xc_S
-import PrimePairNB.HInf.Fill.isPinchKernel_G
-import PrimePairNB.HInf.Fill.isPinchKernel_S
+module
+
+public import PrimePairNB.HInf.Defs
+public import PrimePairNB.HInf.Fill.finite_inter_pinch
+public import PrimePairNB.HInf.Fill.re_le_two_of_mem_pinch
+public import PrimePairNB.HInf.Fill.pinch_countable
+public import PrimePairNB.HInf.Fill.Jv_analyticOn
+public import PrimePairNB.HInf.Fill.Xc_analyticOn
+public import PrimePairNB.HInf.Fill.deriv_Xc_G
+public import PrimePairNB.HInf.Fill.deriv_Xc_S
+public import PrimePairNB.HInf.Fill.isPinchKernel_G
+public import PrimePairNB.HInf.Fill.isPinchKernel_S
 
 /-!
 # HInf: the two kernels, `J_{ab}`, `X_x`, `M_x`
@@ -17,6 +19,8 @@ import PrimePairNB.HInf.Fill.isPinchKernel_S
 (K2): for `G` from (Z6), on all of `Re v > 1`. For `S` elementary from
 `K(w) = (1 - w)π / sin πw` (`norm_KS_le` in `Arith.lean` has the far form), so no (Z6). So Stirling is needed for `G` only.
 -/
+
+public section
 
 noncomputable section
 

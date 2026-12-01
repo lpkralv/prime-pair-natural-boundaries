@@ -1,4 +1,6 @@
-import PrimePairNB.ThmA.Defs
+module
+
+public import PrimePairNB.ThmA.Defs
 
 /-!
 # Analytic continuation along paths (general; no RH)
@@ -9,6 +11,8 @@ proofs of reparametrisation, restriction to an initial piece, and preservation o
 along a continuation (`continuationAlong_preserve`, in `Assembly.lean`). All general. TauCeti's
 `IsAnalyticContinuationAlong` has the same shape.
 -/
+
+public section
 
 noncomputable section
 

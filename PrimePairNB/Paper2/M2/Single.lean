@@ -1,13 +1,15 @@
-import PrimePairNB.Paper2.M2.Rigidity
-import PrimePairNB.Paper2.M2.Fill.Nzero_le_mul_log
-import PrimePairNB.Paper2.M2.Fill.Rcoef_div_of_isSingleRep
-import PrimePairNB.Paper2.M2.Fill.eventually_four_mul_log_le
-import PrimePairNB.Paper2.M2.Fill.BCommon
-import PrimePairNB.Paper2.M2.Fill.ncard_notGood_le
-import PrimePairNB.Paper2.M2.Fill.ncard_zeros_le_Nzero
-import PrimePairNB.Paper2.M2.Fill.singlePairs_bounds
-import PrimePairNB.Paper2.M2.Fill.singlePairs_finite_ncard_ge
-import PrimePairNB.Paper2.M2.Fill.singlePairs_injOn
+module
+
+public import PrimePairNB.Paper2.M2.Rigidity
+public import PrimePairNB.Paper2.M2.Fill.Nzero_le_mul_log
+public import PrimePairNB.Paper2.M2.Fill.Rcoef_div_of_isSingleRep
+public import PrimePairNB.Paper2.M2.Fill.eventually_four_mul_log_le
+public import PrimePairNB.Paper2.M2.Fill.BCommon
+public import PrimePairNB.Paper2.M2.Fill.ncard_notGood_le
+public import PrimePairNB.Paper2.M2.Fill.ncard_zeros_le_Nzero
+public import PrimePairNB.Paper2.M2.Fill.singlePairs_bounds
+public import PrimePairNB.Paper2.M2.Fill.singlePairs_finite_ncard_ge
+public import PrimePairNB.Paper2.M2.Fill.singlePairs_injOn
 
 /-!
 # Single-representation points on the critical line (Paper, Theorem 3.3)
@@ -24,6 +26,8 @@ The lemmas `ncard_zeros_le_Nzero`, `Nzero_le_mul_log`, `singlePairs_finite_ncard
 `Rcoef_div_of_isSingleRep`, `singlePairs_bounds`, `singlePairs_injOn`, `eventually_four_mul_log_le` are proved in
 `Fill/<name>.lean`; for the counting lemmas the proofs are the `<name>B` lemmas of `Fill/BCommon.lean`.
 -/
+
+public section
 
 noncomputable section
 

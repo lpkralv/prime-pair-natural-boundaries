@@ -1,8 +1,10 @@
-import PrimePairNB.HInf.Local
-import PrimePairNB.HInf.Fill.germ_const
-import PrimePairNB.HInf.Fill.jump_line
-import PrimePairNB.HInf.Fill.rotation
-import PrimePairNB.HInf.Fill.sumMc_mem
+module
+
+public import PrimePairNB.HInf.Local
+public import PrimePairNB.HInf.Fill.germ_const
+public import PrimePairNB.HInf.Fill.jump_line
+public import PrimePairNB.HInf.Fill.rotation
+public import PrimePairNB.HInf.Fill.sumMc_mem
 
 /-!
 # HInf: rotation
@@ -10,6 +12,8 @@ import PrimePairNB.HInf.Fill.sumMc_mem
 How the sheet `D^κ` changes with the slope `κ`: constancy of the germ, the jump across one line,
 and the change by a sum of `M_x` over the catalogue points in the swept sector.
 -/
+
+public section
 
 noncomputable section
 

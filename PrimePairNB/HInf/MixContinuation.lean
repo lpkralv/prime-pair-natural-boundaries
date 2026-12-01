@@ -1,6 +1,10 @@
-import PrimePairNB.HInf.MixGermFamily
-import PrimePairNB.HInf.MixNonvacuity
-import PrimePairNB.HInf.Fill.boundary_G
+module
+
+public import PrimePairNB.HInf.MixGermFamily
+public import PrimePairNB.HInf.MixNonvacuity
+public import PrimePairNB.HInf.Fill.boundary_G
+
+public section
 noncomputable section
 open Complex Filter Topology Set Metric MeasureTheory
 open GoldbachBoundaries GoldbachBoundaries.Paper2 GoldbachBoundaries.HInf.Fill

@@ -1,5 +1,7 @@
-import PrimePairNB.HInf.Fill.local_form_germFam
-import PrimePairNB.HInf.Fill.Xc_analyticOn
+module
+
+public import PrimePairNB.HInf.Fill.local_form_germFam
+public import PrimePairNB.HInf.Fill.Xc_analyticOn
 
 /-!
 # `not_analytic_of_germFam` (the contradiction behind the boundary theorem, in `v`)
@@ -7,6 +9,8 @@ import PrimePairNB.HInf.Fill.Xc_analyticOn
 `local_form_germFam` writes a member of `𝔊` near `x` as `Log_θ(v - x) X_x + h`; `ThmA.no_analytic_across_log` says this cannot
 be analytic across the cut when `X_x'(x) ≠ 0`. A disc in `Re v > 1` meets the ray and the RH development's `cut` in the same set.
 -/
+
+public section
 
 noncomputable section
 

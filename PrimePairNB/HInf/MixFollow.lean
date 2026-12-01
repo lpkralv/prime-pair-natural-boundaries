@@ -1,7 +1,11 @@
-import PrimePairNB.HInf.MixBoundary
-import PrimePairNB.HInf.MixFollowCommon
+module
+
+public import PrimePairNB.HInf.MixBoundary
+public import PrimePairNB.HInf.MixFollowCommon
 
 /-! Continuation and near-line non-vacuity for the mixed prime series. -/
+
+public section
 noncomputable section
 open Complex Filter Topology Set Metric
 open GoldbachBoundaries GoldbachBoundaries.Paper2 GoldbachBoundaries.HInf.Fill

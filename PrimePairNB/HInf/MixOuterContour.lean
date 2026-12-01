@@ -1,5 +1,9 @@
-import PrimePairNB.HInf.MixOuterIntegral
-import PrimePairNB.HInf.Fill.exists_outer_contour
+module
+
+public import PrimePairNB.HInf.MixOuterIntegral
+public import PrimePairNB.HInf.Fill.exists_outer_contour
+
+public section
 
 noncomputable section
 open Complex Filter Topology Set Metric MeasureTheory

@@ -1,11 +1,13 @@
-import PrimePairNB.Defs
-import PrimePairNB.ZetaRealNonvanishing
-import PrimePairNB.SigmaFinite
-import PrimePairNB.SigmaMeromorphic
-import PrimePairNB.TIdentity.Assembly
-import PrimePairNB.Density
-import PrimePairNB.TBoundary
-import PrimePairNB.ThmA.Skeleton
+module
+
+public import PrimePairNB.Defs
+public import PrimePairNB.ZetaRealNonvanishing
+public import PrimePairNB.SigmaFinite
+public import PrimePairNB.SigmaMeromorphic
+public import PrimePairNB.TIdentity.Assembly
+public import PrimePairNB.Density
+public import PrimePairNB.TBoundary
+public import PrimePairNB.ThmA.Skeleton
 
 /-!
 # Statements of the RH development
@@ -26,6 +28,8 @@ Contents:
   natural boundary (`thm_G_boundary` and its strong form `thm_A_no_extension`), the every-path
   statement, and the path-concatenation lemma. `thm_A` is assembled from the parts by a one-line proof.
 -/
+
+public section
 
 noncomputable section
 
@@ -111,7 +115,7 @@ theorem cor_T_poles (hRH : RiemannHypothesis) :
 
 /-- `κ` is an admissible slope in the sense of the slant lemma (`ThmA`): `κ ∈ (-1,1) ∖ {0}` and, with
 `v = 1 + iκ`, no two distinct points of `𝒞` differ by a real multiple of `v`. -/
-def IsGoodSlant (κ : ℝ) : Prop :=
+@[expose] def IsGoodSlant (κ : ℝ) : Prop :=
   κ ≠ 0 ∧ |κ| < 1 ∧
     ∀ α ∈ catalogue, ∀ α' ∈ catalogue, α ≠ α' → ∀ t : ℝ, α - α' ≠ (t : ℂ) * slantDir κ
 

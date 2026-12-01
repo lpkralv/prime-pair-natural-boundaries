@@ -1,5 +1,9 @@
-import PrimePairNB.HInf.SqDefs
-import PrimePairNB.HInf.Fill.isPinchKernel_G
+module
+
+public import PrimePairNB.HInf.SqDefs
+public import PrimePairNB.HInf.Fill.isPinchKernel_G
+
+public section
 
 noncomputable section
 open Complex Filter Topology Set Metric MeasureTheory

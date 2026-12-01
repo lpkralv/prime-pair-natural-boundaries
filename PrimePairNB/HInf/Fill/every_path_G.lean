@@ -1,4 +1,6 @@
-import PrimePairNB.HInf.Fill.boundary_G
+module
+
+public import PrimePairNB.HInf.Fill.boundary_G
 
 /-!
 # `every_path_G`
@@ -13,6 +15,8 @@ that meets `catG` at most at `γ t` the rest of the disc is path connected, so a
 `no_extension_any_path_G` and `every_path_stays_G` read off the same invariant.
 -/
 
+public section
+
 noncomputable section
 
 open Complex Filter Topology Set Metric MeasureTheory
@@ -21,7 +25,7 @@ open GoldbachBoundaries GoldbachBoundaries.Paper2
 namespace GoldbachBoundaries.HInf.Fill
 
 /-- On a disc about `p` inside `σ > 1`, `h` is analytic, and admissible at each point off `catG`. -/
-def PathGood (h : ℂ → ℂ) (p : ℂ) : Prop :=
+@[expose] def PathGood (h : ℂ → ℂ) (p : ℂ) : Prop :=
   ∃ ρ > 0, ball p ρ ⊆ HH ∧ AnalyticOnNhd ℂ h (ball p ρ) ∧ ∀ w ∈ ball p ρ, w ∉ catG → AdmG h w
 
 /-- An analytic admissible germ stays admissible along a joined set off the catalogue. -/

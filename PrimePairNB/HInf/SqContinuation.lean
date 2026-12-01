@@ -1,6 +1,10 @@
-import PrimePairNB.HInf.SqKernel
-import PrimePairNB.HInf.SqNonvacuity
-import PrimePairNB.HInf.Fill.boundary_G
+module
+
+public import PrimePairNB.HInf.SqKernel
+public import PrimePairNB.HInf.SqNonvacuity
+public import PrimePairNB.HInf.Fill.boundary_G
+
+public section
 
 noncomputable section
 open Complex Filter Topology Set Metric MeasureTheory
@@ -24,7 +28,7 @@ lemma Dth_eq_Sq (hZ1 : Z1) (hZ2 : Z2) (hZ3 : Z3) (hZ6 : Z6) (κ : ℝ)
     (convex_halfSpace_re_gt (2 : ℝ)).isPreconnected (by norm_num [halfPlane]) he hv
 
 /-- Admissibility in the pinch coordinate, with the unbounded continuation domain. -/
-def AdmSqV (g : ℂ → ℂ) (v : ℂ) : Prop :=
+@[expose] def AdmSqV (g : ℂ → ℂ) (v : ℂ) : Prop :=
   IsAdmissibleGermOn DSq (HH \ catG) (halfPlane 2) g v
 
 lemma germFam_of_admissible_Sq (hZ1 : Z1) (hZ2 : Z2) (hZ3 : Z3) (hZ6 : Z6)

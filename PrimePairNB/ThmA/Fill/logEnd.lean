@@ -1,5 +1,7 @@
-import PrimePairNB.ThmA.G18_LocalAccess
-import PrimePairNB.ThmA.Fill.CCommon
+module
+
+public import PrimePairNB.ThmA.G18_LocalAccess
+public import PrimePairNB.ThmA.Fill.CCommon
 
 /-!
 # `logEnd` (logarithmic endpoint singularity)
@@ -9,6 +11,8 @@ Integration by parts (`GroupC.log_IBP`) with the primitive `u ↦ ∫_{[-ε,u]} 
 `Φ(ε,u) = (u+ε)R(ε,u)` and `R = GroupC.segR φ`; `H ε = Φ(ε,c)Log(ε+c) - ∫_0^c R` is holomorphic on
 `ball 0 ρ` (`GroupC.differentiableOn_int_segR`).
 -/
+
+public section
 
 noncomputable section
 

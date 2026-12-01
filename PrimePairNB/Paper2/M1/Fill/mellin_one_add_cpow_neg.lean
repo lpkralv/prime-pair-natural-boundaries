@@ -1,4 +1,6 @@
-import PrimePairNB.Paper2.M1.Kernel
+module
+
+public import PrimePairNB.Paper2.M1.Kernel
 
 /-!
 # `mellin_one_add_cpow_neg`
@@ -7,6 +9,8 @@ The substitution `x = t/(1+t)` (`integral_image_eq_integral_abs_deriv_smul`) car
 `∫_0^∞ t^{w-1} (1+t)^{-s} dt` to `Complex.betaIntegral w (s - w)`, and
 `Complex.Gamma_mul_Gamma_eq_betaIntegral` evaluates it.
 -/
+
+public section
 
 noncomputable section
 

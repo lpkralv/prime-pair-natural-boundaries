@@ -1,18 +1,22 @@
-import PrimePairNB.HInf.Rotation
-import PrimePairNB.HInf.Fill.admS_transfer
-import PrimePairNB.HInf.Fill.continuesAlong_G
-import PrimePairNB.HInf.Fill.deriv_Jv_kS_extends
-import PrimePairNB.HInf.Fill.germFam_of_admissible_G
-import PrimePairNB.HInf.Fill.germFam_of_admissible_S
-import PrimePairNB.HInf.Fill.germFam_slope
-import PrimePairNB.HInf.Fill.local_form_germFam
-import PrimePairNB.HInf.Fill.uniformFamily_germFam
+module
+
+public import PrimePairNB.HInf.Rotation
+public import PrimePairNB.HInf.Fill.admS_transfer
+public import PrimePairNB.HInf.Fill.continuesAlong_G
+public import PrimePairNB.HInf.Fill.deriv_Jv_kS_extends
+public import PrimePairNB.HInf.Fill.germFam_of_admissible_G
+public import PrimePairNB.HInf.Fill.germFam_of_admissible_S
+public import PrimePairNB.HInf.Fill.germFam_slope
+public import PrimePairNB.HInf.Fill.local_form_germFam
+public import PrimePairNB.HInf.Fill.uniformFamily_germFam
 
 /-!
 # HInf: every branch
 
 Reuse: `ThmA.UniformFamily`, `ThmA.exists_continuationAlong_of_uniform`, `ThmA.continuationAlong_preserve`.
 -/
+
+public section
 
 noncomputable section
 

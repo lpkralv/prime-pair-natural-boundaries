@@ -1,9 +1,13 @@
-import PrimePairNB.ThmA.G18_LocalAccess
-import PrimePairNB.ThmA.Fill.FCommon
-import PrimePairNB.ThmA.Fill.PsegA_split
-import PrimePairNB.ThmA.Fill.Qcont_pole_split
-import PrimePairNB.ThmA.Fill.differentiableOn_intervalIntegral_of_continuousOn
-import PrimePairNB.ThmA.Fill.logEnd
+module
+
+public import PrimePairNB.ThmA.G18_LocalAccess
+public import PrimePairNB.ThmA.Fill.FCommon
+public import PrimePairNB.ThmA.Fill.PsegA_split
+public import PrimePairNB.ThmA.Fill.Qcont_pole_split
+public import PrimePairNB.ThmA.Fill.differentiableOn_intervalIntegral_of_continuousOn
+public import PrimePairNB.ThmA.Fill.logEnd
+
+public section
 
 /- The regular-part calculation is adapted from `N1A_access`. -/
 noncomputable section

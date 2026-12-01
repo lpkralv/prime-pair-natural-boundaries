@@ -1,12 +1,14 @@
-import PrimePairNB.Paper2.M1.Kernel
-import PrimePairNB.Paper2.M1.Fill.T_differentiableOn
-import PrimePairNB.Paper2.M1.Fill.Tc_indep
-import PrimePairNB.Paper2.M1.Fill.exists_adm_reg
-import PrimePairNB.Paper2.M1.Fill.finsum_nu_eq_pairSum
-import PrimePairNB.Paper2.M1.Fill.hasResidue_Tc
-import PrimePairNB.Paper2.M1.Fill.isOpen_RegC
-import PrimePairNB.Paper2.M1.Fill.pinch_locallyFinite
-import PrimePairNB.Paper2.M1.Fill.poleSetQ_re_bounds
+module
+
+public import PrimePairNB.Paper2.M1.Kernel
+public import PrimePairNB.Paper2.M1.Fill.T_differentiableOn
+public import PrimePairNB.Paper2.M1.Fill.Tc_indep
+public import PrimePairNB.Paper2.M1.Fill.exists_adm_reg
+public import PrimePairNB.Paper2.M1.Fill.finsum_nu_eq_pairSum
+public import PrimePairNB.Paper2.M1.Fill.hasResidue_Tc
+public import PrimePairNB.Paper2.M1.Fill.isOpen_RegC
+public import PrimePairNB.Paper2.M1.Fill.pinch_locallyFinite
+public import PrimePairNB.Paper2.M1.Fill.poleSetQ_re_bounds
 
 /-!
 # `hasResidue_Tcont`
@@ -17,6 +19,8 @@ Case `B_∞ < 1`: an admissible `(δ, c)` has `s₀` in its region (`exists_adm_
 holomorphic at `s₀` (`Re s₀ > 2`, `T_differentiableOn`), and there is no pair (`Re a ≤ 1` on `Σ_Q`), so both sides
 are `0`.
 -/
+
+public section
 
 noncomputable section
 

@@ -1,5 +1,7 @@
-import PrimePairNB.Paper2.Defs
-import PrimePairNB.Statements
+module
+
+public import PrimePairNB.Paper2.Defs
+public import PrimePairNB.Statements
 
 /-!
 # Definitions for the continuation of `T` to `σ > 2B_∞`
@@ -24,6 +26,8 @@ unconditional) throughout; a statement about an arbitrary `Qc` with `IsQCont Qc`
 `isQCont_eventuallyEq`.
 -/
 
+public section
+
 noncomputable section
 
 open Complex Filter Topology Set Metric ComplexConjugate MeasureTheory
@@ -33,36 +37,36 @@ namespace GoldbachBoundaries.Paper2.M1
 open GoldbachBoundaries GoldbachBoundaries.Paper2
 
 /-- The paper's `I_c(s) = (1/2πi) ∫_{(c)} K_s(w) Q(w) Q(s - w) dw`, with `Qc` for `Q`. -/
-def IcQ (Qc : ℂ → ℂ) (c : ℝ) (s : ℂ) : ℂ :=
+@[expose] def IcQ (Qc : ℂ → ℂ) (c : ℝ) (s : ℂ) : ℂ :=
   VerticalIntegral' (fun w => KerS s w * Qc w * Qc (s - w)) c
 
 /-- The indicator `[Re a > c] + [σ - Re a < c]` in the continuation formula. -/
-def nu (c : ℝ) (a s : ℂ) : ℂ := iverson (c < a.re) + iverson (s.re - a.re < c)
+@[expose] def nu (c : ℝ) (a s : ℂ) : ℂ := iverson (c < a.re) + iverson (s.re - a.re < c)
 
 /-- The right side `𝒯_c(s)` of the continuation formula, with `Qc` for `Q`. -/
-def TcQ (Qc : ℂ → ℂ) (δ c : ℝ) (s : ℂ) : ℂ :=
+@[expose] def TcQ (Qc : ℂ → ℂ) (δ c : ℝ) (s : ℂ) : ℂ :=
   IcQ Qc c s + ∑ᶠ a ∈ Fdelta δ, nu c a s * Rcoef a * KerS s a * Qc (s - a)
 
 /-- `𝒯_c` for `Qcont`. -/
 abbrev Tc (δ c : ℝ) : ℂ → ℂ := TcQ Qcont δ c
 
 /-- Admissible `(δ, c)`, as in Paper, Theorem 4.1. -/
-def AdmC (δ c : ℝ) : Prop :=
+@[expose] def AdmC (δ c : ℝ) : Prop :=
   0 < δ ∧ δ < (1 - Binf) / 2 ∧ Binf + 2 * δ < c ∧ c < 1 ∧ ∀ a ∈ Fdelta δ, c ≠ a.re
 
 /-- The region `σ > c + B_∞ + 2δ` and `σ ≠ c + Re a` for `a ∈ F_δ`. -/
-def RegC (δ c : ℝ) : Set ℂ :=
+@[expose] def RegC (δ c : ℝ) : Set ℂ :=
   {s | c + Binf + 2 * δ < s.re ∧ ∀ a ∈ Fdelta δ, s.re ≠ c + a.re}
 
 /-- The continuation of `T` to `σ > 2B_∞`: `𝒯_c(s)` for a chosen admissible `(δ, c)` with `s` in its region, and
 the series otherwise (in particular when `B_∞ = 1`, where the region is `σ > 2`). -/
-def Tcont (s : ℂ) : ℂ := by
+@[expose] def Tcont (s : ℂ) : ℂ := by
   classical
   exact if h : Binf < 1 ∧ ∃ p : ℝ × ℝ, AdmC p.1 p.2 ∧ s ∈ RegC p.1 p.2 then
     Tc h.2.choose.1 h.2.choose.2 s else T s
 
 /-- The hypothesis of Paper, Lemma 2.2 on `H`: `H ≥ 2` and every zero with `|γ| ≥ H - 1` has `β ≤ B_∞ + δ`. -/
-def GoodHeight (δ H : ℝ) : Prop :=
+@[expose] def GoodHeight (δ H : ℝ) : Prop :=
   2 ≤ H ∧ ∀ ρ ∈ NontrivialZeros, H - 1 ≤ |ρ.im| → ρ.re ≤ Binf + δ
 
 /-- The real proof that `Tcont` is the chosen `𝒯_c` where a choice exists. -/

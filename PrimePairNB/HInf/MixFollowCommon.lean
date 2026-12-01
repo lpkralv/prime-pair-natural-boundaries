@@ -1,7 +1,11 @@
-import PrimePairNB.HInf.Fill.every_path_G
-import PrimePairNB.HInf.ExistsAdmS
+module
+
+public import PrimePairNB.HInf.Fill.every_path_G
+public import PrimePairNB.HInf.ExistsAdmS
 
 /-! Shared path and existence arguments in the pinch coordinate. -/
+
+public section
 noncomputable section
 open Complex Filter Topology Set Metric MeasureTheory
 open GoldbachBoundaries GoldbachBoundaries.Paper2 GoldbachBoundaries.HInf.Fill
@@ -37,7 +41,7 @@ lemma adm_of_two_lt {F : ℂ → ℂ}
     ThmA.isTerminalGerm_of_analyticAt (fun _ => han w hw) EventuallyEq.rfl⟩
 
 /-- On a disc about `p` inside `σ > 1`, `h` is analytic, and admissible at each point off `catG`. -/
-def PathGood (F : ℂ → ℂ) (h : ℂ → ℂ) (p : ℂ) : Prop :=
+@[expose] def PathGood (F : ℂ → ℂ) (h : ℂ → ℂ) (p : ℂ) : Prop :=
   ∃ ρ > 0, ball p ρ ⊆ HH ∧ AnalyticOnNhd ℂ h (ball p ρ) ∧ ∀ w ∈ ball p ρ, w ∉ catG → Adm F h w
 
 /-- An analytic admissible germ stays admissible along a joined set off the catalogue. -/

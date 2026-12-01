@@ -1,5 +1,7 @@
-import Mathlib
-import PrimeNumberTheoremAnd.Mathlib.NumberTheory.LSeries.RiemannZetaAbelContinuation
+module
+
+public import Mathlib
+public import PrimeNumberTheoremAnd.Mathlib.NumberTheory.LSeries.RiemannZetaAbelContinuation
 
 /-!
 # `ζ(x) < 0` for real `x ∈ (0, 1)`
@@ -16,6 +18,8 @@ extend it to the whole half-plane `re s > 0`, `s ≠ 1`, by the identity theorem
 `x ∈ (0, 1)` the integral is the integral of a non-negative real function, so
 `ζ(x) = x/(x - 1) - x·(non-negative real) < 0`.
 -/
+
+public section
 
 open Complex Filter Topology Set MeasureTheory
 

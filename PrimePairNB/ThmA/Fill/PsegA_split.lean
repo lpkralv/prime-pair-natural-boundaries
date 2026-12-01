@@ -1,4 +1,8 @@
-import PrimePairNB.ThmA.G15_Kernel
+module
+
+public import PrimePairNB.ThmA.G15_Kernel
+
+public section
 
 noncomputable section
 open Complex Filter Topology Set Metric MeasureTheory

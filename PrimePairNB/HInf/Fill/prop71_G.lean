@@ -1,4 +1,6 @@
-import PrimePairNB.HInf.Defs
+module
+
+public import PrimePairNB.HInf.Defs
 
 /-!
 # `prop71_G`
@@ -6,6 +8,8 @@ import PrimePairNB.HInf.Defs
 This is `Paper2.M2.prop_Lambda_proof`, statement for statement. The change of `prop71_joint` to carry `IsSingleRep ρ q`
 does not touch it: `prop71_G` states `pairSum s₀ ≠ 0` with no representation clause, and `boundary_G` uses only that.
 -/
+
+public section
 
 noncomputable section
 

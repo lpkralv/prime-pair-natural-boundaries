@@ -1,10 +1,12 @@
-import PrimePairNB.HInf.Kernels
-import PrimePairNB.HInf.Fill.bracketK_ne_zero
-import PrimePairNB.HInf.Fill.far_tail_S
-import PrimePairNB.HInf.Fill.norm_KS_le
-import PrimePairNB.HInf.Fill.pairSumS_ne_zero_of_not_nearBad
-import PrimePairNB.HInf.Fill.prop71_S
-import PrimePairNB.HInf.Fill.prop71_joint
+module
+
+public import PrimePairNB.HInf.Kernels
+public import PrimePairNB.HInf.Fill.bracketK_ne_zero
+public import PrimePairNB.HInf.Fill.far_tail_S
+public import PrimePairNB.HInf.Fill.norm_KS_le
+public import PrimePairNB.HInf.Fill.pairSumS_ne_zero_of_not_nearBad
+public import PrimePairNB.HInf.Fill.prop71_S
+public import PrimePairNB.HInf.Fill.prop71_joint
 
 /-!
 # HInf: far pairs and non-vanishing
@@ -17,6 +19,8 @@ For `S` the kernel differs and the bound is re-derived. `H = 2 log X` still work
 Reuse for `S`: `Paper2.M2.thm_single_proof`, `SH_finite_ncard_le`, `nearBad_finite_ncard_le`, `eventually_nearBad_small`,
 `ncard_far_shell_le`, `summable_tsum_le_of_shells`, and `prop_Lambda_of_core` as a template.
 -/
+
+public section
 
 noncomputable section
 

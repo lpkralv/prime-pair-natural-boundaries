@@ -1,6 +1,8 @@
-import PrimePairNB.TIdentity.G7d_QcontBound
-import PrimePairNB.TIdentity.G8b_IntegrableOneLt
-import PrimePairNB.TIdentity.G8c_IntegrableRH
+module
+
+public import PrimePairNB.TIdentity.G7d_QcontBound
+public import PrimePairNB.TIdentity.G8b_IntegrableOneLt
+public import PrimePairNB.TIdentity.G8c_IntegrableRH
 
 /-!
 # the contour shift of step (1)
@@ -10,6 +12,8 @@ import PrimePairNB.TIdentity.G8c_IntegrableRH
 
 `analyticAt_Qcont_of_RH` (shared with `G8c_IntegrableRH`) is in `Basic.lean`.
 -/
+
+public section
 
 noncomputable section
 

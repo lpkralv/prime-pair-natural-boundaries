@@ -1,10 +1,14 @@
-import PrimePairNB.Paper2.M1.Fill.norm_KerS_mul_pow_le
+module
+
+public import PrimePairNB.Paper2.M1.Fill.norm_KerS_mul_pow_le
 
 /-!
 # Helpers shared by the kernel lemmas
 
 Continuity and integrability of `y ↦ K_s(c + iy)` on a line `0 < c < Re s`.
 -/
+
+public section
 
 noncomputable section
 

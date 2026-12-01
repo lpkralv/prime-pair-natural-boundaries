@@ -1,10 +1,12 @@
-import PrimePairNB.Defs
-import PrimePairNB.ResidueAPI
-import PrimePairNB.LogDerivZeta
-import PrimePairNB.SigmaMeromorphic
-import PrimePairNB.SigmaFinite
-import PrimeNumberTheoremAnd.Mathlib.Analysis.SpecialFunctions.Gamma.IntegralBounds
-import PrimeNumberTheoremAnd.Mathlib.Analysis.SpecialFunctions.Gamma.GammaStirlingAux
+module
+
+public import PrimePairNB.Defs
+public import PrimePairNB.ResidueAPI
+public import PrimePairNB.LogDerivZeta
+public import PrimePairNB.SigmaMeromorphic
+public import PrimePairNB.SigmaFinite
+public import PrimeNumberTheoremAnd.Mathlib.Analysis.SpecialFunctions.Gamma.IntegralBounds
+public import PrimeNumberTheoremAnd.Mathlib.Analysis.SpecialFunctions.Gamma.GammaStirlingAux
 
 /-!
 # The identity for `T` and the pole description of `T`: definitions and shared lemmas
@@ -51,6 +53,8 @@ it). `Qcont` (`SigmaMeromorphic.lean`) is a plain `tsum`, junk at its poles; no 
 evaluates it at a pole except inside an integral over a line that avoids `Σ`.
 -/
 
+public section
+
 noncomputable section
 
 open Complex Filter Topology Set Metric MeasureTheory Asymptotics
@@ -64,26 +68,26 @@ namespace TIdentity
 
 /-- The paper's `F(t) = ∑_p log p · e^{-pt}`. Meaningful for `t > 0` only
 (`0` for `t ≤ 0`, where the series diverges). -/
-def Fw (t : ℝ) : ℝ := ∑' p : Nat.Primes, Real.log (p : ℕ) * Real.exp (-((p : ℕ) * t))
+@[expose] def Fw (t : ℝ) : ℝ := ∑' p : Nat.Primes, Real.log (p : ℕ) * Real.exp (-((p : ℕ) * t))
 
 /-- The paper's `h(t) = F(t) - 1/t` (proof of the identity for `T`, step (1)). -/
-def hErr (t : ℝ) : ℝ := Fw t - 1 / t
+@[expose] def hErr (t : ℝ) : ℝ := Fw t - 1 / t
 
 /-- The integrand of the inverse Mellin integral of `F`: `t^{-z} Γ(z) Q(z)`, with `Q` continued by
 `Qcont` (equal to `Q` on `Re z > 1`). -/
-def kernelQ (t : ℝ) (z : ℂ) : ℂ := (t : ℂ) ^ (-z) * (Gamma z * Qcont z)
+@[expose] def kernelQ (t : ℝ) (z : ℂ) : ℂ := (t : ℂ) ^ (-z) * (Gamma z * Qcont z)
 
 /-- The paper's `m₁(z) = ∫_0^1 h(t) t^{z-1} dt` (step (2)). -/
-def m1 (z : ℂ) : ℂ := ∫ t in Ioc (0 : ℝ) 1, (hErr t : ℂ) * (t : ℂ) ^ (z - 1)
+@[expose] def m1 (z : ℂ) : ℂ := ∫ t in Ioc (0 : ℝ) 1, (hErr t : ℂ) * (t : ℂ) ^ (z - 1)
 
 /-- The paper's `e₁(z) = ∫_1^∞ F(t) t^{z-1} dt` (step (2)); entire. -/
-def e1 (z : ℂ) : ℂ := ∫ t in Ioi (1 : ℝ), (Fw t : ℂ) * (t : ℂ) ^ (z - 1)
+@[expose] def e1 (z : ℂ) : ℂ := ∫ t in Ioi (1 : ℝ), (Fw t : ℂ) * (t : ℂ) ^ (z - 1)
 
 /-- The paper's `E₂(s) = ∫_1^∞ F(t)² t^{s-1} dt` (step (3)); entire. -/
-def E2 (s : ℂ) : ℂ := ∫ t in Ioi (1 : ℝ), ((Fw t ^ 2 : ℝ) : ℂ) * (t : ℂ) ^ (s - 1)
+@[expose] def E2 (s : ℂ) : ℂ := ∫ t in Ioi (1 : ℝ), ((Fw t ^ 2 : ℝ) : ℂ) * (t : ℂ) ^ (s - 1)
 
 /-- The paper's `R(s) = ∫_0^1 h(t)² t^{s-1} dt` (step (3)); holomorphic on `σ > 2b` under RH. -/
-def Rr (s : ℂ) : ℂ := ∫ t in Ioc (0 : ℝ) 1, ((hErr t ^ 2 : ℝ) : ℂ) * (t : ℂ) ^ (s - 1)
+@[expose] def Rr (s : ℂ) : ℂ := ∫ t in Ioc (0 : ℝ) 1, ((hErr t ^ 2 : ℝ) : ℂ) * (t : ℂ) ^ (s - 1)
 
 /-! ## Γ on vertical strips -/
 

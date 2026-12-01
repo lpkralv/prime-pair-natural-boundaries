@@ -1,7 +1,11 @@
-import PrimePairNB.HInf.MixDefs
+module
+
+public import PrimePairNB.HInf.MixDefs
 
 /-! The full-disc bound follows from the Gamma recurrence, with Gamma factors
 cancelled using Mathlib’s nonvanishing theorem away from its poles. -/
+
+public section
 noncomputable section
 open Complex Filter Topology Set Metric MeasureTheory
 open GoldbachBoundaries GoldbachBoundaries.Paper2

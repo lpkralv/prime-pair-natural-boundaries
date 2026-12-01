@@ -1,8 +1,10 @@
-import PrimePairNB.Paper2.M1.Fill.E1Common
-import PrimePairNB.Paper2.M1.Fill.Fdelta_spec
-import PrimePairNB.Paper2.M1.Fill.T_eq_verticalIntegral'_KerS
-import PrimePairNB.Paper2.M1.Fill.half_le_Binf
-import PrimePairNB.Paper2.M1.Fill.poleSetQ_re_bounds
+module
+
+public import PrimePairNB.Paper2.M1.Fill.E1Common
+public import PrimePairNB.Paper2.M1.Fill.Fdelta_spec
+public import PrimePairNB.Paper2.M1.Fill.T_eq_verticalIntegral'_KerS
+public import PrimePairNB.Paper2.M1.Fill.half_le_Binf
+public import PrimePairNB.Paper2.M1.Fill.poleSetQ_re_bounds
 
 /-!
 # `Tc_eq_T`: the continuation formula for `σ > 2`
@@ -11,6 +13,8 @@ import PrimePairNB.Paper2.M1.Fill.poleSetQ_re_bounds
 `a ∈ F_δ` with `Re a > c` and no right point (`Re(s - w) ≥ σ/2 > 1` in the strip); all indicators
 `[σ - Re a < c]` vanish.
 -/
+
+public section
 
 noncomputable section
 

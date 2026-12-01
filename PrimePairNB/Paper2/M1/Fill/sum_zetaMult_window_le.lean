@@ -1,11 +1,15 @@
-import PrimePairNB.Paper2.M1.Kernel
-import PrimePairNB.Paper2.M1.Fill.BCommon
+module
+
+public import PrimePairNB.Paper2.M1.Kernel
+public import PrimePairNB.Paper2.M1.Fill.BCommon
 
 /-! `sum_zetaMult_window_le`.
 
 Positive ordinates: a unit window `[u - 1, u + 1]` (`u ≥ 2`) is covered by three windows `(v, v + 1]` with `v ≥ 0`,
 each of weight `N(v + 1) - N(v) ≤ C₁ log(v + 3)` (Z2); windows with `u < 2` lie in `|γ| ≤ 3`. Negative ordinates
 are reflected by conjugation, which keeps the multiplicity (Z1). -/
+
+public section
 
 noncomputable section
 
@@ -16,7 +20,7 @@ namespace GoldbachBoundaries.Paper2.M1
 open GoldbachBoundaries GoldbachBoundaries.Paper2
 
 /-- The weighted count `∑ᶠ_{ρ ∈ s} m(ρ)`. -/
-def wsumB (s : Set ℂ) : ℝ := ∑ᶠ ρ ∈ s, (zetaMult ρ : ℝ)
+@[expose] def wsumB (s : Set ℂ) : ℝ := ∑ᶠ ρ ∈ s, (zetaMult ρ : ℝ)
 
 lemma wsumB_nonneg (s : Set ℂ) : 0 ≤ wsumB s :=
   finsum_nonneg fun _ => finsum_nonneg fun _ => Nat.cast_nonneg _

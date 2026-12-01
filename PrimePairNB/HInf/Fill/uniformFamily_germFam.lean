@@ -1,8 +1,10 @@
-import PrimePairNB.HInf.Fill.germFam_slope
-import PrimePairNB.HInf.Fill.Dth_analyticOn
-import PrimePairNB.HInf.Fill.Xc_analyticOn
-import PrimePairNB.HInf.Fill.finite_inter_pinch
-import PrimePairNB.HInf.Fill.pinch_countable
+module
+
+public import PrimePairNB.HInf.Fill.germFam_slope
+public import PrimePairNB.HInf.Fill.Dth_analyticOn
+public import PrimePairNB.HInf.Fill.Xc_analyticOn
+public import PrimePairNB.HInf.Fill.finite_inter_pinch
+public import PrimePairNB.HInf.Fill.pinch_countable
 
 /-!
 # `uniformFamily_germFam`
@@ -10,6 +12,8 @@ import PrimePairNB.HInf.Fill.pinch_countable
 A point `p` of `𝒱_∞ ∖ X` lies in `Ω_κ₀` for some `κ₀` (all but countably many), and a ball about `p` stays there. By
 `germFam_slope` every germ in the family on that ball is `D^κ₀ + m + C`, which is holomorphic on the whole ball.
 -/
+
+public section
 
 noncomputable section
 

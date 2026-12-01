@@ -1,8 +1,10 @@
-import PrimePairNB.Paper2.M2.Defs
-import PrimePairNB.Paper2.M2.Fill.ncard_zeros_im_Icc_le
-import PrimePairNB.Paper2.M2.Fill.norm_Rcoef_le_log
-import PrimePairNB.Paper2.M2.Fill.poleSetQ_window_count
-import PrimePairNB.Paper2.M2.Fill.zetaMult_le_log
+module
+
+public import PrimePairNB.Paper2.M2.Defs
+public import PrimePairNB.Paper2.M2.Fill.ncard_zeros_im_Icc_le
+public import PrimePairNB.Paper2.M2.Fill.norm_Rcoef_le_log
+public import PrimePairNB.Paper2.M2.Fill.poleSetQ_window_count
+public import PrimePairNB.Paper2.M2.Fill.zetaMult_le_log
 
 /-!
 # Sizes and counts of the residues of `Q` (Paper, Lemma 2.1)
@@ -22,6 +24,8 @@ import PrimePairNB.Paper2.M2.Fill.zetaMult_le_log
 The target `lem_Q_iii_proof` is at the end of this file (later files use it). The lemmas `zetaMult_le_log`,
 `ncard_zeros_im_Icc_le`, `norm_Rcoef_le_log`, `poleSetQ_window_count` are proved in `Fill/<name>.lean`.
 -/
+
+public section
 
 noncomputable section
 

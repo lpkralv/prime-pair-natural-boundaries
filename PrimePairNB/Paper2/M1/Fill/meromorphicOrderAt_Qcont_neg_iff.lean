@@ -1,5 +1,9 @@
-import PrimePairNB.Paper2.M1.QnoRH
-import PrimePairNB.Paper2.M1.Fill.ACommon
+module
+
+public import PrimePairNB.Paper2.M1.QnoRH
+public import PrimePairNB.Paper2.M1.Fill.ACommon
+
+public section
 
 noncomputable section
 open Complex Filter Topology Set Metric ComplexConjugate MeasureTheory

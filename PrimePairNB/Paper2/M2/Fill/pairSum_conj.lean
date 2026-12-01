@@ -1,6 +1,10 @@
-import PrimePairNB.Paper2.M2.Far
+module
+
+public import PrimePairNB.Paper2.M2.Far
 
 /-! `pairSum_conj` (`Lambda.lean`). -/
+
+public section
 
 noncomputable section
 
@@ -18,7 +22,7 @@ lemma conj_mem_pinchPairs {s : ℂ} {p : ℂ × ℂ} (hp : p ∈ pinchPairs s) :
   ⟨conj_mem_poleSetQ hp.1, conj_mem_poleSetQ hp.2.1, by rw [← map_add, hp.2.2]⟩
 
 /-- The bijection `(a, b) ↦ (ā, b̄)` from `pinchPairs s` to `pinchPairs (conj s)`. -/
-def pinchPairsConj (s : ℂ) : pinchPairs s ≃ pinchPairs (conj s) where
+@[expose] def pinchPairsConj (s : ℂ) : pinchPairs s ≃ pinchPairs (conj s) where
   toFun p := ⟨(conj p.1.1, conj p.1.2), conj_mem_pinchPairs p.2⟩
   invFun p := ⟨(conj p.1.1, conj p.1.2), by
     have := conj_mem_pinchPairs p.2

@@ -1,4 +1,8 @@
-import PrimePairNB.HInf.Fill.far_tail_S
+module
+
+public import PrimePairNB.HInf.Fill.far_tail_S
+
+public section
 
 noncomputable section
 open Complex Filter Topology Set Metric MeasureTheory

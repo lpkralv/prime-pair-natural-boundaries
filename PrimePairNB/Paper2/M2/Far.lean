@@ -1,12 +1,14 @@
-import PrimePairNB.Paper2.M2.Single
-import PrimePairNB.ThmA.Fill.germ_unique
-import PrimePairNB.Paper2.M2.Fill.far_tail
-import PrimePairNB.Paper2.M2.Fill.far_tail_numeric
-import PrimePairNB.Paper2.M2.Fill.ncard_far_shell_le
-import PrimePairNB.Paper2.M2.Fill.norm_far_term_le
-import PrimePairNB.Paper2.M2.Fill.pinchPairs_other_mem
-import PrimePairNB.Paper2.M2.Fill.summable_pinchPairs_one_add
-import PrimePairNB.Paper2.M2.Fill.summable_tsum_le_of_shells
+module
+
+public import PrimePairNB.Paper2.M2.Single
+public import PrimePairNB.ThmA.Fill.germ_unique
+public import PrimePairNB.Paper2.M2.Fill.far_tail
+public import PrimePairNB.Paper2.M2.Fill.far_tail_numeric
+public import PrimePairNB.Paper2.M2.Fill.ncard_far_shell_le
+public import PrimePairNB.Paper2.M2.Fill.norm_far_term_le
+public import PrimePairNB.Paper2.M2.Fill.pinchPairs_other_mem
+public import PrimePairNB.Paper2.M2.Fill.summable_pinchPairs_one_add
+public import PrimePairNB.Paper2.M2.Fill.summable_tsum_le_of_shells
 
 /-!
 # Far pairs (Paper, Lemma 3.4)
@@ -23,6 +25,8 @@ import PrimePairNB.Paper2.M2.Fill.summable_tsum_le_of_shells
 `norm_far_term_le`, `ncard_far_shell_le`, `summable_tsum_le_of_shells`, `far_tail_numeric`, `far_tail`,
 `summable_pinchPairs_one_add` are proved in `Fill/<name>.lean`.
 -/
+
+public section
 
 noncomputable section
 

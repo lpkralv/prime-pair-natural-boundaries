@@ -1,7 +1,11 @@
-import PrimePairNB.HInf.Defs
-import Mathlib.MeasureTheory.Integral.DivergenceTheorem
+module
+
+public import PrimePairNB.HInf.Defs
+public import Mathlib.MeasureTheory.Integral.DivergenceTheorem
 
 /-! FTC for the piecewise differentiable arcs in `Local`. -/
+
+public section
 
 noncomputable section
 open Complex Filter Topology Set Metric MeasureTheory
@@ -10,7 +14,7 @@ open GoldbachBoundaries GoldbachBoundaries.Paper2
 namespace GoldbachBoundaries.HInf.Fill
 
 /-- The point parametrized by an arc. -/
-def arcPt (ξ : ℝ → ℝ) (h : ℝ) : ℂ := (ξ h : ℂ) + (h : ℂ) * I
+@[expose] def arcPt (ξ : ℝ → ℝ) (h : ℝ) : ℂ := (ξ h : ℂ) + (h : ℂ) * I
 
 lemma arcPt_continuousOn {r₀ : ℝ} {ε : ℂ} {ξ : ℝ → ℝ} (hξ : IsArc r₀ ε ξ) :
     ContinuousOn (arcPt ξ) (Icc (-r₀) r₀) :=

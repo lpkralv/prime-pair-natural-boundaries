@@ -1,4 +1,8 @@
-import PrimePairNB.HInf.MixNormalization
+module
+
+public import PrimePairNB.HInf.MixNormalization
+
+public section
 noncomputable section
 open Complex Filter Topology Set Metric MeasureTheory
 open GoldbachBoundaries GoldbachBoundaries.Paper2 GoldbachBoundaries.HInf.Fill

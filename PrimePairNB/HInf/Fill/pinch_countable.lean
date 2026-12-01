@@ -1,8 +1,12 @@
-import PrimePairNB.HInf.Defs
-import PrimePairNB.HInf.Fill.re_le_two_of_mem_pinch
-import Mathlib.NumberTheory.LSeries.ZetaZeros
+module
+
+public import PrimePairNB.HInf.Defs
+public import PrimePairNB.HInf.Fill.re_le_two_of_mem_pinch
+public import Mathlib.NumberTheory.LSeries.ZetaZeros
 
 /-! Proofs of `poleSetQ_countable`, `pinch_countable`, `generic_cocountable`, `countable_not_mem_Om`. -/
+
+public section
 
 noncomputable section
 

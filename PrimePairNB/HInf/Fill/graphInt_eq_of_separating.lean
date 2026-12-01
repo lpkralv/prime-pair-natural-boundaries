@@ -1,14 +1,18 @@
-import PrimePairNB.HInf.Fill.norm_pairIntegrand_le
-import PrimePairNB.HInf.Fill.graphInt_eq_of_homotopy
-import PrimePairNB.HInf.Fill.hasDerivAt_Pth
-import PrimePairNB.HInf.Fill.interpPt_mem_of_separating
-import PrimePairNB.HInf.Fill.isOpen_Uth
+module
+
+public import PrimePairNB.HInf.Fill.norm_pairIntegrand_le
+public import PrimePairNB.HInf.Fill.graphInt_eq_of_homotopy
+public import PrimePairNB.HInf.Fill.hasDerivAt_Pth
+public import PrimePairNB.HInf.Fill.interpPt_mem_of_separating
+public import PrimePairNB.HInf.Fill.isOpen_Uth
 
 /-!
 # `graphInt_eq_of_separating`, `Dth_eq_graphInt`
 
 The homotopy of graphs runs in the open set where `z`, `v - z` are in `U_θ` and `Re z < Re v`.
 -/
+
+public section
 
 noncomputable section
 

@@ -1,6 +1,10 @@
-import PrimePairNB.HInf.Defs
+module
+
+public import PrimePairNB.HInf.Defs
 
 /-! Finite gluing by zero extensions of the arcs. The endpoint conditions make each extension continuous. -/
+
+public section
 noncomputable section
 
 open Complex Filter Topology Set Metric MeasureTheory

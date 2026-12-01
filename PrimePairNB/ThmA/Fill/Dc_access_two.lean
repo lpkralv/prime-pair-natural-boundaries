@@ -1,7 +1,9 @@
-import PrimePairNB.ThmA.G18_LocalAccess
-import PrimePairNB.ThmA.Fill.Dc_eq_diag
-import PrimePairNB.ThmA.Fill.cauchyInt
-import PrimePairNB.ThmA.Fill.differentiableOn_intervalIntegral_of_continuousOn
+module
+
+public import PrimePairNB.ThmA.G18_LocalAccess
+public import PrimePairNB.ThmA.Fill.Dc_eq_diag
+public import PrimePairNB.ThmA.Fill.cauchyInt
+public import PrimePairNB.ThmA.Fill.differentiableOn_intervalIntegral_of_continuousOn
 
 /-!
 # `Dc_access_two` (the access lemma (ii),(iii) for `𝒟`)
@@ -15,6 +17,8 @@ that `[t₀ - η, t₀ + η]` lies inside the open interval on the side of `1-b`
 (`differentiableOn_intervalIntegral_of_continuousOn`), and the middle piece continues across by
 `cauchyInt`.
 -/
+
+public section
 
 noncomputable section
 
@@ -41,7 +45,7 @@ theorem re_conv (A B : ℂ) (τ : ℝ) :
   simp [Complex.add_re, Complex.mul_re]
 
 /-- The integrand of `phiD` with a complex parameter. -/
-def kG (v z u : ℂ) : ℂ := Gamma (1 - u * v) * Gamma (1 - (z - u) * v)
+@[expose] def kG (v z u : ℂ) : ℂ := Gamma (1 - u * v) * Gamma (1 - (z - u) * v)
 
 /-- Holomorphy of `z ↦ segInt (kG v z) (p z) (q z)` where all Gamma arguments have positive real
 part. -/

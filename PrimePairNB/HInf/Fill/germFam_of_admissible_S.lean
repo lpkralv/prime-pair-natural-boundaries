@@ -1,13 +1,15 @@
-import PrimePairNB.HInf.Fill.exists_admS
-import PrimePairNB.HInf.Fill.isPinchKernel_S
-import PrimePairNB.HInf.Fill.deriv_Jv_kS_extends
-import PrimePairNB.HInf.Fill.Dth_eq
-import PrimePairNB.HInf.Fill.Dth_analyticOn
-import PrimePairNB.HInf.Fill.Xc_analyticOn
-import PrimePairNB.HInf.Fill.germFam_slope
-import PrimePairNB.HInf.Fill.finite_inter_pinch
-import PrimePairNB.HInf.Fill.pinch_countable
-import PrimePairNB.HInf.Fill.re_le_two_of_mem_pinch
+module
+
+public import PrimePairNB.HInf.Fill.exists_admS
+public import PrimePairNB.HInf.Fill.isPinchKernel_S
+public import PrimePairNB.HInf.Fill.deriv_Jv_kS_extends
+public import PrimePairNB.HInf.Fill.Dth_eq
+public import PrimePairNB.HInf.Fill.Dth_analyticOn
+public import PrimePairNB.HInf.Fill.Xc_analyticOn
+public import PrimePairNB.HInf.Fill.germFam_slope
+public import PrimePairNB.HInf.Fill.finite_inter_pinch
+public import PrimePairNB.HInf.Fill.pinch_countable
+public import PrimePairNB.HInf.Fill.re_le_two_of_mem_pinch
 
 /-!
 # `germFam_of_admissible_S`
@@ -22,6 +24,8 @@ near a point with `Re p < 3` the family `famD` is uniform, as for `G`; near a po
 carried by the identity theorem for meromorphic functions, whatever the poles of `M`. The constant `C` changes on each
 excursion, and a germ in `Re p ≥ 3` is not claimed to be anything more than `famR`.
 -/
+
+public section
 
 noncomputable section
 
@@ -107,10 +111,10 @@ lemma exists_mero_deriv_MSpan (hZ1 : Z1) {m : ℂ → ℂ} (hm : m ∈ MSpanK kS
     rw [hEf hv]
 
 /-- The germs described by `D^θ + m + C`, the constant free. -/
-def famD (p : ℂ) (f : ℂ → ℂ) : Prop := ∃ C : ℂ, GermFam kS 3 C p f
+@[expose] def famD (p : ℂ) (f : ℂ → ℂ) : Prop := ∃ C : ℂ, GermFam kS 3 C p f
 
 /-- The germs whose difference from `D` has the derivative of a member of `𝓜`, extended meromorphically. -/
-def famR (p : ℂ) (f : ℂ → ℂ) : Prop :=
+@[expose] def famR (p : ℂ) (f : ℂ → ℂ) : Prop :=
   2 < p.re ∧ ∃ m ∈ MSpanK kS, ∃ M : ℂ → ℂ, MeromorphicOn M univ ∧ EqOn M (deriv m) (Vt 3) ∧
     deriv (fun v => f v - DS v) =ᶠ[𝓝[≠] p] M
 

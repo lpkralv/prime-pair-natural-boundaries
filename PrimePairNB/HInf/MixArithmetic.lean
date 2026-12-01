@@ -1,5 +1,9 @@
-import PrimePairNB.HInf.MixNonvanishing
-import PrimePairNB.HInf.SqMixArithmetic
+module
+
+public import PrimePairNB.HInf.MixNonvanishing
+public import PrimePairNB.HInf.SqMixArithmetic
+
+public section
 
 noncomputable section
 open Complex Filter Topology Set Metric MeasureTheory ComplexConjugate

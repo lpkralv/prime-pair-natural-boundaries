@@ -1,10 +1,14 @@
-import PrimePairNB.TIdentity.Basic
+module
+
+public import PrimePairNB.TIdentity.Basic
 
 /-!
 # `Fw_continuousOn_and_le_exp`
 
 The summability helper `summable_log_mul_exp_neg` (shared with `G9b_MellinFw`) is in `Basic.lean`.
 -/
+
+public section
 
 noncomputable section
 

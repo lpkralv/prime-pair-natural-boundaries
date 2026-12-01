@@ -1,7 +1,11 @@
-import PrimePairNB.Paper2.M1.Kernel
-import PrimePairNB.Paper2.M1.Fill.half_le_Binf
+module
+
+public import PrimePairNB.Paper2.M1.Kernel
+public import PrimePairNB.Paper2.M1.Fill.half_le_Binf
 
 /-! `not_mem_poleSetQ_of_goodHeight`. -/
+
+public section
 
 noncomputable section
 

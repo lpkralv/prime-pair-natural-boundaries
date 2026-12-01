@@ -1,9 +1,13 @@
-import PrimePairNB.Paper2.M1.Kernel
-import PrimePairNB.Paper2.M1.Fill.BCommon
-import PrimePairNB.Paper2.M1.Fill.sum_zetaMult_window_le
+module
+
+public import PrimePairNB.Paper2.M1.Kernel
+public import PrimePairNB.Paper2.M1.Fill.BCommon
+public import PrimePairNB.Paper2.M1.Fill.sum_zetaMult_window_le
 
 /-! `norm_negLogDerivZeta_le_strip`. (Z3) with every zero of its window at
 distance `≥ δ` from `w` (good height), and the window count of `sum_zetaMult_window_le`. -/
+
+public section
 
 noncomputable section
 

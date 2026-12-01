@@ -1,4 +1,6 @@
-import PrimePairNB.TIdentity.G7c_LogDerivZetaBound
+module
+
+public import PrimePairNB.TIdentity.G7c_LogDerivZetaBound
 
 /-!
 # The growth bound for `Q`. Under RH, `‖Qcont z‖ ≤ C_ε log |Im z|` on `Re z ≥ 1/2 + ε`, `|Im z| ≥ 4`
@@ -12,6 +14,8 @@ Proof. Put `d = 1/2 + ε` and pick `N ≥ 2` with `N d ≥ 2` (`exists_tail_inde
 * tail: `≤ T = ∑_m 4 C_Λ (2^{-d})^{m+N}` (`norm_sigmaTerm_le`).
 So `‖Qcont z‖ ≤ C₀ log |y| + N B + T ≤ (C₀ + N B + T) log |y|`, since `log |y| ≥ log 4 > 1`.
 -/
+
+public section
 
 noncomputable section
 

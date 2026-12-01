@@ -1,6 +1,10 @@
-import PrimePairNB.Paper2.M1.QnoRH
-import PrimePairNB.Paper2.M1.Fill.Bsup_facts
-import PrimePairNB.Paper2.M1.Fill.poleSetQ_re_bounds
+module
+
+public import PrimePairNB.Paper2.M1.QnoRH
+public import PrimePairNB.Paper2.M1.Fill.Bsup_facts
+public import PrimePairNB.Paper2.M1.Fill.poleSetQ_re_bounds
+
+public section
 
 noncomputable section
 open Complex Filter Topology Set Metric ComplexConjugate MeasureTheory

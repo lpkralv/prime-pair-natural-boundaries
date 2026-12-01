@@ -1,7 +1,11 @@
-import PrimePairNB.Paper2.M1.BNumbers
-import PrimePairNB.Paper2.M1.Fill.BCommon
+module
+
+public import PrimePairNB.Paper2.M1.BNumbers
+public import PrimePairNB.Paper2.M1.Fill.BCommon
 
 /-! `Binf_le_Bsup_le_one` (`BNumbers.lean`). -/
+
+public section
 
 noncomputable section
 

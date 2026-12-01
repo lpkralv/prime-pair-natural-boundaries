@@ -1,16 +1,18 @@
-import PrimePairNB.Paper2.M4a.Defs
-import PrimePairNB.SigmaFinite
-import PrimePairNB.Density
-import PrimePairNB.Paper2.M4a.Fill.segment_subset_Str
-import PrimePairNB.Paper2.M4a.Fill.BCommon
-import PrimePairNB.Paper2.M4a.Fill.hasDerivAt_Jseg_of_H2b
-import PrimePairNB.Paper2.M4a.Fill.DCommon
-import PrimePairNB.Paper2.M2.Skeleton
-import PrimePairNB.Paper2.M1.Skeleton
-import PrimePairNB.TIdentity.Assembly
-import PrimeNumberTheoremAnd.Consequences
-import Mathlib.MeasureTheory.Function.L2Space
-import Mathlib.MeasureTheory.Function.JacobianOneDim
+module
+
+public import PrimePairNB.Paper2.M4a.Defs
+public import PrimePairNB.SigmaFinite
+public import PrimePairNB.Density
+public import PrimePairNB.Paper2.M4a.Fill.segment_subset_Str
+public import PrimePairNB.Paper2.M4a.Fill.BCommon
+public import PrimePairNB.Paper2.M4a.Fill.hasDerivAt_Jseg_of_H2b
+public import PrimePairNB.Paper2.M4a.Fill.DCommon
+public import PrimePairNB.Paper2.M2.Skeleton
+public import PrimePairNB.Paper2.M1.Skeleton
+public import PrimePairNB.TIdentity.Assembly
+public import PrimeNumberTheoremAnd.Consequences
+public import Mathlib.MeasureTheory.Function.L2Space
+public import Mathlib.MeasureTheory.Function.JacobianOneDim
 
 /-!
 # The meromorphic continuation and the hypothesis checks of Section 4: definitions and small facts
@@ -32,6 +34,8 @@ the RH development). Nothing imports `Paper2/Statements.lean`.
 * `Ilog A k c s = (1/2πi) ∫_{(c)} k(z,s) Q(z) Q(L(s) - z) dz` with the RH development's continuation `Qcont`.
 -/
 
+public section
+
 noncomputable section
 
 open Complex Filter Topology Set Metric ComplexConjugate MeasureTheory Asymptotics
@@ -43,15 +47,15 @@ open GoldbachBoundaries GoldbachBoundaries.Paper2
 /-! ## Prime sums and weights -/
 
 /-- `∑_p ω(p) p^{-z}`. -/
-def primeSum (ω : ℕ → ℝ) (z : ℂ) : ℂ := ∑' p : Nat.Primes, (ω (p : ℕ) : ℂ) * ((p : ℕ) : ℂ) ^ (-z)
+@[expose] def primeSum (ω : ℕ → ℝ) (z : ℂ) : ℂ := ∑' p : Nat.Primes, (ω (p : ℕ) : ℂ) * ((p : ℕ) : ℂ) ^ (-z)
 
 /-- `ω ≥ 0`, and `∑_p ω(p) p^{-z}` converges absolutely on `Re z > 1`. -/
-def PrimeWeight (ω : ℕ → ℝ) : Prop :=
+@[expose] def PrimeWeight (ω : ℕ → ℝ) : Prop :=
   (∀ n, 0 ≤ ω n) ∧
     ∀ z : ℂ, 1 < z.re → Summable fun p : Nat.Primes => ‖(ω (p : ℕ) : ℂ) * ((p : ℕ) : ℂ) ^ (-z)‖
 
 /-- The weight multiplied by `ω(p)ω(q)`. -/
-def wtd (ω : ℕ → ℝ) (W : ℂ → ℕ → ℕ → ℂ) (s : ℂ) (p q : ℕ) : ℂ := (ω p : ℂ) * (ω q : ℂ) * W s p q
+@[expose] def wtd (ω : ℕ → ℝ) (W : ℂ → ℕ → ℕ → ℂ) (s : ℂ) (p q : ℕ) : ℂ := (ω p : ℂ) * (ω q : ℂ) * W s p q
 
 lemma primeSum_log : primeSum (fun n => Real.log n) = Q := rfl
 
@@ -67,16 +71,16 @@ lemma primeWeight_log : PrimeWeight (fun n => Real.log n) :=
 /-! ## Mellin–Barnes kernels -/
 
 /-- `a⁻¹ K_ν((z + μ)/a)`, the Mellin–Barnes kernel of `t^μ (1 + t^a)^{-ν}`. -/
-def kMB (a : ℕ) (μ ν z : ℂ) : ℂ := ((a : ℂ))⁻¹ * KerS ν ((z + μ) / a)
+@[expose] def kMB (a : ℕ) (μ ν z : ℂ) : ℂ := ((a : ℂ))⁻¹ * KerS ν ((z + μ) / a)
 
 /-- `∑_{i,j<N} c_{ij}(s) p^i q^j (p+q)^{-s-i-j}`. -/
-def Wrise (N : ℕ) (cf : ℕ → ℕ → ℂ → ℂ) (s : ℂ) (p q : ℕ) : ℂ :=
+@[expose] def Wrise (N : ℕ) (cf : ℕ → ℕ → ℂ → ℂ) (s : ℂ) (p q : ℕ) : ℂ :=
   ∑ i ∈ Finset.range N, ∑ j ∈ Finset.range N,
     cf i j s * (p : ℂ) ^ i * (q : ℂ) ^ j * (((p + q : ℕ) : ℂ)) ^ (-(s + i + j))
 
 /-- Its kernel `∑_{i,j<N} c_{ij}(s) Γ(z+i)Γ(s-z+j)/Γ(s+i+j)` (the kernel of `p^iq^j(p+q)^{-s-i-j}` is
 `Γ(z+i)Γ(s-z+j)/Γ(s+i+j)`, proof that the examples satisfy (R)). -/
-def krise (N : ℕ) (cf : ℕ → ℕ → ℂ → ℂ) (z s : ℂ) : ℂ :=
+@[expose] def krise (N : ℕ) (cf : ℕ → ℕ → ℂ → ℂ) (z s : ℂ) : ℂ :=
   ∑ i ∈ Finset.range N, ∑ j ∈ Finset.range N,
     cf i j s * (Gamma (z + i) * Gamma (s - z + j) / Gamma (s + i + j))
 

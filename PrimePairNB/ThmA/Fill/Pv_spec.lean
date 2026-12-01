@@ -1,6 +1,10 @@
-import PrimePairNB.ThmA.G15_Kernel
-import PrimePairNB.ThmA.Fill.Qcont_pole_split
-import PrimePairNB.ThmA.Fill.exists_Eaux
+module
+
+public import PrimePairNB.ThmA.G15_Kernel
+public import PrimePairNB.ThmA.Fill.Qcont_pole_split
+public import PrimePairNB.ThmA.Fill.exists_Eaux
+
+public section
 
 set_option maxHeartbeats 1000000
 noncomputable section

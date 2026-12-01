@@ -1,5 +1,7 @@
-import PrimePairNB.ThmA.Fill.ECommonLines
-import PrimePairNB.ThmA.Fill.ECommonDom
+module
+
+public import PrimePairNB.ThmA.Fill.ECommonLines
+public import PrimePairNB.ThmA.Fill.ECommonDom
 
 /-!
 # `verticalIntegral_Eb_shift`
@@ -12,6 +14,8 @@ integrals vanish by `dom_tendsto_horizontal` against `lines_norm_integrand_le`).
 dominated convergence (`dom_tendsto_verticalIntegral'`, dominating function
 `C · (1+|y|)^{-3}(1 + |y| + |log|y - Im w_b||)`, pointwise convergence off `y = Im w_b`).
 -/
+
+public section
 
 noncomputable section
 

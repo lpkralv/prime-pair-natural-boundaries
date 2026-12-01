@@ -1,5 +1,9 @@
-import PrimePairNB.ThmA.G14_Geometry
-import Mathlib.Analysis.Complex.Convex
+module
+
+public import PrimePairNB.ThmA.G14_Geometry
+public import Mathlib.Analysis.Complex.Convex
+
+public section
 
 noncomputable section
 open Complex Filter Topology Set Metric
