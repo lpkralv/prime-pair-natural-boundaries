@@ -1,0 +1,45 @@
+name: Palomar mechanical preflight
+
+on:
+  push:
+    branches: [palomar-v4.35]
+  workflow_dispatch:
+    inputs:
+      request_id:
+        description: Request ID (exactly 12 lowercase alphanumeric characters)
+        required: true
+        type: string
+      authorization_relationship:
+        description: Palomar authorization relationship for the person dispatching the run
+        required: true
+        type: string
+
+permissions:
+  contents: read
+
+jobs:
+  validate-request:
+    runs-on: ubuntu-24.04
+    steps:
+      - name: Validate request ID
+        env:
+          REQUEST_ID: ${{ inputs.request_id || 'ppnbpre00001' }}
+        run: |
+          if [[ ! "$REQUEST_ID" =~ ^[a-z0-9]{12}$ ]]; then
+            echo "::error::request_id must be exactly 12 lowercase alphanumeric characters"
+            exit 1
+          fi
+
+  verify:
+    needs: validate-request
+    uses: PalomarRegistry/PalomarSubmission/.github/workflows/submission.yml@351a8fde2398f75215fc3e4ada37061d0ef4f151
+    with:
+      repository: ${{ github.repository }}
+      commit: ${{ github.sha }}
+      pipeline_commit: 351a8fde2398f75215fc3e4ada37061d0ef4f151
+      mode: full
+      execution_profile: palomar-standard-v1
+      request_id: ${{ inputs.request_id || 'ppnbpre00001' }}
+      options: >-
+        ${{ format('{{"comparator_config_path":"comparator.json","authorization_relationship":{0}}}',
+        toJSON(inputs.authorization_relationship || 'I have approval from a responsible author or maintainer')) }}

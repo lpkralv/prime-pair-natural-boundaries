@@ -1,0 +1,376 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+version: "v0.4"
+
+project:
+  name: "Natural boundaries of prime-pair Dirichlet series"
+  description: >-
+    Five Dirichlet series over ordered prime pairs have natural boundaries under
+    H∞ and the stated classical inputs. H∞ says that for each δ > 0 only
+    finitely many nontrivial zeta zeros have real part greater than 1/2 + δ.
+    The meromorphic continuation of the doubly log-weighted series T has poles
+    accumulating along Re s = 1. For G, S, G₂ and G_log, the corresponding
+    statements obstruct meromorphic extension of terminal germs along arbitrary
+    paths from the specified starting half-planes. Their boundary lines are
+    Re s = 1, Re s = 0, Re s = 1/2 and Re s = 1, respectively. Under RH alone,
+    the formalization gives the logarithmic local model for G and the exact
+    simple pole set of T in Re s > 1, with explicit coefficient derivatives
+    and residues.
+  authors:
+    - name: "Louis P. Slothouber"
+      orcid: "0009-0005-4535-3306"
+  license: "Apache-2.0"
+  responsible_maintainers:
+    - "Louis P. Slothouber"
+
+classification:
+  arxiv: [math.NT]
+  msc2020: ["11M06", "11N05", "30B40"]
+
+sources:
+  - title: "Natural boundaries of prime-pair Dirichlet series"
+    authors: ["Louis P. Slothouber"]
+    id: "hexagon:2611.00971v1"
+    type: paper
+    location: "https://hexagonmath.org/2611.00971v1"
+    relationship: formalizes
+    note: >-
+      Zenodo DOI 10.5281/zenodo.24490140. Section 11 describes the Lean
+      formalization and its premises. Appendix A prints the boundary
+      statements for T, G, S, G₂ and G_log.
+  - title: "The Egami–Matsumoto conjecture: a natural boundary of the Goldbach generating series"
+    authors: ["Louis P. Slothouber"]
+    id: "hexagon:2611.00834v2"
+    type: paper
+    location: "https://hexagonmath.org/2611.00834v2"
+    relationship: background
+    note: "Related natural-boundary result for the von Mangoldt weighted Goldbach series Φ₂."
+
+related_formalizations:
+  - id: "https://github.com/lpkralv/phi2-natural-boundary/tree/d4b9be10538d8b600f6e89fdd9b891d85588ad5e"
+    relationship: other
+    note: "Palomar submission snapshot for the related Φ₂ formalization."
+
+status:
+  scope: >-
+    The boundary and arbitrary-path results under H∞ assume Z1–Z5, and the
+    statements for T, G, G₂ and G_log also assume Z6. These inputs are zeta-zero
+    symmetry with multiplicity, both zero-count estimates, the local expansion
+    of ζ′/ζ, the lower count of distinct critical-line zeros, the prime count
+    in proportional intervals and a strip Stirling bound, respectively.
+    Continuation and admissible-germ existence in Theorem 1.3(a) and the nearby
+    existence statements for G₂ and G_log assume H∞, Z1, Z2, Z3 and Z6.
+    The corresponding S existence statements assume H∞, Z1, Z2 and Z3.
+    Theorem 7.4(a)'s continuation of G assumes Z1, Z2, Z3 and Z6 and uses the
+    sheet domain cut out by B∞. The admissibility witnesses at G's point 3
+    and S's point 2 take no hypotheses. Theorem 10.1 uses Mathlib's
+    RiemannHypothesis alone. The unconditional Corollary 1.4 is a written
+    deduction outside the Lean package. The proof counts refer to Solution.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: ["propext", "Quot.sound", "Classical.choice"]
+
+automation:
+  methods:
+    - method: agent
+      models: ["Anthropic Claude Fable", "Anthropic Claude Opus"]
+      framework: "Anthropic Claude Code"
+      tool_setup: "AI agents wrote and reviewed Lean code using Lean and its build tools."
+    - method: agent
+      models: ["OpenAI GPT models"]
+      framework: "OpenAI Codex"
+      tool_setup: "AI agents wrote and reviewed Lean code and checked the Palomar package."
+
+fidelity:
+  divergences: >-
+    Challenge states H∞ and the applicable Section 2 inputs as explicit
+    hypotheses. The Lean premise Z1 is the symmetry clause of paper (Z1).
+    The T boundary predicate tests codiscrete agreement on the overlap. Germ
+    extension tests equality on a punctured neighbourhood in the proposed
+    meromorphic domain. The admissible paths for S start in Re s > 1, the
+    starting region in the paper's definition. Theorem 10.1(a)'s local form
+    is stated on a slit disc for each good slope. CORRESPONDENCE.md specifies
+    these formulations and the scope of the proof lemmas in the library.
+
+review:
+  status: "agent-reviewed"
+  reviewers: ["Anthropic Claude agents", "OpenAI Codex agents"]
+  notes: >-
+    AI agents wrote and reviewed the Lean. No human mathematician has checked
+    it line by line. The author relies on the Lean kernel, Comparator and
+    axiom checks. Challenge states the hypotheses of every exported implication.
+
+alignment:
+  namespace: "PrimePairNBPalomar"
+  statements:
+    - source: "Theorem 1.1, continuation and pole accumulation for T"
+      lean: "PrimePairNBPalomar.thm_boundary"
+      module: "Solution"
+      status: "proved"
+      note: >-
+        Assume H∞ and (Z1), (Z2), (Z3), (Z4), (Z5), (Z6). There is a single-valued
+        meromorphic F on Re s > 1 equal to T pointwise on Re s > 2. Every meromorphic F
+        on Re s > 1 agreeing codiscretely with T on Re s > 2 has infinitely many poles
+        in Re s > 1 in every disc of radius ε > 0 centred at 1 + iy, y real, and has the
+        boundary obstruction there.
+    - source: "Theorem 1.2, admissible-germ obstruction for G"
+      lean: "PrimePairNBPalomar.boundary_G"
+      module: "Solution"
+      status: "proved"
+      note: >-
+        Assume H∞ and (Z1), (Z2), (Z3), (Z4), (Z5), (Z6). For an admissible germ of G at
+        s₁, real y and r > 0, if s₁ lies in the disc of radius r about 1 + iy, the germ
+        has no meromorphic extension to that disc.
+    - source: "Theorem 1.2, admissible-germ obstruction for S"
+      lean: "PrimePairNBPalomar.boundary_S"
+      module: "Solution"
+      status: "proved"
+      note: >-
+        Assume H∞ and (Z1), (Z2), (Z3), (Z4), (Z5). For an admissible germ of S at s₁,
+        real y and r > 0, if s₁ lies in the disc of radius r about 0 + iy, the germ has
+        no meromorphic extension to that disc.
+    - source: "Theorem 1.2, joint admissible-germ obstruction"
+      lean: "PrimePairNBPalomar.boundary_GS"
+      module: "Solution"
+      status: "proved"
+      note: >-
+        Assume H∞ and (Z1), (Z2), (Z3), (Z4), (Z5), (Z6). Given an admissible germ of G
+        at s₁ inside a disc of radius r > 0 centred at 1 + iy, y real, no meromorphic
+        function on that disc extends it. The same holds for an admissible germ of S at
+        s₁ inside the disc centred at iy. The conjunction carries the inputs for G in
+        both clauses.
+    - source: "Theorem 1.2, supporting admissibility witness for G"
+      lean: "PrimePairNBPalomar.exists_admG"
+      module: "Solution"
+      status: "proved"
+      note: >-
+        With no hypotheses, G itself represents an admissible germ at 3.
+    - source: "Theorem 1.2, supporting admissibility witness for S"
+      lean: "PrimePairNBPalomar.exists_admS"
+      module: "Solution"
+      status: "proved"
+      note: >-
+        With no hypotheses, S itself represents an admissible germ at 2.
+    - source: "Theorem 1.2, admissible-germ existence for S"
+      lean: "PrimePairNBPalomar.exists_admS_iff"
+      module: "Solution"
+      status: "proved"
+      note: >-
+        Assume H∞ and (Z1), (Z2), (Z3). A point s₁ carries an admissible germ of S
+        exactly when Re s₁ > 0 and s₁ lies outside 𝒞_S.
+    - source: "Theorem 1.2, discussion following the theorem, near-line existence for S"
+      lean: "PrimePairNBPalomar.exists_admS_near"
+      module: "Solution"
+      status: "proved"
+      note: >-
+        Assume H∞ and (Z1), (Z2), (Z3). For every real y and r > 0, the disc of radius r
+        about 0 + iy contains a point carrying an admissible germ of S.
+    - source: "Theorem 7.4(a), continuation of G"
+      lean: "PrimePairNBPalomar.continuesAlong_G"
+      module: "Solution"
+      status: "proved"
+      note: >-
+        Assume (Z1), (Z2), (Z3), (Z6). The series G continues analytically along every
+        continuous path starting in Re s > 2 that stays in Re s > max(1, 2B∞) and avoids
+        Π. The usual H∞ region is obtained when B∞ = 1/2.
+    - source: "Theorem 1.3(a), path continuation for G₂"
+      lean: "PrimePairNBPalomar.continuesAlong_Sq"
+      module: "Solution"
+      status: "proved"
+      note: >-
+        Assume H∞ and (Z1), (Z2), (Z3), (Z6). The series G₂ continues analytically along
+        every continuous path starting in Re s > 1 that stays in Re s > 1/2 and avoids
+        𝒞₂.
+    - source: "Theorem 1.3(a), path continuation for G_log"
+      lean: "PrimePairNBPalomar.continuesAlong_mix"
+      module: "Solution"
+      status: "proved"
+      note: >-
+        Assume H∞ and (Z1), (Z2), (Z3), (Z6). The series G_log continues analytically
+        along every continuous path starting in Re s > 2 that stays in Re s > 1 and
+        avoids 𝒞_G.
+    - source: "Theorem 1.3(a), admissible-germ existence for G₂"
+      lean: "PrimePairNBPalomar.exists_admSq_iff"
+      module: "Solution"
+      status: "proved"
+      note: >-
+        Assume H∞ and (Z1), (Z2), (Z3), (Z6). A point s₁ carries an admissible germ of
+        G₂ exactly when Re s₁ > 1/2 and s₁ lies outside 𝒞₂.
+    - source: "Theorem 1.3(a), admissible-germ existence for G_log"
+      lean: "PrimePairNBPalomar.exists_admMix_iff"
+      module: "Solution"
+      status: "proved"
+      note: >-
+        Assume H∞ and (Z1), (Z2), (Z3), (Z6). A point s₁ carries an admissible germ of
+        G_log exactly when Re s₁ > 1 and s₁ lies outside 𝒞_G.
+    - source: "Theorem 1.3, discussion following the theorem, near-line existence for G₂"
+      lean: "PrimePairNBPalomar.exists_admSq_near"
+      module: "Solution"
+      status: "proved"
+      note: >-
+        Assume H∞ and (Z1), (Z2), (Z3), (Z6). For every real y and r > 0, the disc of
+        radius r about 1/2 + iy contains a point carrying an admissible germ of G₂.
+    - source: "Theorem 1.3, discussion following the theorem, near-line existence for G_log"
+      lean: "PrimePairNBPalomar.exists_admMix_near"
+      module: "Solution"
+      status: "proved"
+      note: >-
+        Assume H∞ and (Z1), (Z2), (Z3), (Z6). For every real y and r > 0, the disc of
+        radius r about 1 + iy contains a point carrying an admissible germ of G_log.
+    - source: "Theorem 1.3(b), admissible-germ obstruction for G₂"
+      lean: "PrimePairNBPalomar.boundary_Sq"
+      module: "Solution"
+      status: "proved"
+      note: >-
+        Assume H∞ and (Z1), (Z2), (Z3), (Z4), (Z5), (Z6). For an admissible germ of G₂
+        at s₁, real y and r > 0, if s₁ lies in the disc of radius r about 1/2 + iy, the
+        germ has no meromorphic extension to that disc.
+    - source: "Theorem 1.3(b), admissible-germ obstruction for G_log"
+      lean: "PrimePairNBPalomar.boundary_mix"
+      module: "Solution"
+      status: "proved"
+      note: >-
+        Assume H∞ and (Z1), (Z2), (Z3), (Z4), (Z5), (Z6). For an admissible germ of
+        G_log at s₁, real y and r > 0, if s₁ lies in the disc of radius r about 1 + iy,
+        the germ has no meromorphic extension to that disc.
+    - source: "Theorem 1.3(c), endpoint admissibility for G₂"
+      lean: "PrimePairNBPalomar.every_path_Sq"
+      module: "Solution"
+      status: "proved"
+      note: >-
+        Assume H∞ and (Z1), (Z2), (Z3), (Z4), (Z5), (Z6). If a continuous path starts in
+        Re s > 1 and has terminal G₂ germ g at an endpoint outside 𝒞₂, then g is
+        admissible.
+    - source: "Theorem 1.3(c), endpoint admissibility for G_log"
+      lean: "PrimePairNBPalomar.every_path_mix"
+      module: "Solution"
+      status: "proved"
+      note: >-
+        Assume H∞ and (Z1), (Z2), (Z3), (Z4), (Z5), (Z6). If a continuous path starts in
+        Re s > 2 and has terminal G_log germ g at an endpoint outside 𝒞_G, then g is
+        admissible.
+    - source: "Remark closing the proof of Theorem 1.3(c), terminal-germ obstruction for G₂"
+      lean: "PrimePairNBPalomar.no_extension_any_path_Sq"
+      module: "Solution"
+      status: "proved"
+      note: >-
+        Assume H∞ and (Z1), (Z2), (Z3), (Z4), (Z5), (Z6). Let a continuous path start in
+        Re s > 1 and have terminal G₂ germ g. If its endpoint lies in the disc of radius
+        r > 0 about 1/2 + iy, y real, then g has no meromorphic extension to that disc,
+        including at endpoints in 𝒞₂.
+    - source: "Remark closing the proof of Theorem 1.3(c), terminal-germ obstruction for G_log"
+      lean: "PrimePairNBPalomar.no_extension_any_path_mix"
+      module: "Solution"
+      status: "proved"
+      note: >-
+        Assume H∞ and (Z1), (Z2), (Z3), (Z4), (Z5), (Z6). Let a continuous path start in
+        Re s > 2 and have terminal G_log germ g. If its endpoint lies in the disc of
+        radius r > 0 about 1 + iy, y real, then g has no meromorphic extension to that
+        disc, including at endpoints in 𝒞_G.
+    - source: "Theorem 8.2(a), path confinement for G"
+      lean: "PrimePairNBPalomar.every_path_stays_G"
+      module: "Solution"
+      status: "proved"
+      note: >-
+        Assume H∞ and (Z1), (Z2), (Z3), (Z4), (Z5), (Z6). A continuous path starting in
+        Re s > 2 along which G continues analytically stays in Re s > 1 at every
+        parameter t ∈ [0,1].
+    - source: "Theorem 8.2(a), path confinement for S"
+      lean: "PrimePairNBPalomar.every_path_stays_S"
+      module: "Solution"
+      status: "proved"
+      note: >-
+        Assume H∞ and (Z1), (Z2), (Z3), (Z4), (Z5). A continuous path starting in Re s >
+        1 along which S continues analytically stays in Re s > 0 at every parameter t ∈
+        [0,1].
+    - source: "Theorem 8.2(a), terminal-germ obstruction for G"
+      lean: "PrimePairNBPalomar.no_extension_any_path_G"
+      module: "Solution"
+      status: "proved"
+      note: >-
+        Assume H∞ and (Z1), (Z2), (Z3), (Z4), (Z5), (Z6). Let a continuous path start in
+        Re s > 2 and have terminal G germ g. If its endpoint lies in the disc of radius
+        r > 0 about 1 + iy, y real, then g has no meromorphic extension to that disc,
+        including at endpoints in 𝒞_G.
+    - source: "Theorem 8.2(a), terminal-germ obstruction for S"
+      lean: "PrimePairNBPalomar.no_extension_any_path_S"
+      module: "Solution"
+      status: "proved"
+      note: >-
+        Assume H∞ and (Z1), (Z2), (Z3), (Z4), (Z5). Let a continuous path start in Re s
+        > 1 and have terminal S germ g. If its endpoint lies in the disc of radius r > 0
+        about 0 + iy, y real, then g has no meromorphic extension to that disc,
+        including at endpoints in 𝒞_S.
+    - source: "Theorem 8.2(b), connected-domain obstruction for G"
+      lean: "PrimePairNBPalomar.cor_domain_G"
+      module: "Solution"
+      status: "proved"
+      note: >-
+        Assume H∞ and (Z1), (Z2), (Z3), (Z4), (Z5), (Z6). If g is an admissible germ of
+        G at s₁ and W is open, connected, contains s₁ and meets Re s = 1, then g has no
+        meromorphic extension to W.
+    - source: "Theorem 8.2(b), connected-domain obstruction for S"
+      lean: "PrimePairNBPalomar.cor_domain_S"
+      module: "Solution"
+      status: "proved"
+      note: >-
+        Assume H∞ and (Z1), (Z2), (Z3), (Z4), (Z5). If g is an admissible germ of S at
+        s₁ and W is open, connected, contains s₁ and meets Re s = 0, then g has no
+        meromorphic extension to W.
+    - source: "Corollary 8.3, endpoint admissibility for G"
+      lean: "PrimePairNBPalomar.every_path_G"
+      module: "Solution"
+      status: "proved"
+      note: >-
+        Assume H∞ and (Z1), (Z2), (Z3), (Z4), (Z5), (Z6). If a continuous path starts in
+        Re s > 2 and has terminal G germ g at an endpoint outside 𝒞_G, then g is
+        admissible.
+    - source: "Corollary 8.3, endpoint admissibility for S"
+      lean: "PrimePairNBPalomar.every_path_S"
+      module: "Solution"
+      status: "proved"
+      note: >-
+        Assume H∞ and (Z1), (Z2), (Z3), (Z4), (Z5). If a continuous path starts in Re s
+        > 1 and has terminal S germ g at an endpoint outside 𝒞_S, then g is admissible.
+    - source: "Corollary 8.3, joint endpoint admissibility"
+      lean: "PrimePairNBPalomar.every_path_GS"
+      module: "Solution"
+      status: "proved"
+      note: >-
+        Assume H∞ and (Z1), (Z2), (Z3), (Z4), (Z5), (Z6). If a continuous path starts in
+        Re s > 2 and has terminal G germ g at an endpoint outside 𝒞_G, then g is
+        admissible. The same holds for a terminal S germ of a path starting in Re s > 1
+        and ending outside 𝒞_S. The conjunction carries the inputs for G in both
+        clauses.
+    - source: "Theorem 10.1(a), continuation, local form and confinement for G"
+      lean: "PrimePairNBPalomar.thm_A"
+      module: "Solution"
+      status: "proved"
+      note: >-
+        Assume RH. Every continuous path in Re s > 1 avoiding 𝒞 and starting in Re s > 2
+        admits continuation of G. There is a family X_α holomorphic on Re s > 1 for α ∈
+        𝒞, with X_α(α) = 0 and nonzero derivatives X′_α(α) prescribed by
+        `HasCatalogueValues`. For each good slope κ and α ∈ 𝒞 there is a radius r > 0.
+        Every admissible G germ based in the resulting slit disc agrees locally with X_α
+        times the specified branch of the logarithm plus a function holomorphic on the
+        whole disc. If an admissible G germ at s₁ continues along a continuous path
+        starting at s₁ and ending in a disc of positive radius centred at 1 + iy, y
+        real, its terminal germ has no meromorphic extension to that disc. Every
+        continuous path starting in Re s > 2 along which G continues stays in Re s > 1
+        and avoids 𝒞.
+    - source: "Theorem 10.1(a), path confinement for G"
+      lean: "PrimePairNBPalomar.rem_every_path"
+      module: "Solution"
+      status: "proved"
+      note: >-
+        Assume RH. Every continuous path starting in Re s > 2 along which G continues
+        analytically stays in Re s > 1 and avoids the RH catalogue 𝒞.
+    - source: "Theorem 10.1(b), exact pole set and residues of T"
+      lean: "PrimePairNBPalomar.cor_T_poles"
+      module: "Solution"
+      status: "proved"
+      note: >-
+        Assume RH. Some F meromorphic on Re s > 1 equals T pointwise on Re s > 2, is
+        holomorphic off 𝒞 in Re s > 1, and has order −1 at every point of 𝒞, with the
+        nonzero residues prescribed by `HasCatalogueValues`.
+
+acknowledgements: "Lean, Mathlib and PrimeNumberTheoremAnd provide the libraries used by the development."

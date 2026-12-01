@@ -14,3 +14,11 @@ rev = "a4fb6989b07e9c76b511807ae93e33e25b820e9b"
 
 [[lean_lib]]
 name = "PrimePairNB"
+
+[[lean_lib]]
+name = "Challenge"
+roots = ["Challenge"]
+
+[[lean_lib]]
+name = "Solution"
+roots = ["Solution"]

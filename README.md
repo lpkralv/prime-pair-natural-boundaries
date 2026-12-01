@@ -136,6 +136,25 @@ The build prints warnings. Those in `PrimePairNB` are linter and deprecation not
 `declaration uses 'sorry'` in PrimeNumberTheoremAnd's own `Wiener.lean`; nothing in this library depends on them,
 as the axiom check shows (a dependence on `sorry` would add `sorryAx` to the list).
 
+## Palomar package
+
+`Challenge.lean` states the five boundary results, the path and admissibility
+results and the RH catalogue theorem, with each result's hypotheses in its
+signature. `Solution.lean` proves the corresponding theorems in
+`PrimePairNBPalomar`. The definitions in Challenge use the library's names and
+bodies. See [formalization.yaml](formalization.yaml) for the paper-to-Lean map.
+
+On Linux with bubblewrap installed, run these commands from the repository root.
+
+```sh
+lake build Challenge Solution PrimePairNB
+lake comparator --config comparator.json
+```
+
+The separate Φ₂ development studies the von Mangoldt weighted Goldbach series.
+[Φ₂ paper](https://hexagonmath.org/2611.00834v2) ·
+[Φ₂ Palomar submission snapshot](https://github.com/lpkralv/phi2-natural-boundary/tree/d4b9be10538d8b600f6e89fdd9b891d85588ad5e)
+
 ## License
 
 The Lean code and build files are licensed under the Apache License 2.0; see `LICENSE`.
