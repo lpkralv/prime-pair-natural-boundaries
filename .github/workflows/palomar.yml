@@ -42,4 +42,4 @@ jobs:
       request_id: ${{ inputs.request_id || 'ppnbpre00001' }}
       options: >-
         ${{ format('{{"comparator_config_path":"comparator.json","authorization_relationship":{0}}}',
-        toJSON(inputs.authorization_relationship || 'I have approval from a responsible author or maintainer')) }}
+        toJSON(inputs.authorization_relationship || 'I am a responsible author or maintainer')) }}

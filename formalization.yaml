@@ -14,7 +14,10 @@ project:
     Re s = 1, Re s = 0, Re s = 1/2 and Re s = 1, respectively. Under RH alone,
     the formalization gives the logarithmic local model for G and the exact
     simple pole set of T in Re s > 1, with explicit coefficient derivatives
-    and residues.
+    and residues. The package also gives path continuation for G, G₂ and G_log
+    in their stated catalogue complements, characterizes the points carrying
+    admissible germs of S, G₂ and G_log, and recovers admissibility for terminal
+    germs of G, S, G₂ and G_log when the endpoint is off the catalogue.
   authors:
     - name: "Louis P. Slothouber"
       orcid: "0009-0005-4535-3306"
@@ -36,7 +39,9 @@ sources:
     note: >-
       Zenodo DOI 10.5281/zenodo.24490140. Section 11 describes the Lean
       formalization and its premises. Appendix A prints the boundary
-      statements for T, G, S, G₂ and G_log.
+      statements for T, G, S, G₂ and G_log. The Credit subsection traces
+      the analytic-number-theory antecedents, including Landau and Walfisz,
+      Egami and Matsumoto, and Bhowmik and Schlage-Puchta.
   - title: "The Egami–Matsumoto conjecture: a natural boundary of the Goldbach generating series"
     authors: ["Louis P. Slothouber"]
     id: "hexagon:2611.00834v2"
@@ -45,10 +50,45 @@ sources:
     relationship: background
     note: "Related natural-boundary result for the von Mangoldt weighted Goldbach series Φ₂."
 
+  - title: "The Theory of the Riemann Zeta-function"
+    authors: ["E. C. Titchmarsh"]
+    contributors:
+      - name: "D. R. Heath-Brown"
+        role: "Reviser of the second edition"
+    type: book
+    location: "Oxford University Press, second edition, 1986"
+    relationship: background
+    note: >-
+      Section 2 of the paper cites pp. 13 and 30 for Z1, Theorems 9.4 and
+      9.2 (pp. 214 and 211) for Z2, Theorem 9.6(A) (p. 217) for Z3,
+      §§10.7–10.8 (pp. 264–268) for Z4, and p. 46 for the prime number
+      theorem used in Z5. See also §3.2 (p. 46) and (2.12.4) (p. 30) for
+      zeta nonvanishing, and §9.5 (pp. 215–216) for the prime-zeta lineage
+      discussed in the paper's Credit subsection.
+  - title: "The zeros of Riemann's zeta-function on the critical line"
+    authors: ["G. H. Hardy", "J. E. Littlewood"]
+    id: "doi:10.1007/BF01211614"
+    type: paper
+    location: "https://doi.org/10.1007/BF01211614"
+    relationship: background
+    note: >-
+      Math. Z. 10 (1921), pp. 283–317. Section 2 of the paper explains how
+      the separate intervals in the proof give the distinct-zero count in Z4.
+  - title: "NIST Digital Library of Mathematical Functions"
+    type: other
+    location: "https://dlmf.nist.gov/5.11"
+    relationship: background
+    note: "Section 2 of the paper uses Stirling's formula (5.11.9) for Z6."
+
 related_formalizations:
   - id: "https://github.com/lpkralv/phi2-natural-boundary/tree/d4b9be10538d8b600f6e89fdd9b891d85588ad5e"
-    relationship: other
-    note: "Palomar submission snapshot for the related Φ₂ formalization."
+    relationship: adapts
+    note: >-
+      Both formalizations study natural boundaries of Goldbach-type Dirichlet
+      series. Φ₂ uses von Mangoldt weights supported on prime powers. This
+      package sums over primes with the kernels and weights of the main paper.
+      PrimePairNB adapts supporting Lean code from the Φ₂ development, including
+      zeta bounds in TIdentity and the density and logarithmic-derivative proofs.
 
 status:
   scope: >-
@@ -74,30 +114,53 @@ automation:
     - method: agent
       models: ["Anthropic Claude Fable", "Anthropic Claude Opus"]
       framework: "Anthropic Claude Code"
-      tool_setup: "AI agents wrote and reviewed Lean code using Lean and its build tools."
+      tool_setup: >-
+        Claude models helped find and review the mathematical arguments under
+        the author's direction. One Claude model drafted the manuscript and
+        another edited it. AI agents wrote the Lean development using Lean
+        and its build tools.
     - method: agent
       models: ["OpenAI GPT models"]
       framework: "OpenAI Codex"
-      tool_setup: "AI agents wrote and reviewed Lean code and checked the Palomar package."
+      tool_setup: >-
+        OpenAI models helped find and review the mathematical arguments under
+        the author's direction. Codex agents helped prepare the Lean package.
+        Louis P. Slothouber originated the problem, chose the research path,
+        and designed the verification, including independent adversarial
+        review with re-derivation and small-case checks where applicable, and
+        formalization in Lean. He takes full responsibility for the content.
 
 fidelity:
   divergences: >-
     Challenge states H∞ and the applicable Section 2 inputs as explicit
-    hypotheses. The Lean premise Z1 is the symmetry clause of paper (Z1).
-    The T boundary predicate tests codiscrete agreement on the overlap. Germ
-    extension tests equality on a punctured neighbourhood in the proposed
-    meromorphic domain. The admissible paths for S start in Re s > 1, the
-    starting region in the paper's definition. Theorem 10.1(a)'s local form
-    is stated on a slit disc for each good slope. CORRESPONDENCE.md specifies
-    these formulations and the scope of the proof lemmas in the library.
+    hypotheses. Z1 states the zero symmetry with multiplicity in §2.
+    The T boundary predicate tests codiscrete agreement on the overlap.
+    Germ extension requires membership of the base point in the proposed
+    meromorphic domain and tests equality in its ambient punctured-neighbourhood
+    filter. The admissible paths for S start in Re s > 1, the starting region
+    in the paper's definition. For Theorem 10.1(a), Lean gives an existential
+    family X_α with the prescribed values and derivatives and a germ identity
+    for each admissible germ based in the slit disc. The radius has no explicit
+    requirement that the disc lie in HH or isolate α. The holomorphic remainder
+    can depend on the germ. IsGoodSlant requires 0 < |κ| < 1 and separates
+    distinct points of the RH catalogue. The paper's §5 genericity separates
+    distinct points within Σ and within Π. On the common slit domain the
+    paper's logarithm equals logAt plus log(1 + iκ). The holomorphic remainder
+    absorbs the constant times X_α locally. The terminal-germ obstruction is
+    an additional conclusion in the form of Theorem 8.2(a), invoked in the
+    proof of 10.1(a). rem_every_path separately exports the final conjunct.
+    See CORRESPONDENCE.md for the scope of the library's proof lemmas.
 
 review:
   status: "agent-reviewed"
   reviewers: ["Anthropic Claude agents", "OpenAI Codex agents"]
   notes: >-
-    AI agents wrote and reviewed the Lean. No human mathematician has checked
-    it line by line. The author relies on the Lean kernel, Comparator and
-    axiom checks. Challenge states the hypotheses of every exported implication.
+    Independent adversarial reviews of the mathematical results included
+    re-derivation and small-case checks where applicable. A separate read-only
+    Codex review compared the 33 Challenge theorem statements, their definitions
+    and the submission documents with the manuscript and Palomar policy.
+    No human mathematician has checked the proof line by line. The author
+    relies on the Lean kernel, Comparator and axiom checks for the formalization.
 
 alignment:
   namespace: "PrimePairNBPalomar"
@@ -110,8 +173,9 @@ alignment:
         Assume H∞ and (Z1), (Z2), (Z3), (Z4), (Z5), (Z6). There is a single-valued
         meromorphic F on Re s > 1 equal to T pointwise on Re s > 2. Every meromorphic F
         on Re s > 1 agreeing codiscretely with T on Re s > 2 has infinitely many poles
-        in Re s > 1 in every disc of radius ε > 0 centred at 1 + iy, y real, and has the
-        boundary obstruction there.
+        in Re s > 1 in every disc of radius ε > 0 centred at 1 + iy, y real. For each
+        such F, each real y and each r > 0, no function meromorphic on the disc of
+        radius r about 1 + iy agrees with F codiscretely on its intersection with Re s > 1.
     - source: "Theorem 1.2, admissible-germ obstruction for G"
       lean: "PrimePairNBPalomar.boundary_G"
       module: "Solution"
@@ -138,40 +202,41 @@ alignment:
         function on that disc extends it. The same holds for an admissible germ of S at
         s₁ inside the disc centred at iy. The conjunction carries the inputs for G in
         both clauses.
-    - source: "Theorem 1.2, supporting admissibility witness for G"
+    - source: "Formalization support for the definition of admissibility for G before Theorem 1.2"
       lean: "PrimePairNBPalomar.exists_admG"
       module: "Solution"
       status: "proved"
       note: >-
         With no hypotheses, G itself represents an admissible germ at 3.
-    - source: "Theorem 1.2, supporting admissibility witness for S"
+    - source: "Formalization support for the definition of admissibility for S before Theorem 1.2"
       lean: "PrimePairNBPalomar.exists_admS"
       module: "Solution"
       status: "proved"
       note: >-
         With no hypotheses, S itself represents an admissible germ at 2.
-    - source: "Theorem 1.2, admissible-germ existence for S"
+    - source: "Admissible-germ existence for S, discussion following Theorem 1.2 and in §8"
       lean: "PrimePairNBPalomar.exists_admS_iff"
       module: "Solution"
       status: "proved"
       note: >-
         Assume H∞ and (Z1), (Z2), (Z3). A point s₁ carries an admissible germ of S
         exactly when Re s₁ > 0 and s₁ lies outside 𝒞_S.
-    - source: "Theorem 1.2, discussion following the theorem, near-line existence for S"
+    - source: "Near-line admissible-germ existence for S, discussion following Theorem 1.2 and in §8"
       lean: "PrimePairNBPalomar.exists_admS_near"
       module: "Solution"
       status: "proved"
       note: >-
         Assume H∞ and (Z1), (Z2), (Z3). For every real y and r > 0, the disc of radius r
         about 0 + iy contains a point carrying an admissible germ of S.
-    - source: "Theorem 7.4(a), continuation of G"
+    - source: "Theorem 7.4(a), concrete G path-existence clause"
       lean: "PrimePairNBPalomar.continuesAlong_G"
       module: "Solution"
       status: "proved"
       note: >-
         Assume (Z1), (Z2), (Z3), (Z6). The series G continues analytically along every
         continuous path starting in Re s > 2 that stays in Re s > max(1, 2B∞) and avoids
-        Π. The usual H∞ region is obtained when B∞ = 1/2.
+        Π. The conclusion is path existence. The library's germFam_of_admissible_G
+        gives the reached-germ description. The usual H∞ region is obtained when B∞ = 1/2.
     - source: "Theorem 1.3(a), path continuation for G₂"
       lean: "PrimePairNBPalomar.continuesAlong_Sq"
       module: "Solution"
@@ -351,13 +416,15 @@ alignment:
         𝒞, with X_α(α) = 0 and nonzero derivatives X′_α(α) prescribed by
         `HasCatalogueValues`. For each good slope κ and α ∈ 𝒞 there is a radius r > 0.
         Every admissible G germ based in the resulting slit disc agrees locally with X_α
-        times the specified branch of the logarithm plus a function holomorphic on the
-        whole disc. If an admissible G germ at s₁ continues along a continuous path
+        times the specified branch of the logarithm plus a remainder holomorphic on the
+        whole disc, chosen for that germ. The additional terminal-germ conclusion has
+        the form of Theorem 8.2(a), invoked in the proof of 10.1(a). If an admissible
+        G germ at s₁ continues along a continuous path
         starting at s₁ and ending in a disc of positive radius centred at 1 + iy, y
         real, its terminal germ has no meromorphic extension to that disc. Every
         continuous path starting in Re s > 2 along which G continues stays in Re s > 1
         and avoids 𝒞.
-    - source: "Theorem 10.1(a), path confinement for G"
+    - source: "Theorem 10.1(a), path confinement for G, separately exported final conjunct of thm_A"
       lean: "PrimePairNBPalomar.rem_every_path"
       module: "Solution"
       status: "proved"

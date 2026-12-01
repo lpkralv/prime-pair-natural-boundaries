@@ -6,7 +6,7 @@ Lean 4 code for the paper
 
 > Louis P. Slothouber, *Natural boundaries of prime-pair Dirichlet series*, preprint, Hexagon, hexagon:2611.00971, 2026; Zenodo, [doi:10.5281/zenodo.24490140](https://doi.org/10.5281/zenodo.24490140).
 
-This is release `v1.2.1`. Release `v1.2` added any-path non-extension theorems for G₂ and G_log, including paths that end at
+The paper cites [standalone PrimePairNB v1.2.1](https://github.com/lpkralv/prime-pair-natural-boundaries/tree/f0d9d5fb1444e495af2cb4ea7d1e31d3fb01b2df). Release `v1.2` added any-path non-extension theorems for G₂ and G_log, including paths that end at
 catalogue points. Release `v1.1` introduced the results for these series in Theorem 1.3 and Section 9 of the paper.
 License: the Lean code is Apache-2.0 (`LICENSE`); the documents in `companions/` are CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -28,7 +28,7 @@ proves more under RH (Theorem 10.1). Lean checks that
 theorem from RH alone, by a separate route that does not pass through the H∞ proof: `GoldbachBoundaries.thm_A`,
 `GoldbachBoundaries.rem_every_path` and `GoldbachBoundaries.cor_T_poles`.
 
-The main declarations are
+The table lists the main declarations of the standalone library at the commit cited in the paper.
 
 | Paper | Lean |
 |---|---|
@@ -40,9 +40,10 @@ The main declarations are
 | Any-path non-extension for G₂ and G_log | `GoldbachBoundaries.HInf.no_extension_any_path_Sq`, `GoldbachBoundaries.HInf.no_extension_any_path_mix` |
 | Theorem 10.1 (under RH) | `GoldbachBoundaries.thm_A`, `GoldbachBoundaries.rem_every_path`, `GoldbachBoundaries.cor_T_poles` |
 
-`CORRESPONDENCE.md` maps every numbered result of the paper to its Lean declarations, with their exact hypotheses
-and the points where the Lean statement differs in form from the printed one. Appendix A of the paper reproduces
-the main statements and the definitions they use, verbatim with docstrings and proofs omitted.
+[CORRESPONDENCE.md](CORRESPONDENCE.md) maps paper results to the standalone library declarations, gives their
+hypotheses and explains differences in formulation. It records Corollary 1.4 and the separate argument for the
+singularity of G₂ at s = 1 as outside the release. Appendix A of the paper reproduces the main statements and
+the definitions they use, with docstrings and proofs omitted.
 
 `GoldbachBoundaries.HInf.exists_admG` and `GoldbachBoundaries.HInf.exists_admS` show that the admissibility
 hypotheses `AdmG` and `AdmS` of the G and S theorems are not vacuous: G is an admissible germ at 3, and S at 2.
@@ -83,11 +84,21 @@ none is proved here. What Lean checks is that the hypotheses imply the theorems.
 | Z5 | `Z5` | for each θ > 0 and all large x, the open interval (x, (1+θ)x) contains at least θx/(2 log x) primes |
 | Z6 | `Z6` | for 0 < x₁ ≤ x₂ there is C with \|Γ(x+iy)\| ≤ C(1+\|y\|)^x₂ e^(−π\|y\|/2) for x₁ ≤ x ≤ x₂ and all real y |
 
-Z1 to Z6 are classical theorems (Titchmarsh, *The Theory of the Riemann Zeta-Function*, 2nd ed., Chapters II, IX
-and X; the prime number theorem; Stirling's formula). The paper gives the sources in Section 2; the passage from
-the textbook statements to these Lean forms is checked by hand there, not in Lean. H∞ is the paper's hypothesis.
-The Riemann Hypothesis implies it. The Lean statements of Theorem 10.1 take Mathlib's `RiemannHypothesis` as
-their only hypothesis.
+Section 2 of the paper derives the forms of the classical inputs. It cites Titchmarsh,
+*The Theory of the Riemann Zeta-function*, 2nd ed., revised by D. R. Heath-Brown (Oxford University Press, 1986),
+pp. 13 and 30 for Z1, Theorems 9.4 and 9.2 (pp. 214 and 211) for Z2, Theorem 9.6(A) (p. 217) for Z3,
+§§10.7–10.8 (pp. 264–268) for Z4, and p. 46 for the prime number theorem in Z5. For Z4 it also cites
+Hardy and Littlewood, *The zeros of Riemann's zeta-function on the critical line*, Math. Z. 10 (1921),
+pp. 283–317. For Z6 it cites Stirling's formula, [DLMF (5.11.9)](https://dlmf.nist.gov/5.11.E9).
+For the two nonvanishing facts used in the proofs, the paper cites Titchmarsh §3.2 (p. 46) and
+(2.12.4) (p. 30). The Lean development uses Mathlib for nonvanishing in Re s ≥ 1 and proves real
+nonvanishing in (0, 1) from the Abel-summation formula in PrimeNumberTheoremAnd.
+The paper's Credit subsection gives the wider lineage, including Landau and Walfisz
+on the prime-zeta boundary (Titchmarsh §9.5, pp. 215–216) and Egami and Matsumoto (pp. 11–13 of the
+authors' version) and Bhowmik and Schlage-Puchta (p. 52) on comparing main and far pairs.
+
+H∞ is the paper's hypothesis. The Riemann Hypothesis implies it. The Lean statements of Theorem 10.1
+take Mathlib's `RiemannHypothesis` as their only hypothesis.
 
 ## Layout
 
@@ -101,7 +112,7 @@ else.
 The library requires PrimeNumberTheoremAnd directly and uses Mathlib through it; `lake-manifest.json` pins these two
 and the further packages they depend on, 14 packages in all.
 
-## Versions
+## Standalone release versions
 
 * 1.2.1: CORRESPONDENCE.md updated for the two v1.2 declarations; no Lean change.
 
@@ -111,9 +122,10 @@ and the further packages they depend on, 14 packages in all.
 
 `lake-manifest.json` pins every dependency to an exact commit.
 
-## Build and check
+## Standalone release build and axiom check
 
-With elan installed (it reads `lean-toolchain` and fetches the right Lean), from this folder:
+These instructions and the historical results below refer to the standalone checkout at the commit cited
+in the paper. With elan installed, run from that checkout's root.
 
     lake exe cache get              # downloads the Mathlib build cache
     lake build                      # builds PrimeNumberTheoremAnd and PrimePairNB
@@ -141,17 +153,25 @@ as the axiom check shows (a dependence on `sorry` would add `sorryAx` to the lis
 `Challenge.lean` states the five boundary results, the path and admissibility
 results and the RH catalogue theorem, with each result's hypotheses in its
 signature. `Solution.lean` proves the corresponding theorems in
-`PrimePairNBPalomar`. The definitions in Challenge use the library's names and
-bodies. See [formalization.yaml](formalization.yaml) for the paper-to-Lean map.
+`PrimePairNBPalomar`. Comparator selects 33 theorems. The definitions in
+Challenge use the library's names and bodies.
+[PrimePairNBPalomar alignment](formalization.yaml#alignment) · [Comparator selection](comparator.json)
 
-On Linux with bubblewrap installed, run these commands from the repository root.
+The Palomar checkout is on `palomar-v4.35` and uses Lean and Mathlib v4.35.0.
+The reviewed package starts at commit `d247150ddbe37dc1d001c84a42a4268d16dbb9a8`.
+The checkout carries its dependency pins in `lake-manifest.json` and the license
+for its Lean code and build files in [LICENSE](LICENSE). From the root of this
+checkout with those dependencies available, run the following commands.
+Comparator uses bubblewrap on Linux.
 
 ```sh
 lake build Challenge Solution PrimePairNB
 lake comparator --config comparator.json
 ```
 
-The separate Φ₂ development studies the von Mangoldt weighted Goldbach series.
+The Φ₂ development studies the von Mangoldt weighted Goldbach series over prime
+powers. PrimePairNB sums over primes and adapts supporting Lean code from Φ₂,
+including zeta bounds and density and logarithmic-derivative proofs.
 [Φ₂ paper](https://hexagonmath.org/2611.00834v2) ·
 [Φ₂ Palomar submission snapshot](https://github.com/lpkralv/phi2-natural-boundary/tree/d4b9be10538d8b600f6e89fdd9b891d85588ad5e)
 

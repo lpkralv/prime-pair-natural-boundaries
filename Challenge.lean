@@ -75,7 +75,7 @@ squarefree n ≥ 1. Under RH these are the coefficient derivatives for G and res
 
 /-- The punctured product limit (s − a) f(s) → c as s → a with s ≠ a.
 For a meromorphic germ of order −1 this gives its Laurent residue, as in Theorem 10.1(b).
-The predicate alone asserts only the limit. -/
+The predicate asserts the limit alone. The simple-pole hypothesis comes from the application. -/
 @[expose] def HasResidue (f : ℂ → ℂ) (a c : ℂ) : Prop :=
   Tendsto (fun s => (s - a) * f s) (𝓝[≠] a) (𝓝 c)
 
@@ -123,14 +123,16 @@ on the overlap with U. -/
   ∀ r : ℝ, 0 < r → ¬ ∃ f : ℂ → ℂ, MeromorphicOn f (ball z₀ r) ∧
     f =ᶠ[codiscreteWithin (ball z₀ r ∩ U)] F
 
-/-- At each point of L the local obstruction of Theorem 1.1 holds.
-This is used with F meromorphic on U and L the boundary line of U. -/
+/-- Tests the local obstruction of Theorem 1.1 at each supplied point of L.
+The caller supplies any relation between L and U and any meromorphy of F on U.
+In Theorem 1.1, F is meromorphic on U and L is its boundary line. -/
 @[expose] def IsNaturalBoundary (F : ℂ → ℂ) (U L : Set ℂ) : Prop :=
   ∀ z₀ ∈ L, NoMeromorphicExtensionAt F U z₀
 
 /-- Germ extension as in Theorems 1.2, 1.3, 8.2 and 10.1. The
-base point s₁ belongs to W and a function meromorphic on W agrees with g on a
-punctured neighbourhood of s₁. -/
+base point s₁ must belong to W. Agreement with a function meromorphic on W is
+tested in the ambient punctured-neighbourhood filter of s₁. W is open in the
+paper's applications. -/
 @[expose] def GermExtendsMeromorphically (g : ℂ → ℂ) (s₁ : ℂ) (W : Set ℂ) : Prop :=
   s₁ ∈ W ∧ ∃ f : ℂ → ℂ, MeromorphicOn f W ∧ f =ᶠ[𝓝[≠] s₁] g
 
@@ -177,9 +179,10 @@ as t → ∞, and one constant C₁ bounds N(t+1) − N(t) by C₁ log(t+3) for 
         C * Real.log t) ∧
     ∃ C₁ : ℝ, ∀ t : ℝ, 0 ≤ t → Nzero (t + 1) - Nzero t ≤ C₁ * Real.log (t + 3)
 
-/-- The premise (Z3) in §2. Uniformly for −1 ≤ Re z ≤ 2, |Im z| ≥ 2 and ζ(z) ≠ 0,
-ζ′(z)/ζ(z) differs by O(log |Im z|) from the sum of m(ρ)/(z−ρ) over nontrivial
-zeros ρ with |Im ρ − Im z| ≤ 1. -/
+/-- The premise (Z3) in §2. There is one constant C such that the norm of the
+difference between ζ′(z)/ζ(z) and the sum of m(ρ)/(z−ρ) over nontrivial zeros ρ
+with |Im ρ − Im z| ≤ 1 is at most C log |Im z| at every z satisfying
+−1 ≤ Re z ≤ 2, |Im z| ≥ 2 and ζ(z) ≠ 0. -/
 @[expose] def Z3 : Prop :=
   ∃ C : ℝ, ∀ z : ℂ, -1 ≤ z.re → z.re ≤ 2 → 2 ≤ |z.im| → riemannZeta z ≠ 0 →
     ‖deriv riemannZeta z / riemannZeta z -
@@ -322,7 +325,9 @@ open GoldbachBoundaries GoldbachBoundaries.Paper2 GoldbachBoundaries.HInf
 Assume H∞ and (Z1), (Z2), (Z3), (Z4), (Z5), (Z6). There is a single-valued meromorphic F
 on Re s > 1 equal to T pointwise on Re s > 2. Every meromorphic F on Re s > 1 agreeing
 codiscretely with T on Re s > 2 has infinitely many poles in Re s > 1 in every disc
-of radius ε > 0 centred at 1 + iy, y real, and has the boundary obstruction there. -/
+of radius ε > 0 centred at 1 + iy, y real. For each such F, each real y and each r > 0,
+no function meromorphic on the disc of radius r about 1 + iy agrees with F codiscretely
+on the intersection of that disc with Re s > 1. -/
 theorem thm_boundary (hH : Hinf) (hZ1 : Z1) (hZ2 : Z2) (hZ3 : Z3) (hZ4 : Z4) (hZ5 : Z5) (hZ6 : Z6) :
     (∃ F : ℂ → ℂ, MeromorphicOn F HH ∧ EqOn F T (halfPlane 2)) ∧
     ∀ F : ℂ → ℂ, MeromorphicOn F HH → F =ᶠ[codiscreteWithin (halfPlane 2)] T →
@@ -357,27 +362,27 @@ theorem boundary_GS (hH : Hinf) (hZ1 : Z1) (hZ2 : Z2) (hZ3 : Z3) (hZ4 : Z4) (hZ5
     (∀ (g : ℂ → ℂ) (s₁ : ℂ), AdmS g s₁ → ∀ y r : ℝ, 0 < r → s₁ ∈ ball ((y : ℂ) * I) r →
       ¬ GermExtendsMeromorphically g s₁ (ball ((y : ℂ) * I) r)) := by sorry
 
-/-- Theorem 1.2, supporting admissibility witness for G.
+/-- Formalization support for the definition of admissibility for G before Theorem 1.2.
 With no hypotheses, G itself represents an admissible germ at 3. -/
 theorem exists_admG : AdmG G 3 := by sorry
 
-/-- Theorem 1.2, supporting admissibility witness for S.
+/-- Formalization support for the definition of admissibility for S before Theorem 1.2.
 With no hypotheses, S itself represents an admissible germ at 2. -/
 theorem exists_admS : AdmS Sser 2 := by sorry
 
-/-- Theorem 1.2, admissible-germ existence for S.
+/-- Admissible-germ existence for S, from the discussion following Theorem 1.2 and in §8.
 Assume H∞ and (Z1), (Z2), (Z3). A point s₁ carries an admissible
 germ of S exactly when Re s₁ > 0 and s₁ lies outside 𝒞_S. -/
 theorem exists_admS_iff (hH : Hinf) (hZ1 : Z1) (hZ2 : Z2) (hZ3 : Z3) {s₁ : ℂ} :
     (∃ g : ℂ → ℂ, AdmS g s₁) ↔ s₁ ∈ halfPlane 0 \ catS := by sorry
 
-/-- Theorem 1.2, discussion following the theorem, near-line existence for S.
+/-- Near-line admissible-germ existence for S, from the discussion following Theorem 1.2 and in §8.
 Assume H∞ and (Z1), (Z2), (Z3). For every real y and r > 0, the disc of radius r
 about 0 + iy contains a point carrying an admissible germ of S. -/
 theorem exists_admS_near (hH : Hinf) (hZ1 : Z1) (hZ2 : Z2) (hZ3 : Z3) :
     ∀ y : ℝ, ∀ r : ℝ, 0 < r → ∃ (s₁ : ℂ) (g : ℂ → ℂ), s₁ ∈ ball ((y : ℂ) * I) r ∧ AdmS g s₁ := by sorry
 
-/-- Theorem 7.4(a), continuation of G.
+/-- Theorem 7.4(a), concrete G path-existence clause.
 Assume (Z1), (Z2), (Z3), (Z6). The series G continues analytically along every
 continuous path starting in Re s > 2 that stays in Re s > max(1, 2B∞) and avoids Π.
 The usual H∞ region is obtained when B∞ = 1/2. -/
@@ -559,11 +564,12 @@ admits continuation of G. There is a family X_α holomorphic on Re s > 1 for α 
 with X_α(α) = 0 and nonzero derivatives X′_α(α) prescribed by `HasCatalogueValues`.
 For each good slope κ and α ∈ 𝒞 there is a radius r > 0. Every admissible G germ
 based in the resulting slit disc agrees locally with X_α times the specified branch
-of the logarithm plus a function holomorphic on the whole disc. If an admissible
-G germ at s₁ continues along a continuous path starting at s₁ and ending in a disc
-of positive radius centred at 1 + iy, y real, its terminal germ has no meromorphic
-extension to that disc. Every continuous path starting in Re s > 2 along which G
-continues stays in Re s > 1 and avoids 𝒞. -/
+of the logarithm plus a remainder holomorphic on the whole disc, chosen for that germ.
+An additional conclusion in the form of Theorem 8.2(a), invoked in the proof of 10.1(a),
+is that if an admissible G germ at s₁ continues along a continuous path starting at s₁
+and ending in a disc of positive radius centred at 1 + iy, y real, its terminal germ
+has no meromorphic extension to that disc. The final conjunct says that every continuous
+path starting in Re s > 2 along which G continues stays in Re s > 1 and avoids 𝒞. -/
 theorem thm_A (hRH : RiemannHypothesis) :
     (∀ γ : C(unitInterval, ℂ), (∀ t, γ t ∈ HH \ catalogue) → 2 < (γ 0).re →
       ContinuesAlong G γ) ∧
@@ -581,7 +587,7 @@ theorem thm_A (hRH : RiemannHypothesis) :
           ¬ GermExtendsMeromorphically g' (γ 1) (ball (1 + (y : ℂ) * I) r)) ∧
     (∀ γ : C(unitInterval, ℂ), 2 < (γ 0).re → ContinuesAlong G γ → ∀ t, γ t ∈ HH \ catalogue) := by sorry
 
-/-- Theorem 10.1(a), path confinement for G.
+/-- Theorem 10.1(a), path confinement for G, the separately exported final conjunct of `thm_A`.
 Assume RH. Every continuous path starting in Re s > 2 along which G continues
 analytically stays in Re s > 1 and avoids the RH catalogue 𝒞. -/
 theorem rem_every_path (hRH : RiemannHypothesis) :

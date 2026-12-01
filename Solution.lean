@@ -25,7 +25,9 @@ open GoldbachBoundaries GoldbachBoundaries.Paper2 GoldbachBoundaries.HInf
 Assume H∞ and (Z1), (Z2), (Z3), (Z4), (Z5), (Z6). There is a single-valued meromorphic F
 on Re s > 1 equal to T pointwise on Re s > 2. Every meromorphic F on Re s > 1 agreeing
 codiscretely with T on Re s > 2 has infinitely many poles in Re s > 1 in every disc
-of radius ε > 0 centred at 1 + iy, y real, and has the boundary obstruction there. -/
+of radius ε > 0 centred at 1 + iy, y real. For each such F, each real y and each r > 0,
+no function meromorphic on the disc of radius r about 1 + iy agrees with F codiscretely
+on the intersection of that disc with Re s > 1. -/
 theorem thm_boundary (hH : Hinf) (hZ1 : Z1) (hZ2 : Z2) (hZ3 : Z3) (hZ4 : Z4) (hZ5 : Z5) (hZ6 : Z6) :
     (∃ F : ℂ → ℂ, MeromorphicOn F HH ∧ EqOn F T (halfPlane 2)) ∧
     ∀ F : ℂ → ℂ, MeromorphicOn F HH → F =ᶠ[codiscreteWithin (halfPlane 2)] T →
@@ -64,31 +66,31 @@ theorem boundary_GS (hH : Hinf) (hZ1 : Z1) (hZ2 : Z2) (hZ3 : Z3) (hZ4 : Z4) (hZ5
       ¬ GermExtendsMeromorphically g s₁ (ball ((y : ℂ) * I) r)) := by
   exact @GoldbachBoundaries.HInf.boundary_GS hH hZ1 hZ2 hZ3 hZ4 hZ5 hZ6
 
-/-- Theorem 1.2, supporting admissibility witness for G.
+/-- Formalization support for the definition of admissibility for G before Theorem 1.2.
 With no hypotheses, G itself represents an admissible germ at 3. -/
 theorem exists_admG : AdmG G 3 := by
   exact @GoldbachBoundaries.HInf.exists_admG
 
-/-- Theorem 1.2, supporting admissibility witness for S.
+/-- Formalization support for the definition of admissibility for S before Theorem 1.2.
 With no hypotheses, S itself represents an admissible germ at 2. -/
 theorem exists_admS : AdmS Sser 2 := by
   exact @GoldbachBoundaries.HInf.exists_admS
 
-/-- Theorem 1.2, admissible-germ existence for S.
+/-- Admissible-germ existence for S, from the discussion following Theorem 1.2 and in §8.
 Assume H∞ and (Z1), (Z2), (Z3). A point s₁ carries an admissible
 germ of S exactly when Re s₁ > 0 and s₁ lies outside 𝒞_S. -/
 theorem exists_admS_iff (hH : Hinf) (hZ1 : Z1) (hZ2 : Z2) (hZ3 : Z3) {s₁ : ℂ} :
     (∃ g : ℂ → ℂ, AdmS g s₁) ↔ s₁ ∈ halfPlane 0 \ catS := by
   exact @GoldbachBoundaries.HInf.exists_admS_iff hH hZ1 hZ2 hZ3 s₁
 
-/-- Theorem 1.2, discussion following the theorem, near-line existence for S.
+/-- Near-line admissible-germ existence for S, from the discussion following Theorem 1.2 and in §8.
 Assume H∞ and (Z1), (Z2), (Z3). For every real y and r > 0, the disc of radius r
 about 0 + iy contains a point carrying an admissible germ of S. -/
 theorem exists_admS_near (hH : Hinf) (hZ1 : Z1) (hZ2 : Z2) (hZ3 : Z3) :
     ∀ y : ℝ, ∀ r : ℝ, 0 < r → ∃ (s₁ : ℂ) (g : ℂ → ℂ), s₁ ∈ ball ((y : ℂ) * I) r ∧ AdmS g s₁ := by
   exact @GoldbachBoundaries.HInf.exists_admS_near hH hZ1 hZ2 hZ3
 
-/-- Theorem 7.4(a), continuation of G.
+/-- Theorem 7.4(a), concrete G path-existence clause.
 Assume (Z1), (Z2), (Z3), (Z6). The series G continues analytically along every
 continuous path starting in Re s > 2 that stays in Re s > max(1, 2B∞) and avoids Π.
 The usual H∞ region is obtained when B∞ = 1/2. -/
@@ -292,11 +294,12 @@ admits continuation of G. There is a family X_α holomorphic on Re s > 1 for α 
 with X_α(α) = 0 and nonzero derivatives X′_α(α) prescribed by `HasCatalogueValues`.
 For each good slope κ and α ∈ 𝒞 there is a radius r > 0. Every admissible G germ
 based in the resulting slit disc agrees locally with X_α times the specified branch
-of the logarithm plus a function holomorphic on the whole disc. If an admissible
-G germ at s₁ continues along a continuous path starting at s₁ and ending in a disc
-of positive radius centred at 1 + iy, y real, its terminal germ has no meromorphic
-extension to that disc. Every continuous path starting in Re s > 2 along which G
-continues stays in Re s > 1 and avoids 𝒞. -/
+of the logarithm plus a remainder holomorphic on the whole disc, chosen for that germ.
+An additional conclusion in the form of Theorem 8.2(a), invoked in the proof of 10.1(a),
+is that if an admissible G germ at s₁ continues along a continuous path starting at s₁
+and ending in a disc of positive radius centred at 1 + iy, y real, its terminal germ
+has no meromorphic extension to that disc. The final conjunct says that every continuous
+path starting in Re s > 2 along which G continues stays in Re s > 1 and avoids 𝒞. -/
 theorem thm_A (hRH : RiemannHypothesis) :
     (∀ γ : C(unitInterval, ℂ), (∀ t, γ t ∈ HH \ catalogue) → 2 < (γ 0).re →
       ContinuesAlong G γ) ∧
@@ -315,7 +318,7 @@ theorem thm_A (hRH : RiemannHypothesis) :
     (∀ γ : C(unitInterval, ℂ), 2 < (γ 0).re → ContinuesAlong G γ → ∀ t, γ t ∈ HH \ catalogue) := by
   exact @GoldbachBoundaries.thm_A hRH
 
-/-- Theorem 10.1(a), path confinement for G.
+/-- Theorem 10.1(a), path confinement for G, the separately exported final conjunct of `thm_A`.
 Assume RH. Every continuous path starting in Re s > 2 along which G continues
 analytically stays in Re s > 1 and avoids the RH catalogue 𝒞. -/
 theorem rem_every_path (hRH : RiemannHypothesis) :
