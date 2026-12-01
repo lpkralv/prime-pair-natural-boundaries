@@ -58,8 +58,10 @@ squarefree k ≥ 2, and ρ/n for nontrivial zeros ρ and squarefree n ≥ 1. -/
     {z | ∃ n : ℕ, 1 ≤ n ∧ Squarefree n ∧ ∃ ρ ∈ NontrivialZeros, z = ρ / (n : ℂ)}
 
 /-- The catalogue 𝒞 in Theorem 10.1: 2, 1 + 1/k for squarefree k ≥ 2, and
-1 + ρ/n for nontrivial zeros ρ and squarefree n ≥ 1. Under RH these are the exact
-branch-point locations for G and simple pole locations for T in Re s > 1. -/
+1 + ρ/n for nontrivial zeros ρ and squarefree n ≥ 1. Under RH, `thm_A` gives a
+local logarithmic germ model at these points and excludes them from every analytic
+continuation path starting in Re s > 2. `cor_T_poles` gives exactly these simple
+poles of T in Re s > 1. -/
 @[expose] def catalogue : Set ℂ :=
   {2} ∪ {s | ∃ k : ℕ, 2 ≤ k ∧ Squarefree k ∧ s = 1 + 1 / (k : ℂ)} ∪
     {s | ∃ n : ℕ, 1 ≤ n ∧ Squarefree n ∧ ∃ ρ ∈ NontrivialZeros, s = 1 + ρ / (n : ℂ)}
@@ -562,14 +564,15 @@ theorem every_path_GS (hH : Hinf) (hZ1 : Z1) (hZ2 : Z2) (hZ3 : Z3) (hZ4 : Z4) (h
 Assume RH. Every continuous path in Re s > 1 avoiding 𝒞 and starting in Re s > 2
 admits continuation of G. There is a family X_α holomorphic on Re s > 1 for α ∈ 𝒞,
 with X_α(α) = 0 and nonzero derivatives X′_α(α) prescribed by `HasCatalogueValues`.
-For each good slope κ and α ∈ 𝒞 there is a radius r > 0. Every admissible G germ
-based in the resulting slit disc agrees locally with X_α times the specified branch
-of the logarithm plus a remainder holomorphic on the whole disc, chosen for that germ.
-An additional conclusion in the form of Theorem 8.2(a), invoked in the proof of 10.1(a),
-is that if an admissible G germ at s₁ continues along a continuous path starting at s₁
-and ending in a disc of positive radius centred at 1 + iy, y real, its terminal germ
-has no meromorphic extension to that disc. The final conjunct says that every continuous
-path starting in Re s > 2 along which G continues stays in Re s > 1 and avoids 𝒞. -/
+For each `IsGoodSlant` slope κ and α ∈ 𝒞, there is an r > 0. At each admissible base
+point in B(α,r) ∖ cut(1 + iκ, α), the identity with X_α times the specified logarithm
+holds as an equality of germs, with a remainder holomorphic on B(α,r) chosen for that germ.
+The extra terminal-germ clause is the boundary obstruction in the form of Theorem 8.2(a),
+applied after an admissible start. If the path ends in a disc of positive radius centred
+at 1 + iy, y real, its terminal germ has no meromorphic extension to that disc.
+The paper's proof of 10.1(a) invokes the confinement conclusion of 8.2(a).
+The final conjunct says that every continuous path starting in Re s > 2 along which G
+continues stays in Re s > 1 and avoids 𝒞. -/
 theorem thm_A (hRH : RiemannHypothesis) :
     (∀ γ : C(unitInterval, ℂ), (∀ t, γ t ∈ HH \ catalogue) → 2 < (γ 0).re →
       ContinuesAlong G γ) ∧

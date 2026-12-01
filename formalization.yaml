@@ -83,12 +83,43 @@ sources:
 related_formalizations:
   - id: "https://github.com/lpkralv/phi2-natural-boundary/tree/d4b9be10538d8b600f6e89fdd9b891d85588ad5e"
     relationship: adapts
-    note: >-
+    note: |-
       Both formalizations study natural boundaries of Goldbach-type Dirichlet
-      series. Φ₂ uses von Mangoldt weights supported on prime powers. This
-      package sums over primes with the kernels and weights of the main paper.
-      PrimePairNB adapts supporting Lean code from the Φ₂ development, including
-      zeta bounds in TIdentity and the density and logarithmic-derivative proofs.
+      series. Φ₂ uses von Mangoldt weights supported on prime powers. PrimePairNB
+      sums over ordered pairs of primes with the kernels and weights of the cited paper.
+
+      The pairs below identify files containing matching or adapted Lean
+      declarations. The Φ₂ paths are at d4b9be10538d8b600f6e89fdd9b891d85588ad5e.
+      The PrimePairNB paths are at the submitted commit.
+
+      - Phi2NB/BoundaryLemma.lean → PrimePairNB/BoundaryLemma.lean
+      - Phi2NB/Defs.lean → PrimePairNB/Defs.lean
+      - Phi2NB/Density.lean → PrimePairNB/Density.lean
+      - Phi2NB/LogDerivZeta.lean → PrimePairNB/LogDerivZeta.lean
+      - Phi2NB/Paper2/Defs.lean → PrimePairNB/Paper2/Defs.lean
+      - Phi2NB/Paper2/M1/Fill/BCommon.lean → PrimePairNB/Paper2/M1/Fill/BCommon.lean
+      - Phi2NB/Paper2/M1/Fill/sum_zetaMult_window_le.lean → PrimePairNB/Paper2/M1/Fill/sum_zetaMult_window_le.lean
+      - Phi2NB/Paper2/M1/Fill/verticalIntegral'_eq_add_sum_of_simplePoles.lean → PrimePairNB/Paper2/M1/Fill/verticalIntegral'_eq_add_sum_of_simplePoles.lean
+      - Phi2NB/Paper2/M2/Fill/ACommon.lean → PrimePairNB/Paper2/M2/Fill/ACommon.lean
+      - Phi2NB/Paper2/M2/Fill/ncard_zeros_im_Icc_le.lean → PrimePairNB/Paper2/M2/Fill/ncard_zeros_im_Icc_le.lean
+      - Phi2NB/Paper2/M2/Fill/zetaMult_le_log.lean → PrimePairNB/Paper2/M2/Fill/zetaMult_le_log.lean
+      - Phi2NB/ResidueAPI.lean → PrimePairNB/ResidueAPI.lean
+      - Phi2NB/Series.lean → PrimePairNB/Series.lean
+      - Phi2NB/SigmaFinite.lean → PrimePairNB/SigmaFinite.lean
+      - Phi2NB/SigmaMeromorphic.lean → PrimePairNB/SigmaMeromorphic.lean
+      - Phi2NB/TBoundary.lean → PrimePairNB/TBoundary.lean
+      - Phi2NB/TIdentity/Assembly.lean → PrimePairNB/TIdentity/Assembly.lean
+      - Phi2NB/TIdentity/Basic.lean → PrimePairNB/TIdentity/Basic.lean
+      - Phi2NB/TIdentity/G7a_ZetaBound.lean → PrimePairNB/TIdentity/G7a_ZetaBound.lean
+      - Phi2NB/TIdentity/G7b_LogDerivBound.lean → PrimePairNB/TIdentity/G7b_LogDerivBound.lean
+      - Phi2NB/TIdentity/G7c_LogDerivZetaBound.lean → PrimePairNB/TIdentity/G7c_LogDerivZetaBound.lean
+      - Phi2NB/TIdentity/G7d_QcontBound.lean → PrimePairNB/TIdentity/G7d_QcontBound.lean
+      - Phi2NB/TIdentity/G8d_ContourShift.lean → PrimePairNB/TIdentity/G8d_ContourShift.lean
+      - Phi2NB/TIdentity/G9e_SplitQ.lean → PrimePairNB/TIdentity/G9e_SplitQ.lean
+      - Phi2NB/TIdentity/G9g_HolomorphyIoc.lean → PrimePairNB/TIdentity/G9g_HolomorphyIoc.lean
+      - Phi2NB/TIdentity/G9h_HolomorphyIoi.lean → PrimePairNB/TIdentity/G9h_HolomorphyIoi.lean
+      - Phi2NB/ZetaRealNonvanishing.lean → PrimePairNB/ZetaRealNonvanishing.lean
+      - Phi2NB/Paper2/M5/Fill/rectangleIntegral'_eq_sum_of_simplePoles_rect.lean → PrimePairNB/Paper2/M1/Fill/verticalIntegral'_eq_add_sum_of_simplePoles.lean
 
 status:
   scope: >-
@@ -103,8 +134,12 @@ status:
     Theorem 7.4(a)'s continuation of G assumes Z1, Z2, Z3 and Z6 and uses the
     sheet domain cut out by B∞. The admissibility witnesses at G's point 3
     and S's point 2 take no hypotheses. Theorem 10.1 uses Mathlib's
-    RiemannHypothesis alone. The unconditional Corollary 1.4 is a written
-    deduction outside the Lean package. The proof counts refer to Solution.
+    RiemannHypothesis alone. Corollary 1.4 is a written deduction outside
+    this package. The paper combines the external RH result with a
+    source-text comparison of the RH definitions in the two Mathlib
+    versions used there, the implication RH ⇒ H∞, and the applicable
+    classical inputs. The two developments were checked separately.
+    The proof counts refer to Solution.
   sorry_count: 0
   sorry_in_definitions: 0
   axioms: ["propext", "Quot.sound", "Classical.choice"]
@@ -146,9 +181,11 @@ fidelity:
     distinct points of the RH catalogue. The paper's §5 genericity separates
     distinct points within Σ and within Π. On the common slit domain the
     paper's logarithm equals logAt plus log(1 + iκ). The holomorphic remainder
-    absorbs the constant times X_α locally. The terminal-germ obstruction is
-    an additional conclusion in the form of Theorem 8.2(a), invoked in the
-    proof of 10.1(a). rem_every_path separately exports the final conjunct.
+    absorbs the constant times X_α locally. The extra terminal-germ clause
+    is the boundary obstruction in the form of Theorem 8.2(a), applied
+    after an admissible start. The paper's proof of 10.1(a) invokes the
+    confinement conclusion of 8.2(a). rem_every_path separately exports
+    the final conjunct.
     See CORRESPONDENCE.md for the scope of the library's proof lemmas.
 
 review:
@@ -414,16 +451,16 @@ alignment:
         Assume RH. Every continuous path in Re s > 1 avoiding 𝒞 and starting in Re s > 2
         admits continuation of G. There is a family X_α holomorphic on Re s > 1 for α ∈
         𝒞, with X_α(α) = 0 and nonzero derivatives X′_α(α) prescribed by
-        `HasCatalogueValues`. For each good slope κ and α ∈ 𝒞 there is a radius r > 0.
-        Every admissible G germ based in the resulting slit disc agrees locally with X_α
-        times the specified branch of the logarithm plus a remainder holomorphic on the
-        whole disc, chosen for that germ. The additional terminal-germ conclusion has
-        the form of Theorem 8.2(a), invoked in the proof of 10.1(a). If an admissible
-        G germ at s₁ continues along a continuous path
-        starting at s₁ and ending in a disc of positive radius centred at 1 + iy, y
-        real, its terminal germ has no meromorphic extension to that disc. Every
-        continuous path starting in Re s > 2 along which G continues stays in Re s > 1
-        and avoids 𝒞.
+        `HasCatalogueValues`. For each `IsGoodSlant` slope κ and α ∈ 𝒞, there is an r > 0.
+        At each admissible base point in B(α,r) ∖ cut(1 + iκ, α), the identity with
+        X_α times the specified logarithm holds as an equality of germs, with a
+        remainder holomorphic on B(α,r) chosen for that germ. The extra terminal-germ
+        clause is the boundary obstruction in the form of Theorem 8.2(a), applied
+        after an admissible start. If the path ends in a disc of positive radius
+        centred at 1 + iy, y real, its terminal germ has no meromorphic extension
+        to that disc. The paper's proof of 10.1(a) invokes the confinement conclusion
+        of 8.2(a). Every continuous path starting in Re s > 2 along which G continues
+        stays in Re s > 1 and avoids 𝒞.
     - source: "Theorem 10.1(a), path confinement for G, separately exported final conjunct of thm_A"
       lean: "PrimePairNBPalomar.rem_every_path"
       module: "Solution"

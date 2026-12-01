@@ -20,8 +20,8 @@ The paper studies five Dirichlet series over ordered pairs of primes p, q:
 * G₂(s) = Σ_{p,q} (p²+q²)^(-s), `GoldbachBoundaries.HInf.SqSer` (the series `Dser WSq`);
 * G_log(s) = Σ_{p,q} log q (p+q)^(-s), `GoldbachBoundaries.HInf.MixSer` (the series `Dser Wlogq`).
 
-Under the hypothesis H∞ (for every δ > 0, only finitely many non-trivial zeros of ζ have real part greater than
-1/2 + δ), the line Re s = 1 is a natural boundary of T, of G and of G_log, the line Re s = 1/2 is a natural boundary
+Under H∞ and the applicable classical inputs, Lean proves the following boundary obstructions.
+The line Re s = 1 is a natural boundary of T, G and G_log, the line Re s = 1/2 is a natural boundary
 of G₂, and the line Re s = 0 is a natural boundary of S. For G, S, G₂ and G_log the result holds on every branch
 reached by analytic continuation along a path. The Riemann Hypothesis is not assumed. Section 10 of the paper
 proves more under RH (Theorem 10.1). Lean checks that
@@ -33,7 +33,8 @@ The table lists the main declarations of the standalone library at the commit ci
 | Paper | Lean |
 |---|---|
 | Theorem 1.1 (T) | `GoldbachBoundaries.Paper2.thm_boundary` |
-| Theorem 1.2 (G and S) | `GoldbachBoundaries.HInf.boundary_G`, `GoldbachBoundaries.HInf.boundary_S`; conjunction `GoldbachBoundaries.HInf.boundary_GS`; admissible germs of S near the line: `GoldbachBoundaries.HInf.exists_admS_near`, `GoldbachBoundaries.HInf.exists_admS_iff` |
+| Theorem 1.2 (G and S) | `GoldbachBoundaries.HInf.boundary_G`, `GoldbachBoundaries.HInf.boundary_S`; conjunction `GoldbachBoundaries.HInf.boundary_GS` |
+| Unnumbered admissible-germ existence discussion after Theorem 1.2 and in §8 | `GoldbachBoundaries.HInf.exists_admS_iff`, `GoldbachBoundaries.HInf.exists_admS_near` |
 | Theorem 8.2 (paths) | `GoldbachBoundaries.HInf.every_path_stays_G`, `_S`, `GoldbachBoundaries.HInf.no_extension_any_path_G`, `_S`, `GoldbachBoundaries.HInf.cor_domain_G`, `_S` |
 | Corollary 8.3 | `GoldbachBoundaries.HInf.every_path_G`, `GoldbachBoundaries.HInf.every_path_S`; conjunction `GoldbachBoundaries.HInf.every_path_GS` |
 | Theorem 1.3 (G₂ and G_log) | (a) `GoldbachBoundaries.HInf.continuesAlong_Sq`, `_mix`, `GoldbachBoundaries.HInf.exists_admSq_iff`, `exists_admMix_iff`; admissible germs near the line: `GoldbachBoundaries.HInf.exists_admSq_near`, `exists_admMix_near`; (b) `GoldbachBoundaries.HInf.boundary_Sq`, `boundary_mix`; (c) `GoldbachBoundaries.HInf.every_path_Sq`, `every_path_mix` |
@@ -69,10 +70,11 @@ Markdown sources are in the same folder. The paper is the authority; if a compan
 
 ## Hypotheses
 
-The theorems are implications. Their hypotheses are H∞ and six classical facts, Z1 to Z6. Each is a Lean `Prop`
-about Mathlib's `riemannZeta` and `Complex.Gamma`, defined in `PrimePairNB/Paper2/Defs.lean` in the namespace
-`GoldbachBoundaries.Paper2`, and taken as an explicit argument of the theorems that use it. None is an `axiom` and
-none is proved here. What Lean checks is that the hypotheses imply the theorems.
+The H∞ boundary and arbitrary-path results take Z1–Z5, with Z6 also required for T, G, G₂ and G_log
+and for the joint G/S declarations. The selected continuation and existence statements have the premises
+listed in the [alignment](formalization.yaml#alignment). Theorem 10.1 takes Mathlib's `RiemannHypothesis`
+alone. The library defines H∞ and Z1–Z6 as propositions in `PrimePairNB/Paper2/Defs.lean` under
+`GoldbachBoundaries.Paper2` and passes them as explicit arguments to the theorems that use them.
 
 | Name | Lean | Statement |
 |---|---|---|
@@ -158,10 +160,10 @@ Challenge use the library's names and bodies.
 [PrimePairNBPalomar alignment](formalization.yaml#alignment) · [Comparator selection](comparator.json)
 
 The Palomar checkout is on `palomar-v4.35` and uses Lean and Mathlib v4.35.0.
-The reviewed package starts at commit `d247150ddbe37dc1d001c84a42a4268d16dbb9a8`.
-The checkout carries its dependency pins in `lake-manifest.json` and the license
-for its Lean code and build files in [LICENSE](LICENSE). From the root of this
-checkout with those dependencies available, run the following commands.
+Check out the exact commit recorded in the Palomar submission for
+`lpkralv/prime-pair-natural-boundaries`, select the root `comparator.json`, and
+run the commands below from that checkout's root. The manifest pins the
+dependencies, and the root [LICENSE](LICENSE) covers the Lean code and build files.
 Comparator uses bubblewrap on Linux.
 
 ```sh
@@ -170,8 +172,10 @@ lake comparator --config comparator.json
 ```
 
 The Φ₂ development studies the von Mangoldt weighted Goldbach series over prime
-powers. PrimePairNB sums over primes and adapts supporting Lean code from Φ₂,
-including zeta bounds and density and logarithmic-derivative proofs.
+powers. PrimePairNB sums over ordered pairs of primes with the kernels and weights
+of the cited paper. The [related formalization note](formalization.yaml#related_formalizations)
+lists the paired files containing adapted Lean support code at the Φ₂ snapshot
+and the submitted PrimePairNB commit.
 [Φ₂ paper](https://hexagonmath.org/2611.00834v2) ·
 [Φ₂ Palomar submission snapshot](https://github.com/lpkralv/phi2-natural-boundary/tree/d4b9be10538d8b600f6e89fdd9b891d85588ad5e)
 
